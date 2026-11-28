@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-11-28-weekend",
+      "number": 82,
+      "editionType": "weekend",
+      "publishedAt": "2026-11-28T11:53:00-05:00",
+      "lead": "Stocks end a wild week up more than 5%: S&P 500 closes Friday at 7,297.49 and the Dow gains 1.18%",
+      "stories": 3
+    },
+    {
       "id": "2026-11-27-pm",
       "number": 81,
       "editionType": "pm",
