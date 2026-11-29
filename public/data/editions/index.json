@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-11-29-weekend",
+      "number": 83,
+      "editionType": "weekend",
+      "publishedAt": "2026-11-29T11:53:00-05:00",
+      "lead": "OPEC+ freezes oil output targets for the first quarter of 2027, putting off a full-year quota deal",
+      "stories": 4
+    },
+    {
       "id": "2026-11-28-weekend",
       "number": 82,
       "editionType": "weekend",

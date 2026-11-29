@@ -1,36 +1,41 @@
 {
   "version": 2,
-  "id": "2026-11-28-weekend",
-  "number": 82,
+  "id": "2026-11-29-weekend",
+  "number": 83,
   "editionType": "weekend",
-  "publishedAt": "2026-11-28T11:53:00-05:00",
-  "checkedAt": "2026-11-28T11:53:00-05:00",
-  "nextRunAt": "2026-11-29T11:52:00-05:00",
-  "lead": "stocks-best-week-since-2022-black-friday-close-nov-28-2026",
+  "publishedAt": "2026-11-29T11:53:00-05:00",
+  "checkedAt": "2026-11-29T11:53:00-05:00",
+  "nextRunAt": "2026-11-30T06:52:00-05:00",
+  "lead": "opec-plus-freezes-q1-2027-targets-capacity-dispute-nov-29-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** S&P 500 7,297.49 (+1.60%), Dow 50,774.94 (+1.18%), Nasdaq 24,129.50 (+2.31%); the week was +5.6% for the S&P 500.",
-      "**Nvidia:** the board said Huang was reinstated as CEO on Nov. 23; its investigation continues.",
-      "**Sunday:** OPEC+ meets on 2027 quotas.",
-      "**Monday:** the first full session after the rally."
+      "**OPEC+:** targets frozen for Q1 2027; the full-year quota deal is delayed.",
+      "**Index flows:** Anthropic joins MSCI's large-cap index at Monday's close.",
+      "**Monday:** the first full session after last week's 5%+ rally.",
+      "**Fed:** the Dec. 8-9 meeting is next."
     ],
-    "mood": "A big week on thin holiday volume: the market is calm now, but Monday is the real test."
+    "mood": "Calm waters before Monday: the rally is behind us, and the first full session is the test."
   },
   "storylines": [
     {
+      "id": "opec-2027",
+      "title": "OPEC+ and 2027 oil quotas",
+      "line": "Targets frozen for Q1 2027; the capacity dispute is unresolved.",
+      "changed": true,
+      "storyId": "opec-plus-freezes-q1-2027-targets-capacity-dispute-nov-29-2026"
+    },
+    {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Stocks ended the week up more than 5%; Monday's full session is the test.",
-      "changed": true,
-      "storyId": "stocks-best-week-since-2022-black-friday-close-nov-28-2026"
+      "line": "No change: Monday's full session is the test.",
+      "changed": false
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "The board reinstated Huang on Nov. 23; its investigation continues; Moody's outlook is stable.",
-      "changed": true,
-      "storyId": "nvidia-moodys-aa1-outlook-stable-nov-27-2026"
+      "line": "No change: the board investigation continues.",
+      "changed": false
     },
     {
       "id": "fed-december",
@@ -39,40 +44,35 @@
       "changed": false
     },
     {
-      "id": "tariffs-nov",
-      "title": "New tariff announcements",
-      "line": "Still unconfirmed; I found no details.",
-      "changed": false
-    },
-    {
       "id": "anthropic-ipo",
       "title": "Anthropic's IPO",
-      "line": "One report says shares jumped nearly 11% Friday; I could not confirm it.",
-      "changed": true
+      "line": "Index inclusion dates are set: MSCI Nov. 30 close, Russell Dec. 11.",
+      "changed": true,
+      "storyId": "anthropic-index-inclusion-msci-nov-30-russell-dec-11-2026"
     }
   ],
   "feature": {
     "kind": "long-read",
-    "date": "2026-11-28",
-    "title": "Black Monday, 1987: when the hedge became the fire",
+    "date": "2026-11-29",
+    "title": "1973: the week oil became a weapon",
     "body": [
-      "On Monday, Oct. 19, 1987, the Dow Jones Industrial Average fell 508 points, about 22.6%, the biggest one-day percentage drop in its history. There was no single bad news event that explains it.",
-      "One widely cited factor was portfolio insurance: a strategy that sold stock index futures as prices fell, to limit losses. It works for one investor. When many do it at once, the selling pushes prices down, which triggers more selling.",
-      "Futures and stocks fed on each other, and exchanges struggled to process the orders. The aftermath led to rules such as market-wide circuit breakers, which pause trading after large drops.",
-      "The lesson for a desk is about crowding, not about that one day. A hedge that many people share can become a source of the move. When you see a violent swing, like Wednesday's four-point intraday reversal, ask who has to sell and whether they have a choice."
+      "In October 1973, after the Yom Kippur War began, Arab members of OPEC cut output and imposed an embargo on countries that backed Israel. The price of oil, about $3 a barrel before, roughly quadrupled within months.",
+      "The shock showed how dependent rich economies were on a few producers. It fed inflation, slowed growth and helped create the term stagflation: rising prices with a weak economy.",
+      "OPEC itself had existed since 1960. After 1973 it became a symbol of how a group of producers could set the price by setting the supply.",
+      "Today's OPEC+ is bigger, with Russia and others, and it works mainly through quotas. When members dispute baselines, as they did this week, it shows the limits of the cartel: a quota only works if members agree to it. For a trader, the thing to watch is not the headline number but who has spare capacity, and who is cheating."
     ]
   },
   "numberOfDay": {
-    "value": "5.60%",
-    "label": "The S&P 500's gain this week, its best since April 2025, per reports",
-    "why": "A 387-point gain in a holiday-shortened week; Monday shows whether it holds."
+    "value": "1 quarter",
+    "label": "How far ahead OPEC+ froze its output targets, instead of a full year",
+    "why": "The capacity review stalled, so the real quota decision slips into 2027."
   },
   "calendar": [
     {
-      "date": "2026-11-29",
-      "time": "Sunday",
-      "label": "OPEC+ meeting",
-      "why": "2027 quotas and a capacity review are on the table."
+      "date": "2026-11-30",
+      "time": "4:00 PM ET",
+      "label": "Anthropic joins MSCI large-cap index at the close",
+      "why": "Index funds buy on the effective date."
     },
     {
       "date": "2026-11-30",
@@ -85,6 +85,12 @@
       "time": "2:00 PM ET",
       "label": "FOMC decision + dot plot",
       "why": "Meeting Dec. 8-9."
+    },
+    {
+      "date": "2026-12-11",
+      "time": "4:00 PM ET",
+      "label": "Russell fast-entry date for Anthropic",
+      "why": "Effective Dec. 14, if it qualifies."
     },
     {
       "date": "2026-12-14",
@@ -129,39 +135,6 @@
         {
           "name": "SEC 8-K: NVIDIA press release (Nov. 23)",
           "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
-        }
-      ]
-    },
-    {
-      "id": "opec-plus-sunday-2027-quota-test-nov-29-2026",
-      "beat": "energy",
-      "headline": "OPEC+ meets Sunday for the bigger test: 2027 output quotas, after a third straight hold",
-      "dek": "The group held December targets on Nov. 1 while Gulf producers pumped below quota because of the Iran war. Analysts called Sunday's meeting the harder call.",
-      "importance": 3,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-11-27T16:56:00-05:00",
-      "updatedAt": "2026-11-27T16:56:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "On Nov. 1, seven core OPEC+ members kept December output targets unchanged for a third month.",
-        "Many Gulf producers are still below their quotas because of Iran war disruption; Sunday's meeting is expected to take up 2027 quotas and a capacity review."
-      ],
-      "whatHappened": [
-        "On Nov. 1, seven core OPEC+ members, including Saudi Arabia and Russia, kept their December production targets unchanged in an online meeting, the third straight hold. Reports say many Gulf producers are still pumping below their quotas because of disruption from the Iran war, even as exports through the Strait of Hormuz have risen.",
-        "One analyst called that decision the easy one and said the bigger test comes at the Nov. 29 meeting, when the group has to negotiate 2027 quotas. A capacity review has to be finished before the end of the year. I could not find a verified preview of what is expected on Sunday."
-      ],
-      "whyItMatters": [
-        "Oil is the input cost behind inflation, which is why the Fed's December decision matters. A quota deal that adds supply would ease that pressure; a hold with Gulf output still disrupted keeps it. Monday's oil open is the first read."
-      ],
-      "sources": [
-        {
-          "name": "Star-Advertiser: OPEC+ keeps December oil output targets steady amid Iran war",
-          "url": "https://www.staradvertiser.com/2026/11/01/breaking-news/opec-keeps-december-oil-output-targets-steady-as-iran-war-disrupt-flows/"
-        },
-        {
-          "name": "World Oil: OPEC+ subgroup keeps oil production quotas unchanged for December",
-          "url": "https://worldoil.com/news/2026/11/1/opec-subgroup-keeps-oil-production-quotas-unchanged-for-december/"
         }
       ]
     },
@@ -263,6 +236,119 @@
         {
           "name": "Boston Report: Stocks surge on Black Friday, week up 5%",
           "url": "https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026"
+        }
+      ]
+    },
+    {
+      "id": "opec-plus-freezes-q1-2027-targets-capacity-dispute-nov-29-2026",
+      "beat": "energy",
+      "headline": "OPEC+ freezes oil output targets for the first quarter of 2027, putting off a full-year quota deal",
+      "dek": "The group had planned to set 2027 quotas after its first capacity review. Delegates say Iraq and Kazakhstan disputed their numbers, and Iran war uncertainty did the rest.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-11-29T11:53:00-05:00",
+      "updatedAt": "2026-11-29T11:53:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "Delegates said OPEC+ would hold output targets unchanged for Q1 2027 at Sunday's meeting, instead of setting quotas for the full year.",
+        "The capacity review stalled after Iraq and Kazakhstan argued their assessed capacity was too low; current quotas expire at the end of 2026.",
+        "I did not find the official OPEC statement, so details come from Reuters-based press reports."
+      ],
+      "whatHappened": [
+        "OPEC+ met on Sunday and, delegates said, agreed to keep its oil output targets flat for the first quarter of 2027. The alliance had intended to set new 2027 [[quotas|quota]] at the meeting, after its first-ever [[capacity review]] of member production.",
+        "Reports say the review stalled after Iraq and Kazakhstan challenged capacity assessments they saw as too low. Delegates also pointed to uncertainty from the conflict with Iran. Current quotas expire at the end of 2026. A separate statement from seven members who have been raising output monthly made no direct mention of 2027 targets."
+      ],
+      "background": [
+        "A quota is a cap on how much each member may pump. Because quotas are set against each country's capacity, a review that lowers a country's number lowers what it may produce, so every member has a reason to argue. The meeting showed that fight is unresolved.",
+        "A one-quarter freeze buys time but defers the real decision to early 2027. It also leaves the market guessing about supply, which matters while Gulf producers are still pumping below quota because of the Iran war."
+      ],
+      "whyItMatters": [
+        "Oil feeds inflation, which feeds the Fed's December decision. A freeze keeps supply policy steady for now; the risk is a messier fight over quotas next year. Monday's oil open is the first read."
+      ],
+      "views": [
+        {
+          "camp": "A sensible pause",
+          "thesis": "Holding targets avoids a mistake while the war disrupts flows.",
+          "argument": "With Gulf output below quota anyway, new targets would be mostly symbolic."
+        },
+        {
+          "camp": "A sign of strain",
+          "thesis": "A stalled capacity review shows the group is divided.",
+          "argument": "If members cannot agree on baselines, quotas for the full year will be harder to set and to enforce."
+        }
+      ],
+      "interview": {
+        "question": "OPEC+ froze targets for one quarter instead of setting 2027 quotas. What does that do to oil?",
+        "answer": "My view is that it is mildly supportive of stability but adds uncertainty about 2027. The reason is that the market now knows policy is unchanged for a quarter but not what comes after. I'd change my mind if members reach a quota deal early or if inventories build enough to force cuts.",
+        "followUp": {
+          "question": "Why would a member fight a capacity review?",
+          "answer": "Because capacity sets its share of the quota: a lower number means a lower allowed output, so it means less revenue."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "quota",
+          "definition": "A cap on how much oil a member country may produce.",
+          "example": "Quotas for OPEC+ members expire at the end of 2026."
+        },
+        {
+          "term": "capacity review",
+          "definition": "An assessment of how much each member can actually produce, used to set baselines for quotas.",
+          "example": "Iraq and Kazakhstan challenged theirs as too low."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Mon Nov 30",
+          "what": "Oil's first reaction to the freeze."
+        },
+        {
+          "when": "Early 2027",
+          "what": "The delayed quota decision."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Investing.com: OPEC+ set to keep Q1 2027 oil output targets unchanged",
+          "url": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554"
+        },
+        {
+          "name": "Daily Sabah: 7 OPEC+ nations skip to mention any 2027 quotas after meeting",
+          "url": "https://www.dailysabah.com/business/energy/7-opec-nations-skip-to-mention-any-2027-quotas-after-meeting"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-index-inclusion-msci-nov-30-russell-dec-11-2026",
+      "beat": "markets",
+      "headline": "Anthropic joins MSCI's large-cap index at Monday's close; Russell fast entry follows on Dec. 11",
+      "dek": "Index funds have to buy shares of newly listed companies. Disclosure: this paper is written by Claude, which Anthropic makes.",
+      "importance": 3,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-11-29T11:53:00-05:00",
+      "updatedAt": "2026-11-29T11:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Reports say Anthropic is added to MSCI's Global Standard large-cap indexes as of the close on Nov. 30, and to FTSE benchmarks effective Dec. 21.",
+        "FTSE Russell's notice says fast entry would be after the close on Dec. 11, effective Dec. 14, if the company qualifies."
+      ],
+      "whatHappened": [
+        "Anthropic, which priced its IPO at $83 a share and was valued at about $1.5 trillion, is being added to major indexes quickly. Reports say it joins MSCI's large-cap segment as of the close on Nov. 30 and FTSE's global series effective Dec. 21. FTSE Russell's Nov. 13 notice sets the earliest Russell addition at the close on Dec. 11, effective Dec. 14, if the fast-entry rules are met.",
+        "Morningstar expects only a modest initial effect because only about 6% of shares are available to trade. One estimate puts passive buying at 28% to 29% of the IPO shares, so estimates differ. This paper is written by Claude, which Anthropic makes, so read this item with that in mind."
+      ],
+      "whyItMatters": [
+        "Index funds buy because they must, not because of a view. When a large new stock is added, the buying can be concentrated at the close on the effective day, and that is the kind of flow a trading desk plans around."
+      ],
+      "sources": [
+        {
+          "name": "Stocktwits: Anthropic to join MSCI Large Cap and FTSE Global indexes",
+          "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-to-join-msci-large-cap-and-ftse-global-indexes-after-record-ipo/cNbio70R90w"
+        },
+        {
+          "name": "Stocktwits: ANT's debut won't immediately move the needle, says Morningstar",
+          "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-s-1-5-t-debut-won-t-immediately-move-the-needle-for-nasdaq-s-and-p-500-says-morningstar-here-s-why/cNbLC69R9iZ"
         }
       ]
     }
