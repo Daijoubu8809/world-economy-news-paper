@@ -1,53 +1,76 @@
 {
   "version": 2,
-  "id": "2026-11-30-am",
-  "number": 84,
-  "editionType": "am",
-  "publishedAt": "2026-11-30T06:54:00-05:00",
-  "checkedAt": "2026-11-30T06:54:00-05:00",
-  "nextRunAt": "2026-11-30T16:52:00-05:00",
-  "lead": "futures-edge-up-asia-surges-first-full-week-nov-30-2026",
+  "id": "2026-11-30-pm",
+  "number": 85,
+  "editionType": "pm",
+  "publishedAt": "2026-11-30T16:53:00-05:00",
+  "checkedAt": "2026-11-30T16:53:00-05:00",
+  "nextRunAt": "2026-12-01T06:52:00-05:00",
+  "lead": "tech-lifts-nasdaq-1-45-percent-november-ends-down-nov-30-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Futures:** S&P 500 up about 0.4% and Nasdaq-100 up about 0.8% before the open.",
-      "**Asia:** Nikkei up about 1.8% and Kospi up roughly 4.8%.",
-      "**Oil:** Brent near $97 after OPEC+ pushed baselines to June; still headed for a monthly decline.",
-      "**Anthropic:** joins MSCI's large-cap index at the close."
+      "**Close:** Nasdaq +1.45%, S&P 500 about +0.65%, Dow +0.1%; tech led.",
+      "**Month:** S&P 500 -2.8%, Nasdaq -3.5%, Dow -1.5% in November.",
+      "**Nvidia:** Huang's House interviews were set for Tuesday in mid-November reports; unconfirmed since his reinstatement.",
+      "**Friday:** the November jobs report, with a possible Dec. 9 Fed hike in focus."
     ],
-    "mood": "Calm after last week's storm: the first full session is the test of whether the rally has any legs."
+    "mood": "A cautious win: buyers held up on a full session, but the market is narrow and the month still ended down."
+  },
+  "tape": {
+    "asOf": "Mon close",
+    "items": [
+      {
+        "label": "S&P 500",
+        "value": "7,344.7",
+        "change": "+0.65%",
+        "direction": "up"
+      },
+      {
+        "label": "Nasdaq",
+        "value": "24,479.21",
+        "change": "+1.45%",
+        "direction": "up"
+      },
+      {
+        "label": "Dow",
+        "value": "50,823.73",
+        "change": "+0.1%",
+        "direction": "up"
+      }
+    ]
   },
   "storylines": [
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Futures edged higher before the first full session after the rally.",
+      "line": "The rally held its first full session on tech; November still closed down.",
       "changed": true,
-      "storyId": "futures-edge-up-asia-surges-first-full-week-nov-30-2026"
-    },
-    {
-      "id": "opec-2027",
-      "title": "OPEC+ and 2027 oil quotas",
-      "line": "Baseline decision pushed to June; Q1 quotas unchanged.",
-      "changed": true,
-      "storyId": "opec-plus-freezes-q1-2027-targets-capacity-dispute-nov-29-2026"
+      "storyId": "tech-lifts-nasdaq-1-45-percent-november-ends-down-nov-30-2026"
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: the board investigation continues.",
+      "line": "House interviews were reported for Dec. 1-2; unconfirmed since Huang's reinstatement.",
+      "changed": true,
+      "storyId": "nvidia-moodys-aa1-outlook-stable-nov-27-2026"
+    },
+    {
+      "id": "opec-2027",
+      "title": "OPEC+ and 2027 oil quotas",
+      "line": "No change: the baseline decision is pushed to June.",
       "changed": false
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "No change: the next signal is the Dec. 8-9 meeting.",
-      "changed": false
+      "line": "Focus is Friday's jobs report; one report flags a possible hike on Dec. 9.",
+      "changed": true
     },
     {
       "id": "anthropic-ipo",
       "title": "Anthropic's IPO",
-      "line": "MSCI inclusion takes effect at today's close.",
+      "line": "No change: Russell fast entry is Dec. 11.",
       "changed": false
     }
   ],
@@ -62,18 +85,23 @@
       "Later in the week I could not confirm exact data release dates, so check the BLS and ISM calendars. Fed officials are in their blackout period before the Dec. 8-9 meeting, so there should be no Fed speeches to move rates. The desk question for the week: do buyers show up on normal volume?"
     ]
   },
+  "numberOfDay": {
+    "value": "-2.8%",
+    "label": "The S&P 500's change in November, even after a 5.6% gain last week",
+    "why": "The rally recovered only part of the month's volatility."
+  },
   "calendar": [
     {
-      "date": "2026-11-30",
-      "time": "4:00 PM ET",
-      "label": "Anthropic joins MSCI large-cap index at the close",
-      "why": "Index funds buy on the effective date."
+      "date": "2026-12-01",
+      "time": "TBD",
+      "label": "Huang House interviews (reported)",
+      "why": "Unconfirmed since his reinstatement."
     },
     {
-      "date": "2026-11-30",
-      "time": "9:30 AM ET",
-      "label": "First full US session after the rally",
-      "why": "Tests whether Friday's gains hold on normal volume."
+      "date": "2026-12-04",
+      "time": "8:30 AM ET",
+      "label": "November jobs report",
+      "why": "Release date and time not confirmed; Friday per reports."
     },
     {
       "date": "2026-12-09",
@@ -98,139 +126,38 @@
     {
       "id": "nvidia-moodys-aa1-outlook-stable-nov-27-2026",
       "beat": "markets",
-      "headline": "Nvidia's board reinstated Huang on Nov. 23, after Moody's cut the outlook on Nov. 18",
-      "dek": "Moody's affirmed Aa1 and moved the outlook to stable from positive on Nov. 18; five days later the board said Huang was back as CEO. The board's investigation continues.",
+      "headline": "Huang is due before House committees Tuesday and Nvidia's counsel Wednesday; a Senate date is unconfirmed",
+      "dek": "Reports from mid-November set the interviews, before the board reinstated Huang on Nov. 23. I could not confirm that the dates still hold.",
       "importance": 3,
       "depth": "brief",
       "developing": false,
       "publishedAt": "2026-11-27T16:56:00-05:00",
-      "updatedAt": "2026-11-28T11:53:00-05:00",
-      "updateNote": "Added the Nov. 23 reinstatement.",
+      "updatedAt": "2026-11-30T16:53:00-05:00",
+      "updateNote": "Added the congressional dates reported in mid-November.",
       "readMinutes": 1,
       "tldr": [
-        "Moody's cut the outlook on Nov. 18 citing strategy uncertainty and no succession plan; no S&P Global action was found.",
-        "Nvidia's board said on Nov. 23 that Huang was reinstated as president and CEO and a director, and that the independent investigation will proceed to conclusion."
+        "Three House committees asked Huang for closed-door interviews on Dec. 1 and Nvidia's general counsel on Dec. 2, per a mid-November report.",
+        "A Senate Banking request for a Dec. 3 public hearing is not confirmed; the schedule predates the board's Nov. 23 reinstatement of Huang."
       ],
       "whatHappened": [
-        "After the close on Nov. 18, Moody's affirmed Nvidia's Aa1 senior unsecured rating and cut the outlook to stable from positive, citing uncertainty after Jensen Huang's exit. On Nov. 23, Nvidia's board announced Huang was reinstated as president and CEO and a board member, saying it had input from senior levels of the US government and saw no national security risk. Colette Kress had been interim CEO.",
-        "The board said the independent investigation will proceed to conclusion, and I found no findings yet. I could not confirm whether Moody's has commented on the reinstatement."
+        "Reports from mid-November said three House committees asked Jensen Huang for closed-door transcribed interviews on Dec. 1 about Chinese access to Nvidia's advanced chips and national-security risks, and Nvidia's general counsel for Dec. 2. Axios reported that Huang agreed to face Congress.",
+        "The Senate Banking Chairman separately asked Huang to appear at a Dec. 3 public hearing; the House statement does not mention that date, so I treat it as unconfirmed. These reports predate the board's Nov. 23 announcement that Huang was reinstated as CEO, and I found nothing after that on whether the dates still hold."
       ],
       "whyItMatters": [
         "The rating is still very high, so this is not a funding problem. A stable outlook means an upgrade is no longer expected soon. It also shows that governance, not earnings, is the open question for Nvidia, and the next signals are the CEO choice and the board's investigation."
       ],
       "sources": [
         {
-          "name": "247WallSt: Moody's says Huang's exit is credit negative for Nvidia",
-          "url": "https://247wallst.com/investing/2026/11/19/moodys-says-jensen-huangs-exit-is-credit-negative-for-nvidia/"
+          "name": "Axios: Jensen Huang agrees to face Congress over Nvidia scandal",
+          "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
         },
         {
-          "name": "Newsquawk: Moody's cuts Nvidia outlook to stable, affirms Aa1",
-          "url": "https://www.newsquawk.com/headlines/moodys-cuts-nvidia-nvda-outlook-to-stable-affirms-aa1-rating"
+          "name": "Fourweekmba: Huang faces 3 House panels Dec. 1",
+          "url": "https://fourweekmba.com/ai-huang-faces-3-house-panels-dec-1-20-days-after-nvidia-exit/"
         },
         {
           "name": "SEC 8-K: NVIDIA press release (Nov. 23)",
           "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
-        }
-      ]
-    },
-    {
-      "id": "stocks-best-week-since-2022-black-friday-close-nov-28-2026",
-      "beat": "markets",
-      "headline": "Stocks end a wild week up more than 5%: S&P 500 closes Friday at 7,297.49 and the Dow gains 1.18%",
-      "dek": "Final closes are in. The S&P 500 gained 5.60% on the week, its best since April 2025, and the Dow had its best week since October 2022, after Wednesday's four-point swing.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-11-28T11:53:00-05:00",
-      "updatedAt": "2026-11-28T11:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Friday's half-day closes: Dow **50,774.94 (+1.18%)**, S&P 500 **7,297.49 (+1.60%)**, Nasdaq **24,129.50 (+2.31%)**, per reports that agree with each other.",
-        "For the holiday-shortened week the S&P 500 rose **5.60%**, the Nasdaq **6.68%** and the Dow **5.46%**; all 11 S&P sectors closed higher Friday.",
-        "This replaces this morning's preliminary figures; the test is Monday's first full session."
-      ],
-      "whatHappened": [
-        "Wall Street closed a holiday-shortened week with a broad rally on Friday. In the 1 PM half-day, the Dow rose 1.18% to 50,774.94, the S&P 500 rose 1.60% to 7,297.49 and the Nasdaq Composite rose 2.31% to 24,129.50, according to JBizNews, with TradingKey and others reporting the same moves. The numbers are consistent with Wednesday's closes, because Thursday was a holiday.",
-        "For the week, the S&P 500 gained 387.10 points, or 5.60%, the Nasdaq 6.68% and the Dow 5.46%. Reports call it the Dow's best week since October 2022 and the S&P 500's best since April 2025. Chip and AI stocks led, and all 11 S&P sectors finished higher. One early report that gave lower intraday figures was superseded by these closes."
-      ],
-      "background": [
-        "A weekly gain this size usually follows a sharp drop. Here the market had a four-point intraday swing on Wednesday and then rebounded on chip and AI names. Rallies on holiday half-days happen with thin volume: fewer sellers are around, so buyers can move prices further than they would on a normal day.",
-        "That is why desks wait for a full session before reading anything into it. If the gains hold on Monday's normal volume, the rebound has real buyers behind it. If they fade, Friday was mostly a thin-volume move."
-      ],
-      "whyItMatters": [
-        "A 5% weekly gain resets positioning after a scare, but it does not resolve what caused the swing. The Fed's Dec. 8-9 meeting and the inflation data are still ahead, and so is the open question of whether AI spending keeps being rewarded."
-      ],
-      "marketReaction": [
-        {
-          "asset": "Dow",
-          "move": "+1.18%",
-          "direction": "up"
-        },
-        {
-          "asset": "S&P 500",
-          "move": "+1.60%",
-          "direction": "up"
-        },
-        {
-          "asset": "Nasdaq",
-          "move": "+2.31%",
-          "direction": "up"
-        }
-      ],
-      "views": [
-        {
-          "camp": "The rebound is real",
-          "thesis": "Buyers stepped in at the lows and the whole market followed.",
-          "argument": "All 11 sectors rose, which points to broad buying, not just a few chip names."
-        },
-        {
-          "camp": "Thin-volume bounce",
-          "thesis": "A half-day rally proves little.",
-          "argument": "With low volume and a holiday, a few big orders can move the index; Monday decides it."
-        }
-      ],
-      "interview": {
-        "question": "The S&P 500 gained 5.6% in a holiday-shortened week. Do you chase it?",
-        "answer": "I would not chase it on Friday's move alone. A rally on thin volume tells you less, because few participants set the price. I'd wait for Monday's full session and look at breadth and volume. I'd change my mind if the gains hold on normal volume with the Fed meeting still ahead.",
-        "followUp": {
-          "question": "What does breadth tell you?",
-          "answer": "It shows how many stocks are participating. If most sectors rise, the move is broad; if only a few names rise, it can reverse faster."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "breadth",
-          "definition": "How many stocks or sectors are rising versus falling in a move.",
-          "example": "All 11 S&P sectors closing higher is broad breadth."
-        },
-        {
-          "term": "half-day session",
-          "definition": "A shortened trading day around holidays, with US stocks closing at 1 PM ET and typically low volume.",
-          "example": "Friday's session closed at 1 PM ET."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Nov 30",
-          "what": "First full session after the rally: does it hold on normal volume?"
-        },
-        {
-          "when": "Wed Dec 9",
-          "what": "FOMC decision and dot plot."
-        }
-      ],
-      "sources": [
-        {
-          "name": "JBizNews: Dow up 1.18%, S&P 500 up 1.60%, Nasdaq up 2.31% in shortened session",
-          "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
-        },
-        {
-          "name": "TradingKey: Dow posts best week since 2022; tech surges",
-          "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey"
-        },
-        {
-          "name": "Boston Report: Stocks surge on Black Friday, week up 5%",
-          "url": "https://thebostonreport.com/2026/11/28/stocks-black-friday-half-day-close-weekly-gains-november-27-2026"
         }
       ]
     },
@@ -348,82 +275,103 @@
       ]
     },
     {
-      "id": "futures-edge-up-asia-surges-first-full-week-nov-30-2026",
+      "id": "tech-lifts-nasdaq-1-45-percent-november-ends-down-nov-30-2026",
       "beat": "markets",
-      "headline": "US futures point higher at the start of a full trading week as Asia surges and oil steadies",
-      "dek": "Futures were up modestly after last week's 5% rally, Asian chip markets led, and oil rose after OPEC+ left its decisions for later. Monday is the first full session since the rally.",
+      "headline": "Tech lifts the Nasdaq 1.45% in the first full session after the rally, but November still ends down",
+      "dek": "The S&P 500 gained about 0.65% to roughly 7,345 and the Dow barely moved. For the month, the S&P 500 lost 2.8% and the Nasdaq 3.5%.",
       "importance": 4,
       "depth": "full",
       "developing": false,
-      "publishedAt": "2026-11-30T06:54:00-05:00",
-      "updatedAt": "2026-11-30T06:54:00-05:00",
+      "publishedAt": "2026-11-30T16:53:00-05:00",
+      "updatedAt": "2026-11-30T16:53:00-05:00",
       "readMinutes": 2,
       "tldr": [
-        "Per CNBC and other premarket reports, S&P 500 futures were up about **0.4%** and Nasdaq-100 futures about **0.8% to 0.9%** before the open.",
-        "Asia was strong: Japan's Nikkei rose about 1.8% and Korea's Kospi roughly 4.8% (one report had its close higher), while European futures also pointed up.",
-        "Brent was reported near $96.72 and WTI near $84.20, with oil set for its first monthly decline since June."
+        "Closes: Nasdaq **24,479.21 (+1.45%)**, S&P 500 about **7,345 (+0.65%)**, Dow **50,823.73 (+0.1%)**, per CNBC, Kiplinger and Vista Partners.",
+        "Tech led; the gains held on a full session, but did not erase November's losses: S&P 500 **-2.8%**, Nasdaq **-3.5%**, Dow **-1.5%**.",
+        "Next test: Friday's jobs report, with one report flagging a possible Fed hike on Dec. 9."
       ],
       "whatHappened": [
-        "U.S. [[futures]] pointed to a modestly higher open on Monday, the first full session after last week's rally of more than 5% in the S&P 500. CNBC's live coverage had Nasdaq-100 futures up about 0.8% and S&P 500 futures up about 0.4%; another premarket report had similar moves.",
-        "Overnight in Asia, the Nikkei 225 gained about 1.8% and the Kospi roughly 4.8%, although a separate report put South Korea's close higher still. European futures were up about 0.6%. Oil rose about 1.3% after the OPEC+ meeting (see the OPEC story), with Brent near $96.72. I could not find the pre-open data calendar for this week, so I'm not listing releases."
+        "U.S. stocks rose in the first full session after last week's rally, led by technology. The Nasdaq Composite gained 1.45% to 24,479.21, the S&P 500 rose about 0.65% to roughly 7,345, and the Dow gained 48.79 points, or 0.1%, to 50,823.73, according to CNBC, Kiplinger and Vista Partners, which agree. One outlier report showed far larger gains and conflicts with the rest, so I am not using it.",
+        "For the month, the Dow lost about 1.5%, the S&P 500 about 2.8% and the Nasdaq about 3.5%, so Monday's gain only recovers part of the damage from the volatile month. Reports say attention now turns to Friday's jobs report and a possible Federal Reserve rate hike on Dec. 9. I could not find after-hours earnings movers or bond, dollar, gold and bitcoin closes for tonight."
       ],
       "background": [
-        "Futures trade almost around the clock, so they show where traders expect stocks to open. A small gap up after a 5% weekly gain says the market is not giving much back yet, but it says little about whether the gains stick.",
-        "The key test is the first full session: Friday was a half-day with thin volume. Normal volume tells you whether buyers are still there."
+        "Friday was a half-day with thin volume, so the first full session shows whether buyers are still there. This one passed the test in tech: the Nasdaq rose more than 1%. The Dow, which has fewer tech names, barely moved.",
+        "The split matters. A rally led by one sector is narrower than one where most sectors participate, which is what breadth measures."
       ],
       "whyItMatters": [
-        "Monday decides whether last week's rebound is a move or an echo of a thin holiday session. Watch whether chips keep leading and whether bond yields and oil stay calm."
+        "The rebound held its first full test, but the month still closed down, and the next catalysts are the jobs report and the Dec. 8-9 Fed meeting. A hot jobs number would raise the odds of a hike."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Nasdaq",
+          "move": "+1.45%",
+          "direction": "up"
+        },
+        {
+          "asset": "S&P 500",
+          "move": "+0.65%",
+          "direction": "up"
+        },
+        {
+          "asset": "Dow",
+          "move": "+0.1%",
+          "direction": "up"
+        }
       ],
       "views": [
         {
-          "camp": "The rally has legs",
-          "thesis": "Asia's strength and positive futures show buyers are still there.",
-          "argument": "Chips led abroad, and all 11 S&P sectors rose Friday, which points to broad buying."
+          "camp": "Buyers are back",
+          "thesis": "The rally held on full volume.",
+          "argument": "Tech rose more than 1% in a normal session, which is more convincing than a half-day move."
         },
         {
-          "camp": "Wait for volume",
-          "thesis": "A modest futures gain is not confirmation.",
-          "argument": "Futures are thin overnight; only a full session with normal volume shows who is really buying."
+          "camp": "Narrow and fragile",
+          "thesis": "The Dow barely moved, so the gain rests on tech.",
+          "argument": "A tech-led day can reverse quickly if jobs data or the Fed shifts rate expectations."
         }
       ],
       "interview": {
-        "question": "S&P futures are up 0.4% after a 5.6% weekly gain. What do you do with that?",
-        "answer": "My view is that it tells me little yet. The reason is that overnight futures trade on thin volume, and a small gap up after a big rally is not confirmation. I'd change my mind if the cash session holds the gains with normal volume and strong breadth.",
+        "question": "The Nasdaq rose 1.45% and the Dow 0.1%. What does that split tell you?",
+        "answer": "My view is that the rally is narrow. The reason is that the gain came from tech, not from the broader market. I'd change my mind if the Dow and small caps start to join in, which would show breadth is improving.",
         "followUp": {
-          "question": "What does Kospi up nearly 5% tell you?",
-          "answer": "That chip and AI buying is global, not only a U.S. story. It also shows how volatile the group is, since a move that size can reverse."
+          "question": "Why does the jobs report matter this much?",
+          "answer": "Because it feeds the Fed's December decision: stronger hiring raises the odds of a hike, which hits long-duration tech stocks hardest."
         }
       },
       "keyTerms": [
         {
-          "term": "futures",
-          "definition": "Contracts on an index that trade nearly around the clock, so they show where stocks are expected to open.",
-          "example": "If S&P futures are up 0.4% at 7 AM, the cash market usually opens near that."
+          "term": "breadth",
+          "definition": "How many stocks or sectors take part in a market move.",
+          "example": "If only tech rises, breadth is narrow."
         },
         {
-          "term": "breadth",
-          "definition": "How many stocks or sectors take part in a move.",
-          "example": "All 11 S&P sectors rising on Friday was broad."
+          "term": "rate hike",
+          "definition": "A Fed decision to raise its policy rate to cool inflation.",
+          "example": "A hike on Dec. 9 would raise borrowing costs."
         }
       ],
       "watchNext": [
         {
-          "when": "Mon 9:30 AM ET",
-          "what": "The first full session after the rally."
+          "when": "Fri Dec 4",
+          "what": "The November jobs report."
         },
         {
-          "when": "Mon 4:00 PM ET",
-          "what": "Anthropic joins MSCI's large-cap index at the close."
+          "when": "Wed Dec 9",
+          "what": "FOMC decision."
         }
       ],
       "sources": [
         {
-          "name": "CNBC: Stock market today, live updates (Nov. 29-30)",
-          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+          "name": "Kiplinger: Stocks close out volatile November with a win",
+          "url": "https://www.kiplinger.com/investing/stocks/stocks-close-out-volatile-november-with-a-win-stock-market-today"
         },
         {
-          "name": "Finwire: Premarket: stocks bounce in a risk-heavy week",
-          "url": "https://finwire.io/news/stock-markets-news/premarket-stocks-bounce-in-risk-heavy-week-nvidia-back-in-spotlight"
+          "name": "Vista Partners: Stock market today, November 30, 2026",
+          "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+        },
+        {
+          "name": "CNBC: Stock market news for Nov. 30, 2026",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
         }
       ]
     }

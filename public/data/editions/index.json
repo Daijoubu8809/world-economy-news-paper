@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-11-30-pm",
+      "number": 85,
+      "editionType": "pm",
+      "publishedAt": "2026-11-30T16:53:00-05:00",
+      "lead": "Tech lifts the Nasdaq 1.45% in the first full session after the rally, but November still ends down",
+      "stories": 4
+    },
+    {
       "id": "2026-11-30-am",
       "number": 84,
       "editionType": "am",
