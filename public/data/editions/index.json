@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-11-30-am",
+      "number": 84,
+      "editionType": "am",
+      "publishedAt": "2026-11-30T06:54:00-05:00",
+      "lead": "US futures point higher at the start of a full trading week as Asia surges and oil steadies",
+      "stories": 5
+    },
+    {
       "id": "2026-11-29-weekend",
       "number": 83,
       "editionType": "weekend",

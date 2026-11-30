@@ -1,35 +1,36 @@
 {
   "version": 2,
-  "id": "2026-11-29-weekend",
-  "number": 83,
-  "editionType": "weekend",
-  "publishedAt": "2026-11-29T11:53:00-05:00",
-  "checkedAt": "2026-11-29T11:53:00-05:00",
-  "nextRunAt": "2026-11-30T06:52:00-05:00",
-  "lead": "opec-plus-freezes-q1-2027-targets-capacity-dispute-nov-29-2026",
+  "id": "2026-11-30-am",
+  "number": 84,
+  "editionType": "am",
+  "publishedAt": "2026-11-30T06:54:00-05:00",
+  "checkedAt": "2026-11-30T06:54:00-05:00",
+  "nextRunAt": "2026-11-30T16:52:00-05:00",
+  "lead": "futures-edge-up-asia-surges-first-full-week-nov-30-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**OPEC+:** targets frozen for Q1 2027; the full-year quota deal is delayed.",
-      "**Index flows:** Anthropic joins MSCI's large-cap index at Monday's close.",
-      "**Monday:** the first full session after last week's 5%+ rally.",
-      "**Fed:** the Dec. 8-9 meeting is next."
+      "**Futures:** S&P 500 up about 0.4% and Nasdaq-100 up about 0.8% before the open.",
+      "**Asia:** Nikkei up about 1.8% and Kospi up roughly 4.8%.",
+      "**Oil:** Brent near $97 after OPEC+ pushed baselines to June; still headed for a monthly decline.",
+      "**Anthropic:** joins MSCI's large-cap index at the close."
     ],
-    "mood": "Calm waters before Monday: the rally is behind us, and the first full session is the test."
+    "mood": "Calm after last week's storm: the first full session is the test of whether the rally has any legs."
   },
   "storylines": [
     {
-      "id": "opec-2027",
-      "title": "OPEC+ and 2027 oil quotas",
-      "line": "Targets frozen for Q1 2027; the capacity dispute is unresolved.",
-      "changed": true,
-      "storyId": "opec-plus-freezes-q1-2027-targets-capacity-dispute-nov-29-2026"
-    },
-    {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "No change: Monday's full session is the test.",
-      "changed": false
+      "line": "Futures edged higher before the first full session after the rally.",
+      "changed": true,
+      "storyId": "futures-edge-up-asia-surges-first-full-week-nov-30-2026"
+    },
+    {
+      "id": "opec-2027",
+      "title": "OPEC+ and 2027 oil quotas",
+      "line": "Baseline decision pushed to June; Q1 quotas unchanged.",
+      "changed": true,
+      "storyId": "opec-plus-freezes-q1-2027-targets-capacity-dispute-nov-29-2026"
     },
     {
       "id": "nvidia-rating",
@@ -46,26 +47,20 @@
     {
       "id": "anthropic-ipo",
       "title": "Anthropic's IPO",
-      "line": "Index inclusion dates are set: MSCI Nov. 30 close, Russell Dec. 11.",
-      "changed": true,
-      "storyId": "anthropic-index-inclusion-msci-nov-30-russell-dec-11-2026"
+      "line": "MSCI inclusion takes effect at today's close.",
+      "changed": false
     }
   ],
   "feature": {
-    "kind": "long-read",
-    "date": "2026-11-29",
-    "title": "1973: the week oil became a weapon",
+    "kind": "week-ahead",
+    "date": "2026-11-30",
+    "title": "The week ahead: can the rally survive a full session?",
     "body": [
-      "In October 1973, after the Yom Kippur War began, Arab members of OPEC cut output and imposed an embargo on countries that backed Israel. The price of oil, about $3 a barrel before, roughly quadrupled within months.",
-      "The shock showed how dependent rich economies were on a few producers. It fed inflation, slowed growth and helped create the term stagflation: rising prices with a weak economy.",
-      "OPEC itself had existed since 1960. After 1973 it became a symbol of how a group of producers could set the price by setting the supply.",
-      "Today's OPEC+ is bigger, with Russia and others, and it works mainly through quotas. When members dispute baselines, as they did this week, it shows the limits of the cartel: a quota only works if members agree to it. For a trader, the thing to watch is not the headline number but who has spare capacity, and who is cheating."
+      "Last week the S&P 500 gained 5.6% in a holiday-shortened week. This week starts with the first full trading session since then, which is the real test: Friday's half-day had thin volume.",
+      "On Monday's calendar is a flow event: Anthropic joins MSCI's large-cap index at the close, and index funds have to buy.",
+      "Oil is the other thing to watch. OPEC+ kept Q1 quotas unchanged and pushed the baseline decision to June, so supply policy is a question mark. Oil feeds inflation, which feeds the Fed.",
+      "Later in the week I could not confirm exact data release dates, so check the BLS and ISM calendars. Fed officials are in their blackout period before the Dec. 8-9 meeting, so there should be no Fed speeches to move rates. The desk question for the week: do buyers show up on normal volume?"
     ]
-  },
-  "numberOfDay": {
-    "value": "1 quarter",
-    "label": "How far ahead OPEC+ froze its output targets, instead of a full year",
-    "why": "The capacity review stalled, so the real quota decision slips into 2027."
   },
   "calendar": [
     {
@@ -242,22 +237,22 @@
     {
       "id": "opec-plus-freezes-q1-2027-targets-capacity-dispute-nov-29-2026",
       "beat": "energy",
-      "headline": "OPEC+ freezes oil output targets for the first quarter of 2027, putting off a full-year quota deal",
-      "dek": "The group had planned to set 2027 quotas after its first capacity review. Delegates say Iraq and Kazakhstan disputed their numbers, and Iran war uncertainty did the rest.",
+      "headline": "OPEC+ pushes its production-baseline decision to June as rifts show; Brent is near $97",
+      "dek": "After Sunday's meeting, reports say the group kept Q1 2027 quotas unchanged and delayed the capacity review into 2027. Oil is still on track for its first monthly drop since June.",
       "importance": 4,
       "depth": "full",
       "developing": false,
       "publishedAt": "2026-11-29T11:53:00-05:00",
-      "updatedAt": "2026-11-29T11:53:00-05:00",
+      "updatedAt": "2026-11-30T06:54:00-05:00",
+      "updateNote": "Added the June deferral and Monday's oil prices.",
       "readMinutes": 2,
       "tldr": [
-        "Delegates said OPEC+ would hold output targets unchanged for Q1 2027 at Sunday's meeting, instead of setting quotas for the full year.",
-        "The capacity review stalled after Iraq and Kazakhstan argued their assessed capacity was too low; current quotas expire at the end of 2026.",
-        "I did not find the official OPEC statement, so details come from Reuters-based press reports."
+        "OPEC+ did not agree on production baselines and, per CNBC, postponed the decision until June; Q1 2027 quotas stay unchanged.",
+        "Brent was reported about 1.3% higher near $96.72 and WTI near $84.20, but oil is set for its first monthly decline since June."
       ],
       "whatHappened": [
-        "OPEC+ met on Sunday and, delegates said, agreed to keep its oil output targets flat for the first quarter of 2027. The alliance had intended to set new 2027 [[quotas|quota]] at the meeting, after its first-ever [[capacity review]] of member production.",
-        "Reports say the review stalled after Iraq and Kazakhstan challenged capacity assessments they saw as too low. Delegates also pointed to uncertainty from the conflict with Iran. Current quotas expire at the end of 2026. A separate statement from seven members who have been raising output monthly made no direct mention of 2027 targets."
+        "Details of Sunday's meeting are clearer. OPEC+ kept its Q1 2027 [[quotas|quota]] unchanged and extended its [[capacity review]] into 2027, with a decision on baselines postponed until June, according to CNBC. Earlier reports said Iraq and Kazakhstan had disputed their assessed capacity.",
+        "On Monday morning Brent was about 1.3% higher near $96.72 and WTI near $84.20, though CNBC said oil was still on course for its first monthly decline since June. I could not find the official OPEC statement."
       ],
       "background": [
         "A quota is a cap on how much each member may pump. Because quotas are set against each country's capacity, a review that lowers a country's number lowers what it may produce, so every member has a reason to argue. The meeting showed that fight is unresolved.",
@@ -310,12 +305,12 @@
       ],
       "sources": [
         {
-          "name": "Reuters via Investing.com: OPEC+ set to keep Q1 2027 oil output targets unchanged",
-          "url": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554"
+          "name": "CNBC: Oil set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
         },
         {
-          "name": "Daily Sabah: 7 OPEC+ nations skip to mention any 2027 quotas after meeting",
-          "url": "https://www.dailysabah.com/business/energy/7-opec-nations-skip-to-mention-any-2027-quotas-after-meeting"
+          "name": "Reuters via Investing.com: OPEC+ set to keep Q1 2027 oil output targets unchanged",
+          "url": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554"
         }
       ]
     },
@@ -349,6 +344,86 @@
         {
           "name": "Stocktwits: ANT's debut won't immediately move the needle, says Morningstar",
           "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-s-1-5-t-debut-won-t-immediately-move-the-needle-for-nasdaq-s-and-p-500-says-morningstar-here-s-why/cNbLC69R9iZ"
+        }
+      ]
+    },
+    {
+      "id": "futures-edge-up-asia-surges-first-full-week-nov-30-2026",
+      "beat": "markets",
+      "headline": "US futures point higher at the start of a full trading week as Asia surges and oil steadies",
+      "dek": "Futures were up modestly after last week's 5% rally, Asian chip markets led, and oil rose after OPEC+ left its decisions for later. Monday is the first full session since the rally.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-11-30T06:54:00-05:00",
+      "updatedAt": "2026-11-30T06:54:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "Per CNBC and other premarket reports, S&P 500 futures were up about **0.4%** and Nasdaq-100 futures about **0.8% to 0.9%** before the open.",
+        "Asia was strong: Japan's Nikkei rose about 1.8% and Korea's Kospi roughly 4.8% (one report had its close higher), while European futures also pointed up.",
+        "Brent was reported near $96.72 and WTI near $84.20, with oil set for its first monthly decline since June."
+      ],
+      "whatHappened": [
+        "U.S. [[futures]] pointed to a modestly higher open on Monday, the first full session after last week's rally of more than 5% in the S&P 500. CNBC's live coverage had Nasdaq-100 futures up about 0.8% and S&P 500 futures up about 0.4%; another premarket report had similar moves.",
+        "Overnight in Asia, the Nikkei 225 gained about 1.8% and the Kospi roughly 4.8%, although a separate report put South Korea's close higher still. European futures were up about 0.6%. Oil rose about 1.3% after the OPEC+ meeting (see the OPEC story), with Brent near $96.72. I could not find the pre-open data calendar for this week, so I'm not listing releases."
+      ],
+      "background": [
+        "Futures trade almost around the clock, so they show where traders expect stocks to open. A small gap up after a 5% weekly gain says the market is not giving much back yet, but it says little about whether the gains stick.",
+        "The key test is the first full session: Friday was a half-day with thin volume. Normal volume tells you whether buyers are still there."
+      ],
+      "whyItMatters": [
+        "Monday decides whether last week's rebound is a move or an echo of a thin holiday session. Watch whether chips keep leading and whether bond yields and oil stay calm."
+      ],
+      "views": [
+        {
+          "camp": "The rally has legs",
+          "thesis": "Asia's strength and positive futures show buyers are still there.",
+          "argument": "Chips led abroad, and all 11 S&P sectors rose Friday, which points to broad buying."
+        },
+        {
+          "camp": "Wait for volume",
+          "thesis": "A modest futures gain is not confirmation.",
+          "argument": "Futures are thin overnight; only a full session with normal volume shows who is really buying."
+        }
+      ],
+      "interview": {
+        "question": "S&P futures are up 0.4% after a 5.6% weekly gain. What do you do with that?",
+        "answer": "My view is that it tells me little yet. The reason is that overnight futures trade on thin volume, and a small gap up after a big rally is not confirmation. I'd change my mind if the cash session holds the gains with normal volume and strong breadth.",
+        "followUp": {
+          "question": "What does Kospi up nearly 5% tell you?",
+          "answer": "That chip and AI buying is global, not only a U.S. story. It also shows how volatile the group is, since a move that size can reverse."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "futures",
+          "definition": "Contracts on an index that trade nearly around the clock, so they show where stocks are expected to open.",
+          "example": "If S&P futures are up 0.4% at 7 AM, the cash market usually opens near that."
+        },
+        {
+          "term": "breadth",
+          "definition": "How many stocks or sectors take part in a move.",
+          "example": "All 11 S&P sectors rising on Friday was broad."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Mon 9:30 AM ET",
+          "what": "The first full session after the rally."
+        },
+        {
+          "when": "Mon 4:00 PM ET",
+          "what": "Anthropic joins MSCI's large-cap index at the close."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Stock market today, live updates (Nov. 29-30)",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Finwire: Premarket: stocks bounce in a risk-heavy week",
+          "url": "https://finwire.io/news/stock-markets-news/premarket-stocks-bounce-in-risk-heavy-week-nvidia-back-in-spotlight"
         }
       ]
     }
