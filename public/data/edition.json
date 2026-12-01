@@ -1,71 +1,47 @@
 {
   "version": 2,
-  "id": "2026-11-30-pm",
-  "number": 85,
-  "editionType": "pm",
-  "publishedAt": "2026-11-30T16:53:00-05:00",
-  "checkedAt": "2026-11-30T16:53:00-05:00",
-  "nextRunAt": "2026-12-01T06:52:00-05:00",
-  "lead": "tech-lifts-nasdaq-1-45-percent-november-ends-down-nov-30-2026",
+  "id": "2026-12-01-am",
+  "number": 86,
+  "editionType": "am",
+  "publishedAt": "2026-12-01T06:54:00-05:00",
+  "checkedAt": "2026-12-01T06:54:00-05:00",
+  "nextRunAt": "2026-12-01T16:52:00-05:00",
+  "lead": "huang-closed-door-house-interviews-dec-1-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** Nasdaq +1.45%, S&P 500 about +0.65%, Dow +0.1%; tech led.",
-      "**Month:** S&P 500 -2.8%, Nasdaq -3.5%, Dow -1.5% in November.",
-      "**Nvidia:** Huang's House interviews were set for Tuesday in mid-November reports; unconfirmed since his reinstatement.",
-      "**Friday:** the November jobs report, with a possible Dec. 9 Fed hike in focus."
+      "**Nvidia:** Huang's closed-door House interview is scheduled for today; counsel follows Wednesday.",
+      "**Senate:** the requested Dec. 3 public hearing is unconfirmed.",
+      "**Stocks:** the S&P 500 had a third straight monthly loss in November, per CNBC; futures edged up.",
+      "**Friday:** the jobs report, then the Fed meeting on Dec. 8-9."
     ],
-    "mood": "A cautious win: buyers held up on a full session, but the market is narrow and the month still ended down."
-  },
-  "tape": {
-    "asOf": "Mon close",
-    "items": [
-      {
-        "label": "S&P 500",
-        "value": "7,344.7",
-        "change": "+0.65%",
-        "direction": "up"
-      },
-      {
-        "label": "Nasdaq",
-        "value": "24,479.21",
-        "change": "+1.45%",
-        "direction": "up"
-      },
-      {
-        "label": "Dow",
-        "value": "50,823.73",
-        "change": "+0.1%",
-        "direction": "up"
-      }
-    ]
+    "mood": "Calm on the surface, but the biggest stock in the market has a Washington problem."
   },
   "storylines": [
     {
-      "id": "market-selloff",
-      "title": "The market selloff and rebound",
-      "line": "The rally held its first full session on tech; November still closed down.",
-      "changed": true,
-      "storyId": "tech-lifts-nasdaq-1-45-percent-november-ends-down-nov-30-2026"
-    },
-    {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "House interviews were reported for Dec. 1-2; unconfirmed since Huang's reinstatement.",
+      "line": "Huang's House interview is today; the Senate date is unconfirmed.",
       "changed": true,
-      "storyId": "nvidia-moodys-aa1-outlook-stable-nov-27-2026"
+      "storyId": "huang-closed-door-house-interviews-dec-1-2026"
+    },
+    {
+      "id": "market-selloff",
+      "title": "The market selloff and rebound",
+      "line": "The S&P 500 had a third straight monthly loss; futures edged up.",
+      "changed": true
     },
     {
       "id": "opec-2027",
       "title": "OPEC+ and 2027 oil quotas",
-      "line": "No change: the baseline decision is pushed to June.",
+      "line": "No change: baseline decision pushed to June.",
       "changed": false
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "Focus is Friday's jobs report; one report flags a possible hike on Dec. 9.",
-      "changed": true
+      "line": "No change: Friday's jobs report, then the Dec. 8-9 meeting.",
+      "changed": false
     },
     {
       "id": "anthropic-ipo",
@@ -75,33 +51,45 @@
     }
   ],
   "feature": {
-    "kind": "week-ahead",
-    "date": "2026-11-30",
-    "title": "The week ahead: can the rally survive a full session?",
+    "kind": "explainer",
+    "date": "2026-12-01",
+    "title": "Rating versus outlook: what Moody's actually told you about Nvidia",
     "body": [
-      "Last week the S&P 500 gained 5.6% in a holiday-shortened week. This week starts with the first full trading session since then, which is the real test: Friday's half-day had thin volume.",
-      "On Monday's calendar is a flow event: Anthropic joins MSCI's large-cap index at the close, and index funds have to buy.",
-      "Oil is the other thing to watch. OPEC+ kept Q1 quotas unchanged and pushed the baseline decision to June, so supply policy is a question mark. Oil feeds inflation, which feeds the Fed.",
-      "Later in the week I could not confirm exact data release dates, so check the BLS and ISM calendars. Fed officials are in their blackout period before the Dec. 8-9 meeting, so there should be no Fed speeches to move rates. The desk question for the week: do buyers show up on normal volume?"
+      "A credit rating is a grade for how likely a company is to repay its debt. Moody's top grade is Aaa, and Aa1 is the next one down, so Nvidia is near the top.",
+      "An outlook is different: it says which way the rating is likely to go over the next year or two. It can be positive, stable or negative. On Nov. 18, Moody's kept Nvidia at Aa1 but moved the outlook to stable from positive.",
+      "That changes the story from \"an upgrade may be coming\" to \"no change expected\". The rating itself did not move, and the news was about governance, not finances.",
+      "For a desk, the point is that agencies often signal before they act. A negative outlook is a warning that a downgrade is possible, while a stable outlook means the agency expects the status quo. When you hear about a rating action, ask which of the three things changed: the rating, the outlook, or a watch."
     ]
   },
   "numberOfDay": {
-    "value": "-2.8%",
-    "label": "The S&P 500's change in November, even after a 5.6% gain last week",
-    "why": "The rally recovered only part of the month's volatility."
+    "value": "3",
+    "label": "Consecutive monthly losses for the S&P 500 through November, per CNBC",
+    "why": "Even after a 5.6% rally last week, the month closed lower."
   },
   "calendar": [
     {
       "date": "2026-12-01",
       "time": "TBD",
-      "label": "Huang House interviews (reported)",
-      "why": "Unconfirmed since his reinstatement."
+      "label": "Huang House interviews (closed-door)",
+      "why": "Three House committees; transcripts are not public."
+    },
+    {
+      "date": "2026-12-02",
+      "time": "TBD",
+      "label": "Nvidia general counsel House interview",
+      "why": "Scheduled by the same committees."
+    },
+    {
+      "date": "2026-12-03",
+      "time": "TBD",
+      "label": "Requested Senate Banking hearing",
+      "why": "Unconfirmed."
     },
     {
       "date": "2026-12-04",
       "time": "8:30 AM ET",
       "label": "November jobs report",
-      "why": "Release date and time not confirmed; Friday per reports."
+      "why": "Date and time not confirmed."
     },
     {
       "date": "2026-12-09",
@@ -123,44 +111,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "nvidia-moodys-aa1-outlook-stable-nov-27-2026",
-      "beat": "markets",
-      "headline": "Huang is due before House committees Tuesday and Nvidia's counsel Wednesday; a Senate date is unconfirmed",
-      "dek": "Reports from mid-November set the interviews, before the board reinstated Huang on Nov. 23. I could not confirm that the dates still hold.",
-      "importance": 3,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-11-27T16:56:00-05:00",
-      "updatedAt": "2026-11-30T16:53:00-05:00",
-      "updateNote": "Added the congressional dates reported in mid-November.",
-      "readMinutes": 1,
-      "tldr": [
-        "Three House committees asked Huang for closed-door interviews on Dec. 1 and Nvidia's general counsel on Dec. 2, per a mid-November report.",
-        "A Senate Banking request for a Dec. 3 public hearing is not confirmed; the schedule predates the board's Nov. 23 reinstatement of Huang."
-      ],
-      "whatHappened": [
-        "Reports from mid-November said three House committees asked Jensen Huang for closed-door transcribed interviews on Dec. 1 about Chinese access to Nvidia's advanced chips and national-security risks, and Nvidia's general counsel for Dec. 2. Axios reported that Huang agreed to face Congress.",
-        "The Senate Banking Chairman separately asked Huang to appear at a Dec. 3 public hearing; the House statement does not mention that date, so I treat it as unconfirmed. These reports predate the board's Nov. 23 announcement that Huang was reinstated as CEO, and I found nothing after that on whether the dates still hold."
-      ],
-      "whyItMatters": [
-        "The rating is still very high, so this is not a funding problem. A stable outlook means an upgrade is no longer expected soon. It also shows that governance, not earnings, is the open question for Nvidia, and the next signals are the CEO choice and the board's investigation."
-      ],
-      "sources": [
-        {
-          "name": "Axios: Jensen Huang agrees to face Congress over Nvidia scandal",
-          "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
-        },
-        {
-          "name": "Fourweekmba: Huang faces 3 House panels Dec. 1",
-          "url": "https://fourweekmba.com/ai-huang-faces-3-house-panels-dec-1-20-days-after-nvidia-exit/"
-        },
-        {
-          "name": "SEC 8-K: NVIDIA press release (Nov. 23)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
-        }
-      ]
-    },
     {
       "id": "opec-plus-freezes-q1-2027-targets-capacity-dispute-nov-29-2026",
       "beat": "energy",
@@ -372,6 +322,94 @@
         {
           "name": "CNBC: Stock market news for Nov. 30, 2026",
           "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "id": "huang-closed-door-house-interviews-dec-1-2026",
+      "beat": "policy",
+      "headline": "Huang sits for closed-door House interviews today on China chip access; Nvidia's counsel goes Wednesday",
+      "dek": "Three House committees scheduled transcribed interviews. The sessions are private, so nothing may be public until the committees release a transcript.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-01T06:54:00-05:00",
+      "updatedAt": "2026-12-01T06:54:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "The House Foreign Affairs, Intelligence and China select committees scheduled Huang for **Dec. 1** and Nvidia general counsel Tim Teter for **Dec. 2**, per the committees' statement as reported.",
+        "The committees want answers on Chinese access to Nvidia's advanced chips and on reports of a possible Chinese intelligence asset; the board reinstated Huang as CEO on Nov. 23.",
+        "A Senate Banking request for a public hearing on Dec. 3 is still not confirmed."
+      ],
+      "whatHappened": [
+        "Jensen Huang is scheduled to appear today for a transcribed, closed-door interview with three House committees (Foreign Affairs, Intelligence and the China select committee). Nvidia's general counsel, Tim Teter, is set for Dec. 2. The chairs said they want answers about Chinese access to Nvidia's advanced chips and about reports of a possible Chinese intelligence asset. Huang agreed to appear on Nov. 17 after the chairs threatened a subpoena.",
+        "Huang resigned as CEO in mid-November, and Nvidia's board reinstated him on Nov. 23. Separately, Senate Banking Chairman Tim Scott asked Huang to appear at a public hearing on Dec. 3; one report says Huang has not publicly accepted, and I found no report of a subpoena. Reports on a later Lutnick date conflict. I found no coverage yet of what happens in today's session."
+      ],
+      "background": [
+        "A transcribed interview is a staff-led, closed-door session whose answers are recorded and may be released later. It is less formal than a public hearing, so there is usually no live testimony for markets to react to.",
+        "For investors, the risk is in what comes out later: transcripts, referrals, or new export restrictions on chips to China. Nvidia is the market's largest and most closely watched stock, so a policy shock around it can move the whole index."
+      ],
+      "whyItMatters": [
+        "Nvidia's governance and China exposure are open questions even with the CEO back. Congress controls the headlines, and export rules could change what Nvidia can sell."
+      ],
+      "views": [
+        {
+          "camp": "Headline noise",
+          "thesis": "Closed-door interviews rarely change the business.",
+          "argument": "Nvidia's board has reinstated Huang and said it saw no national security risk; nothing is public from today."
+        },
+        {
+          "camp": "A real policy risk",
+          "thesis": "The probe could lead to chip-export limits.",
+          "argument": "The committees are focused on Chinese access to chips, which is revenue Nvidia cares about."
+        }
+      ],
+      "interview": {
+        "question": "Nvidia's CEO is being questioned by Congress behind closed doors. How do you think about the stock?",
+        "answer": "My view is that the near-term risk is headline-driven, not earnings-driven. The reason is that closed-door sessions rarely give the market new facts the same day. I'd change my mind if a transcript or new export rules show real revenue at risk.",
+        "followUp": {
+          "question": "What would you watch first?",
+          "answer": "Any statement from the committees, news on export rules, and whether the Senate hearing is confirmed."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "transcribed interview",
+          "definition": "A recorded question-and-answer session with congressional staff, often closed to the public.",
+          "example": "Huang's session with three House committees."
+        },
+        {
+          "term": "export controls",
+          "definition": "Government limits on selling certain technology, such as advanced chips, to other countries.",
+          "example": "Limits on advanced AI chip sales to China."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed Dec 2",
+          "what": "Nvidia's general counsel is scheduled for a House interview."
+        },
+        {
+          "when": "Thu Dec 3",
+          "what": "Requested Senate Banking hearing (unconfirmed)."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Axios: Jensen Huang agrees to face Congress over Nvidia scandal",
+          "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+        },
+        {
+          "name": "Al Jazeera: Jensen Huang agrees to testify before US House",
+          "url": "https://www.aljazeera.com/economy/2026/11/17/jensen-huang-to-testify-before-us-house-committees-next-month"
+        },
+        {
+          "name": "Fortune: Senate Banking Committee summons Huang and Lutnick",
+          "url": "https://fortune.com/2026/11/13/senate-banking-committee-nvidia-jensen-huang-howard-lutnick/"
+        },
+        {
+          "name": "SEC 8-K: NVIDIA press release (Nov. 23)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
         }
       ]
     }

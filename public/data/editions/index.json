@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-01-am",
+      "number": 86,
+      "editionType": "am",
+      "publishedAt": "2026-12-01T06:54:00-05:00",
+      "lead": "Huang sits for closed-door House interviews today on China chip access; Nvidia's counsel goes Wednesday",
+      "stories": 4
+    },
+    {
       "id": "2026-11-30-pm",
       "number": 85,
       "editionType": "pm",
