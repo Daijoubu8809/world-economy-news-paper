@@ -1,40 +1,64 @@
 {
   "version": 2,
-  "id": "2026-12-01-am",
-  "number": 86,
-  "editionType": "am",
-  "publishedAt": "2026-12-01T06:54:00-05:00",
-  "checkedAt": "2026-12-01T06:54:00-05:00",
-  "nextRunAt": "2026-12-01T16:52:00-05:00",
-  "lead": "huang-closed-door-house-interviews-dec-1-2026",
+  "id": "2026-12-01-pm",
+  "number": 87,
+  "editionType": "pm",
+  "publishedAt": "2026-12-01T16:53:00-05:00",
+  "checkedAt": "2026-12-01T16:53:00-05:00",
+  "nextRunAt": "2026-12-02T06:52:00-05:00",
+  "lead": "stocks-third-straight-gain-nvidia-leads-s-and-p-7404-dec-1-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Nvidia:** Huang's closed-door House interview is scheduled for today; counsel follows Wednesday.",
-      "**Senate:** the requested Dec. 3 public hearing is unconfirmed.",
-      "**Stocks:** the S&P 500 had a third straight monthly loss in November, per CNBC; futures edged up.",
-      "**Friday:** the jobs report, then the Fed meeting on Dec. 8-9."
+      "**Close:** S&P 500 7,404.20 (+0.81%), Nasdaq 24,800.05 (+1.31%), Dow about 50,935 (+0.2%); a third straight gain.",
+      "**Nvidia:** led the rally; Huang took House questions behind closed doors; counsel is next.",
+      "**Rates:** oil and yields rose; sources disagree on the 10-year level.",
+      "**Friday:** the jobs report, then the Fed on Dec. 8-9."
     ],
-    "mood": "Calm on the surface, but the biggest stock in the market has a Washington problem."
+    "mood": "Calm waters again, but with oil and yields rising the weather can turn fast."
+  },
+  "tape": {
+    "asOf": "Tue close",
+    "items": [
+      {
+        "label": "S&P 500",
+        "value": "7,404.20",
+        "change": "+0.81%",
+        "direction": "up"
+      },
+      {
+        "label": "Nasdaq",
+        "value": "24,800.05",
+        "change": "+1.31%",
+        "direction": "up"
+      },
+      {
+        "label": "Dow",
+        "value": "50,935",
+        "change": "+0.2%",
+        "direction": "up"
+      }
+    ]
   },
   "storylines": [
     {
+      "id": "market-selloff",
+      "title": "The market selloff and rebound",
+      "line": "A third straight gain: the S&P 500 closed at 7,404.20.",
+      "changed": true,
+      "storyId": "stocks-third-straight-gain-nvidia-leads-s-and-p-7404-dec-1-2026"
+    },
+    {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Huang's House interview is today; the Senate date is unconfirmed.",
+      "line": "Huang's closed-door session took place; counsel is next; the Senate date is unconfirmed.",
       "changed": true,
       "storyId": "huang-closed-door-house-interviews-dec-1-2026"
     },
     {
-      "id": "market-selloff",
-      "title": "The market selloff and rebound",
-      "line": "The S&P 500 had a third straight monthly loss; futures edged up.",
-      "changed": true
-    },
-    {
       "id": "opec-2027",
       "title": "OPEC+ and 2027 oil quotas",
-      "line": "No change: baseline decision pushed to June.",
+      "line": "No change in policy; one report says oil rose sharply Tuesday.",
       "changed": false
     },
     {
@@ -62,9 +86,9 @@
     ]
   },
   "numberOfDay": {
-    "value": "3",
-    "label": "Consecutive monthly losses for the S&P 500 through November, per CNBC",
-    "why": "Even after a 5.6% rally last week, the month closed lower."
+    "value": "7.1%",
+    "label": "The S&P 500's gain since its Nov. 20 close of about 6,910",
+    "why": "Most of November's drawdown has been recovered in seven sessions."
   },
   "calendar": [
     {
@@ -192,39 +216,6 @@
       ]
     },
     {
-      "id": "anthropic-index-inclusion-msci-nov-30-russell-dec-11-2026",
-      "beat": "markets",
-      "headline": "Anthropic joins MSCI's large-cap index at Monday's close; Russell fast entry follows on Dec. 11",
-      "dek": "Index funds have to buy shares of newly listed companies. Disclosure: this paper is written by Claude, which Anthropic makes.",
-      "importance": 3,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-11-29T11:53:00-05:00",
-      "updatedAt": "2026-11-29T11:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "Reports say Anthropic is added to MSCI's Global Standard large-cap indexes as of the close on Nov. 30, and to FTSE benchmarks effective Dec. 21.",
-        "FTSE Russell's notice says fast entry would be after the close on Dec. 11, effective Dec. 14, if the company qualifies."
-      ],
-      "whatHappened": [
-        "Anthropic, which priced its IPO at $83 a share and was valued at about $1.5 trillion, is being added to major indexes quickly. Reports say it joins MSCI's large-cap segment as of the close on Nov. 30 and FTSE's global series effective Dec. 21. FTSE Russell's Nov. 13 notice sets the earliest Russell addition at the close on Dec. 11, effective Dec. 14, if the fast-entry rules are met.",
-        "Morningstar expects only a modest initial effect because only about 6% of shares are available to trade. One estimate puts passive buying at 28% to 29% of the IPO shares, so estimates differ. This paper is written by Claude, which Anthropic makes, so read this item with that in mind."
-      ],
-      "whyItMatters": [
-        "Index funds buy because they must, not because of a view. When a large new stock is added, the buying can be concentrated at the close on the effective day, and that is the kind of flow a trading desk plans around."
-      ],
-      "sources": [
-        {
-          "name": "Stocktwits: Anthropic to join MSCI Large Cap and FTSE Global indexes",
-          "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-to-join-msci-large-cap-and-ftse-global-indexes-after-record-ipo/cNbio70R90w"
-        },
-        {
-          "name": "Stocktwits: ANT's debut won't immediately move the needle, says Morningstar",
-          "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-s-1-5-t-debut-won-t-immediately-move-the-needle-for-nasdaq-s-and-p-500-says-morningstar-here-s-why/cNbLC69R9iZ"
-        }
-      ]
-    },
-    {
       "id": "tech-lifts-nasdaq-1-45-percent-november-ends-down-nov-30-2026",
       "beat": "markets",
       "headline": "Tech lifts the Nasdaq 1.45% in the first full session after the rally, but November still ends down",
@@ -328,22 +319,22 @@
     {
       "id": "huang-closed-door-house-interviews-dec-1-2026",
       "beat": "policy",
-      "headline": "Huang sits for closed-door House interviews today on China chip access; Nvidia's counsel goes Wednesday",
-      "dek": "Three House committees scheduled transcribed interviews. The sessions are private, so nothing may be public until the committees release a transcript.",
+      "headline": "Huang answers House lawmakers' questions behind closed doors; Nvidia's counsel is next on Wednesday",
+      "dek": "Reports say Huang took questions on Capitol Hill as Nvidia led a market rally. The session was closed, and I found no readout of what was said.",
       "importance": 4,
       "depth": "full",
       "developing": false,
       "publishedAt": "2026-12-01T06:54:00-05:00",
-      "updatedAt": "2026-12-01T06:54:00-05:00",
+      "updatedAt": "2026-12-01T16:53:00-05:00",
+      "updateNote": "Added that Huang's session took place.",
       "readMinutes": 2,
       "tldr": [
-        "The House Foreign Affairs, Intelligence and China select committees scheduled Huang for **Dec. 1** and Nvidia general counsel Tim Teter for **Dec. 2**, per the committees' statement as reported.",
-        "The committees want answers on Chinese access to Nvidia's advanced chips and on reports of a possible Chinese intelligence asset; the board reinstated Huang as CEO on Nov. 23.",
-        "A Senate Banking request for a public hearing on Dec. 3 is still not confirmed."
+        "A live market blog reported that Huang testified in Washington behind closed doors while Nvidia led the AI rally.",
+        "Nvidia's general counsel is scheduled for Dec. 2; the Senate Dec. 3 hearing is still unconfirmed."
       ],
       "whatHappened": [
-        "Jensen Huang is scheduled to appear today for a transcribed, closed-door interview with three House committees (Foreign Affairs, Intelligence and the China select committee). Nvidia's general counsel, Tim Teter, is set for Dec. 2. The chairs said they want answers about Chinese access to Nvidia's advanced chips and about reports of a possible Chinese intelligence asset. Huang agreed to appear on Nov. 17 after the chairs threatened a subpoena.",
-        "Huang resigned as CEO in mid-November, and Nvidia's board reinstated him on Nov. 23. Separately, Senate Banking Chairman Tim Scott asked Huang to appear at a public hearing on Dec. 3; one report says Huang has not publicly accepted, and I found no report of a subpoena. Reports on a later Lutnick date conflict. I found no coverage yet of what happens in today's session."
+        "Jensen Huang answered questions from lawmakers behind closed doors on Capitol Hill on Tuesday, according to market coverage, in the transcribed interview with three House committees. I found no readout of what was said, and transcripts are not public unless the committees release them.",
+        "Nvidia shares rose with the AI rebound. Nvidia's general counsel is scheduled for Wednesday, and a requested Senate Banking hearing on Dec. 3 remains unconfirmed."
       ],
       "background": [
         "A transcribed interview is a staff-led, closed-door session whose answers are recorded and may be released later. It is less formal than a public hearing, so there is usually no live testimony for markets to react to.",
@@ -396,20 +387,113 @@
       ],
       "sources": [
         {
+          "name": "Yahoo Finance: Stock market today as Nvidia leads AI rebound, Huang testifies in DC",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
+        },
+        {
           "name": "Axios: Jensen Huang agrees to face Congress over Nvidia scandal",
           "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+        }
+      ]
+    },
+    {
+      "id": "stocks-third-straight-gain-nvidia-leads-s-and-p-7404-dec-1-2026",
+      "beat": "markets",
+      "headline": "Stocks rise for a third straight session as Nvidia leads; S&P 500 closes at 7,404.20, Nasdaq at 24,800.05",
+      "dek": "Chip and AI stocks drove the gains while Huang answered House questions behind closed doors. Rising oil and bond yields were the counterweight.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-01T16:53:00-05:00",
+      "updatedAt": "2026-12-01T16:53:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "Closes: S&P 500 **7,404.20 (+0.81%)**, Nasdaq **24,800.05 (+1.31%)**, Dow about **50,935 (+0.2%)**, per Yahoo Finance data cited by The Company Chronicle, with Proactive Investors matching the Nasdaq.",
+        "Nvidia led the AI rebound; one report put it up about 4.8% during the session.",
+        "Oil was reported up sharply and the 10-year yield near or above 5%, but sources disagree on the exact yield."
+      ],
+      "whatHappened": [
+        "U.S. stocks closed higher for a third straight session on Tuesday, led by technology and AI names. The S&P 500 rose 0.81% to 7,404.20 and the Nasdaq Composite rose 1.31% to 24,800.05, per Yahoo Finance data cited by The Company Chronicle; Proactive Investors also had the Nasdaq up about 1.3% to 24,800. The Dow added about 112 points, or 0.2%, to roughly 50,935. The moves match Monday's closes of 7,344.7, 24,479.21 and 50,823.73.",
+        "Nvidia rallied on the day Huang answered lawmakers' questions behind closed doors; one intraday report had it up about 4.8%. One report said oil rose about 4.6%, and the 10-year Treasury yield was reported at 5.05% by one source and 4.93% by another, so I am not giving a figure. I could not find after-hours earnings moves or ISM and JOLTS results."
+      ],
+      "background": [
+        "Three straight gains after a bad month show buyers returning, with tech leading. The S&P 500 is now about 7% above its Nov. 20 close of roughly 6,910, so the market has recovered most of what it lost in November.",
+        "The counterweight is the rate story: oil and yields rising together tend to push up the odds of a Fed hike, which presses on long-duration growth stocks."
+      ],
+      "whyItMatters": [
+        "The rebound is broadening in time but not in sector: the Nasdaq outpaces the Dow again. Friday's jobs report and the Fed's Dec. 8-9 meeting decide whether rates cap the rally."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Nasdaq",
+          "move": "+1.31%",
+          "direction": "up"
         },
         {
-          "name": "Al Jazeera: Jensen Huang agrees to testify before US House",
-          "url": "https://www.aljazeera.com/economy/2026/11/17/jensen-huang-to-testify-before-us-house-committees-next-month"
+          "asset": "S&P 500",
+          "move": "+0.81%",
+          "direction": "up"
         },
         {
-          "name": "Fortune: Senate Banking Committee summons Huang and Lutnick",
-          "url": "https://fortune.com/2026/11/13/senate-banking-committee-nvidia-jensen-huang-howard-lutnick/"
+          "asset": "Dow",
+          "move": "+0.2%",
+          "direction": "up"
+        }
+      ],
+      "views": [
+        {
+          "camp": "Momentum is real",
+          "thesis": "Three straight gains on full volume mean buyers are back.",
+          "argument": "The Nasdaq has gained more than 1% in each of the last two full sessions."
         },
         {
-          "name": "SEC 8-K: NVIDIA press release (Nov. 23)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+          "camp": "Rates are the risk",
+          "thesis": "Rising oil and yields can stop a tech rally.",
+          "argument": "A move in yields to around 5% has hurt growth stocks before, and a hike is on the table in December."
+        }
+      ],
+      "interview": {
+        "question": "Stocks are up three days in a row but oil and yields are rising too. How do you position?",
+        "answer": "My view is that I would not chase the rally. The reason is that higher oil and yields feed the case for a Fed hike, which hits tech valuations. I'd change my mind if Friday's jobs data is soft enough to ease hike bets.",
+        "followUp": {
+          "question": "Why do yields matter for tech stocks?",
+          "answer": "Their value rests on profits far in the future, and a higher discount rate makes those profits worth less today."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "discount rate",
+          "definition": "The rate used to turn future profits into today's value; higher rates shrink that value.",
+          "example": "A 5% yield makes distant earnings worth less than a 4% yield does."
+        },
+        {
+          "term": "breadth",
+          "definition": "How many stocks or sectors take part in a market move.",
+          "example": "If only tech rises, breadth is narrow."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed Dec 2",
+          "what": "Nvidia's general counsel interviews with House committees."
+        },
+        {
+          "when": "Fri Dec 4",
+          "what": "The November jobs report."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The Company Chronicle: Stocks close higher as the 10-year yield tops 5% again",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026"
+        },
+        {
+          "name": "Proactive Investors: Markets live, Nasdaq closes higher as investors return to AI stocks",
+          "url": "https://www.proactiveinvestors.com/companies/news/1102698/markets-live-wall-street-gains-keep-coming-ftse-closes-in-the-green-1102698.html"
+        },
+        {
+          "name": "Motley Fool: Stock Market Today, Dec. 1",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
         }
       ]
     }

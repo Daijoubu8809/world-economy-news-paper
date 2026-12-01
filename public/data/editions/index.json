@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-01-pm",
+      "number": 87,
+      "editionType": "pm",
+      "publishedAt": "2026-12-01T16:53:00-05:00",
+      "lead": "Stocks rise for a third straight session as Nvidia leads; S&P 500 closes at 7,404.20, Nasdaq at 24,800.05",
+      "stories": 4
+    },
+    {
       "id": "2026-12-01-am",
       "number": 86,
       "editionType": "am",
