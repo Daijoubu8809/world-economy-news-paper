@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-02-am",
+      "number": 88,
+      "editionType": "am",
+      "publishedAt": "2026-12-02T06:53:00-05:00",
+      "lead": "Futures turn mixed as Marvell's soft outlook meets $95 oil and a 10-year yield near 5%",
+      "stories": 5
+    },
+    {
       "id": "2026-12-01-pm",
       "number": 87,
       "editionType": "pm",

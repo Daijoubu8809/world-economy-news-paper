@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-01-pm",
-  "number": 87,
-  "editionType": "pm",
-  "publishedAt": "2026-12-01T16:53:00-05:00",
-  "checkedAt": "2026-12-01T16:53:00-05:00",
-  "nextRunAt": "2026-12-02T06:52:00-05:00",
-  "lead": "stocks-third-straight-gain-nvidia-leads-s-and-p-7404-dec-1-2026",
+  "id": "2026-12-02-am",
+  "number": 88,
+  "editionType": "am",
+  "publishedAt": "2026-12-02T06:53:00-05:00",
+  "checkedAt": "2026-12-02T06:53:00-05:00",
+  "nextRunAt": "2026-12-02T16:52:00-05:00",
+  "lead": "futures-mixed-marvell-soft-outlook-oil-95-yields-5-dec-2-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** S&P 500 7,404.20 (+0.81%), Nasdaq 24,800.05 (+1.31%), Dow about 50,935 (+0.2%); a third straight gain.",
-      "**Nvidia:** led the rally; Huang took House questions behind closed doors; counsel is next.",
-      "**Rates:** oil and yields rose; sources disagree on the 10-year level.",
-      "**Friday:** the jobs report, then the Fed on Dec. 8-9."
+      "**Futures:** Nasdaq weaker (down as much as about 1%), S&P 500 slightly lower, Dow flat after three straight gains.",
+      "**Marvell:** a soft outlook is reported; I could not verify the numbers.",
+      "**Rates and oil:** Brent near $96 and the 10-year yield above 5%, per reports.",
+      "**Policy:** a permitting-bill win is claimed; no final vote is confirmed."
     ],
-    "mood": "Calm waters again, but with oil and yields rising the weather can turn fast."
+    "mood": "The wind has picked up: three good days behind us and a soft forecast to start the fourth."
   },
   "tape": {
     "asOf": "Tue close",
@@ -44,59 +44,48 @@
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "A third straight gain: the S&P 500 closed at 7,404.20.",
+      "line": "Futures turned mixed after three straight gains, led lower by chips.",
       "changed": true,
-      "storyId": "stocks-third-straight-gain-nvidia-leads-s-and-p-7404-dec-1-2026"
+      "storyId": "futures-mixed-marvell-soft-outlook-oil-95-yields-5-dec-2-2026"
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Huang's closed-door session took place; counsel is next; the Senate date is unconfirmed.",
-      "changed": true,
-      "storyId": "huang-closed-door-house-interviews-dec-1-2026"
+      "line": "Counsel's House interview is today; I found no readout of either interview.",
+      "changed": false
     },
     {
       "id": "opec-2027",
-      "title": "OPEC+ and 2027 oil quotas",
-      "line": "No change in policy; one report says oil rose sharply Tuesday.",
+      "title": "OPEC+ and oil",
+      "line": "Brent was reported near $96; the baseline decision is pushed to June.",
       "changed": false
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "No change: Friday's jobs report, then the Dec. 8-9 meeting.",
-      "changed": false
+      "line": "The 10-year yield was reported above 5%; jobs report Friday.",
+      "changed": true
     },
     {
-      "id": "anthropic-ipo",
-      "title": "Anthropic's IPO",
-      "line": "No change: Russell fast entry is Dec. 11.",
-      "changed": false
+      "id": "permitting",
+      "title": "The permitting reform bill",
+      "line": "A win is claimed; no final vote is confirmed.",
+      "changed": true,
+      "storyId": "senate-permitting-bill-bipartisan-win-claim-unconfirmed-dec-2-2026"
     }
   ],
   "feature": {
-    "kind": "explainer",
-    "date": "2026-12-01",
-    "title": "Rating versus outlook: what Moody's actually told you about Nvidia",
+    "kind": "debate",
+    "date": "2026-12-02",
+    "title": "Debate: buy the AI dip, or wait for the 10-year?",
     "body": [
-      "A credit rating is a grade for how likely a company is to repay its debt. Moody's top grade is Aaa, and Aa1 is the next one down, so Nvidia is near the top.",
-      "An outlook is different: it says which way the rating is likely to go over the next year or two. It can be positive, stable or negative. On Nov. 18, Moody's kept Nvidia at Aa1 but moved the outlook to stable from positive.",
-      "That changes the story from \"an upgrade may be coming\" to \"no change expected\". The rating itself did not move, and the news was about governance, not finances.",
-      "For a desk, the point is that agencies often signal before they act. A negative outlook is a warning that a downgrade is possible, while a stable outlook means the agency expects the status quo. When you hear about a rating action, ask which of the three things changed: the rating, the outlook, or a watch."
+      "Setup: the S&P 500 has risen about 7% since Nov. 20, and a chipmaker's soft forecast has Nasdaq futures lower while the 10-year Treasury yield sits near 5%. Is a pullback an entry point?",
+      "The bull case: demand for AI chips is strong, Nvidia has led, and dips have been bought quickly. A soft forecast from one company is a stock story, not a trend.",
+      "The bear case: when the 10-year yield is near 5%, the discount rate on distant profits is high. Oil near $95 keeps inflation, and a December hike, in play. That combination has pressured high-valuation stocks before.",
+      "How a desk would trade it: not by picking a side but by naming the trigger. A bull would want chip guidance and Friday's jobs report to stay calm. A bear would want yields to rise above the recent range. The view is only useful with a level or a data point that would change it."
     ]
   },
-  "numberOfDay": {
-    "value": "7.1%",
-    "label": "The S&P 500's gain since its Nov. 20 close of about 6,910",
-    "why": "Most of November's drawdown has been recovered in seven sessions."
-  },
   "calendar": [
-    {
-      "date": "2026-12-01",
-      "time": "TBD",
-      "label": "Huang House interviews (closed-door)",
-      "why": "Three House committees; transcripts are not public."
-    },
     {
       "date": "2026-12-02",
       "time": "TBD",
@@ -135,86 +124,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "opec-plus-freezes-q1-2027-targets-capacity-dispute-nov-29-2026",
-      "beat": "energy",
-      "headline": "OPEC+ pushes its production-baseline decision to June as rifts show; Brent is near $97",
-      "dek": "After Sunday's meeting, reports say the group kept Q1 2027 quotas unchanged and delayed the capacity review into 2027. Oil is still on track for its first monthly drop since June.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-11-29T11:53:00-05:00",
-      "updatedAt": "2026-11-30T06:54:00-05:00",
-      "updateNote": "Added the June deferral and Monday's oil prices.",
-      "readMinutes": 2,
-      "tldr": [
-        "OPEC+ did not agree on production baselines and, per CNBC, postponed the decision until June; Q1 2027 quotas stay unchanged.",
-        "Brent was reported about 1.3% higher near $96.72 and WTI near $84.20, but oil is set for its first monthly decline since June."
-      ],
-      "whatHappened": [
-        "Details of Sunday's meeting are clearer. OPEC+ kept its Q1 2027 [[quotas|quota]] unchanged and extended its [[capacity review]] into 2027, with a decision on baselines postponed until June, according to CNBC. Earlier reports said Iraq and Kazakhstan had disputed their assessed capacity.",
-        "On Monday morning Brent was about 1.3% higher near $96.72 and WTI near $84.20, though CNBC said oil was still on course for its first monthly decline since June. I could not find the official OPEC statement."
-      ],
-      "background": [
-        "A quota is a cap on how much each member may pump. Because quotas are set against each country's capacity, a review that lowers a country's number lowers what it may produce, so every member has a reason to argue. The meeting showed that fight is unresolved.",
-        "A one-quarter freeze buys time but defers the real decision to early 2027. It also leaves the market guessing about supply, which matters while Gulf producers are still pumping below quota because of the Iran war."
-      ],
-      "whyItMatters": [
-        "Oil feeds inflation, which feeds the Fed's December decision. A freeze keeps supply policy steady for now; the risk is a messier fight over quotas next year. Monday's oil open is the first read."
-      ],
-      "views": [
-        {
-          "camp": "A sensible pause",
-          "thesis": "Holding targets avoids a mistake while the war disrupts flows.",
-          "argument": "With Gulf output below quota anyway, new targets would be mostly symbolic."
-        },
-        {
-          "camp": "A sign of strain",
-          "thesis": "A stalled capacity review shows the group is divided.",
-          "argument": "If members cannot agree on baselines, quotas for the full year will be harder to set and to enforce."
-        }
-      ],
-      "interview": {
-        "question": "OPEC+ froze targets for one quarter instead of setting 2027 quotas. What does that do to oil?",
-        "answer": "My view is that it is mildly supportive of stability but adds uncertainty about 2027. The reason is that the market now knows policy is unchanged for a quarter but not what comes after. I'd change my mind if members reach a quota deal early or if inventories build enough to force cuts.",
-        "followUp": {
-          "question": "Why would a member fight a capacity review?",
-          "answer": "Because capacity sets its share of the quota: a lower number means a lower allowed output, so it means less revenue."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "quota",
-          "definition": "A cap on how much oil a member country may produce.",
-          "example": "Quotas for OPEC+ members expire at the end of 2026."
-        },
-        {
-          "term": "capacity review",
-          "definition": "An assessment of how much each member can actually produce, used to set baselines for quotas.",
-          "example": "Iraq and Kazakhstan challenged theirs as too low."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Nov 30",
-          "what": "Oil's first reaction to the freeze."
-        },
-        {
-          "when": "Early 2027",
-          "what": "The delayed quota decision."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Oil set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
-        },
-        {
-          "name": "Reuters via Investing.com: OPEC+ set to keep Q1 2027 oil output targets unchanged",
-          "url": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554"
-        }
-      ]
-    },
     {
       "id": "tech-lifts-nasdaq-1-45-percent-november-ends-down-nov-30-2026",
       "beat": "markets",
@@ -494,6 +403,119 @@
         {
           "name": "Motley Fool: Stock Market Today, Dec. 1",
           "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+        }
+      ]
+    },
+    {
+      "id": "futures-mixed-marvell-soft-outlook-oil-95-yields-5-dec-2-2026",
+      "beat": "markets",
+      "headline": "Futures turn mixed as Marvell's soft outlook meets $95 oil and a 10-year yield near 5%",
+      "dek": "After three straight gains, premarket reports show Nasdaq futures weaker and Dow futures flat. I could not find Marvell's results themselves.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-02T06:53:00-05:00",
+      "updatedAt": "2026-12-02T06:53:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "Premarket reports have Nasdaq-100 futures down as much as about **1%**, S&P 500 futures slightly lower near 7,392 and Dow futures roughly flat near 50,971.",
+        "Reports tie the weakness to a soft Marvell forecast, Brent near **$96** and a 10-year Treasury yield above 5%; I could not verify Marvell's numbers.",
+        "Asia and Europe coverage was too thin to report."
+      ],
+      "whatHappened": [
+        "U.S. [[futures]] were mixed on Wednesday morning after three straight gains in stocks. Reports from Benzinga and PremarketDaily had Nasdaq-100 futures down as much as about 1%, S&P 500 futures down about 0.3% near 7,392 and Dow futures roughly flat near 50,971. Both tied the pressure to Marvell's weak outlook and to oil near $95.",
+        "Brent was reported up about 1.2% near $95.91 and WTI near $87.24, with the 10-year Treasury yield held above 5%. A [[guidance]] cut from a chipmaker matters because it can reopen doubt about the AI trade that drove the recent rally. I could not find Marvell's earnings release or any Asian or European market reports, so the details of the miss are unconfirmed."
+      ],
+      "background": [
+        "Guidance is a company's forecast for coming results. Markets often react more to guidance than to the quarter just reported, because prices are about the future.",
+        "Marvell is one of several chipmakers tied to AI data-center spending. When one reports a soft outlook, investors ask whether the whole group is priced for too much."
+      ],
+      "whyItMatters": [
+        "The AI rebound has carried the market for three sessions. A soft forecast, $95 oil and a 5% yield are the kind of mix that can stall it, and Friday's jobs report and the Fed's Dec. 8-9 meeting are next."
+      ],
+      "views": [
+        {
+          "camp": "A speed bump",
+          "thesis": "One company's forecast does not end the rebound.",
+          "argument": "Nvidia and others have led the rally on demand, and index futures are only slightly lower."
+        },
+        {
+          "camp": "A warning",
+          "thesis": "Rates and oil limit how far AI stocks can rise.",
+          "argument": "A 10-year yield near 5% and oil near $95 raise hike odds and pressure high-valuation stocks."
+        }
+      ],
+      "interview": {
+        "question": "A chipmaker guides soft and futures fall. Is that a one-stock story?",
+        "answer": "My view is that it is mostly a one-stock story today. The reason is that a single forecast is one data point, and the index move is small. I'd change my mind if other AI names cut guidance or if the cash market opens much weaker.",
+        "followUp": {
+          "question": "How would you check?",
+          "answer": "Look at the other chip names premarket and whether the decline spreads beyond semiconductors."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "futures",
+          "definition": "Contracts on an index that trade nearly around the clock, so they show where stocks are expected to open.",
+          "example": "If Nasdaq futures are down 1% at 7 AM, the open is likely lower."
+        },
+        {
+          "term": "guidance",
+          "definition": "A company's own forecast for upcoming results.",
+          "example": "A chipmaker's soft guidance can drag down the group."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed 9:30 AM ET",
+          "what": "Does the weakness spread beyond Marvell?"
+        },
+        {
+          "when": "Fri Dec 4",
+          "what": "The November jobs report."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Benzinga: Stock market today: Dow, S&P 500 futures trade mixed (MRVL, OKTA, CRDO in focus)",
+          "url": "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus"
+        },
+        {
+          "name": "PremarketDaily: Marvell's soft outlook and $95 oil put Nasdaq futures on the defensive",
+          "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
+        }
+      ]
+    },
+    {
+      "id": "senate-permitting-bill-bipartisan-win-claim-unconfirmed-dec-2-2026",
+      "beat": "policy",
+      "headline": "Trump hails a 'bipartisan victory' on permitting reform; I could not confirm a final vote",
+      "dek": "A Benzinga headline cites the claim. The last verified step: the Senate advanced the bill 73-25 on Nov. 9, with more hurdles ahead.",
+      "importance": 3,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-02T06:53:00-05:00",
+      "updatedAt": "2026-12-02T06:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Benzinga's headline says Trump hailed a bipartisan victory after the permitting reform bill; I found no report of a final vote or signing.",
+        "On Nov. 9 the Senate advanced the Bipartisan American Affordability and Jobs Act 73-25 on a procedural vote."
+      ],
+      "whatHappened": [
+        "Benzinga's market note on Wednesday cites Trump hailing what it calls a bipartisan victory after the permitting reform bill. I could not find the underlying statement or a report of a final Senate or House vote, so treat the claim as unconfirmed.",
+        "The last verified step was Nov. 9, when the Senate advanced the bill 73-25 on a procedural vote. It would overhaul environmental review for energy and infrastructure projects. Reports say Democrats were divided and wind power was a sticking point."
+      ],
+      "whyItMatters": [
+        "Faster permitting would shorten the time to build power plants, pipelines and grid projects, which matters for energy supply and AI data-center demand. I'll update this when a vote is confirmed."
+      ],
+      "sources": [
+        {
+          "name": "Axios: Senate advances bipartisan permitting bill in key test vote",
+          "url": "https://www.axios.com/2026/11/09/senate-advances-bipartisan-permitting-bill-key-test-vote"
+        },
+        {
+          "name": "Benzinga: Stock market today, Dec. 2",
+          "url": "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus"
         }
       ]
     }
