@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-02-pm",
+      "number": 89,
+      "editionType": "pm",
+      "publishedAt": "2026-12-02T16:53:00-05:00",
+      "lead": "Dow gains 322 points to 51,257 as the Nasdaq slips 0.4% with Nvidia weighing; S&P 500 ends flat",
+      "stories": 4
+    },
+    {
       "id": "2026-12-02-am",
       "number": 88,
       "editionType": "am",
