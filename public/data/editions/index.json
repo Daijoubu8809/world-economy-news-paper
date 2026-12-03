@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-03-am",
+      "number": 90,
+      "editionType": "am",
+      "publishedAt": "2026-12-03T06:54:00-05:00",
+      "lead": "Huang testifies in public before the Senate Banking Committee at 10 AM ET on chip export controls",
+      "stories": 4
+    },
+    {
       "id": "2026-12-02-pm",
       "number": 89,
       "editionType": "pm",

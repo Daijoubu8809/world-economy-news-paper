@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-02-pm",
-  "number": 89,
-  "editionType": "pm",
-  "publishedAt": "2026-12-02T16:53:00-05:00",
-  "checkedAt": "2026-12-02T16:53:00-05:00",
-  "nextRunAt": "2026-12-03T06:52:00-05:00",
-  "lead": "dow-gains-322-nasdaq-slips-nvidia-weighs-dec-2-2026",
+  "id": "2026-12-03-am",
+  "number": 90,
+  "editionType": "am",
+  "publishedAt": "2026-12-03T06:54:00-05:00",
+  "checkedAt": "2026-12-03T06:54:00-05:00",
+  "nextRunAt": "2026-12-03T16:52:00-05:00",
+  "lead": "huang-public-senate-banking-export-controls-hearing-dec-3-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** Dow +0.6% to 51,257.32, S&P 500 flat at 7,401.26, Nasdaq -0.4% to 24,689.01.",
-      "**Nvidia:** weakness reportedly led the Nasdaq lower after three days of gains.",
-      "**Marvell:** reported down premarket on its outlook; the results themselves are unverified.",
+      "**Hearing:** Huang testifies publicly before the Senate Banking Committee at 10 AM ET on export controls.",
+      "**Futures:** S&P 500 down about 0.3% to 0.5%, Dow down about 170 points, per premarket reports.",
+      "**Rates and oil:** one report has the 10-year yield at 5.06% and oil firm on reported Gulf tanker attacks; unverified.",
       "**Friday:** the November jobs report."
     ],
-    "mood": "The tide went out on tech for a day: a pause after three good sessions, not yet a storm."
+    "mood": "Calm before a storm in Washington: the market's biggest stock is on the witness stand."
   },
   "tape": {
     "asOf": "Wed close",
@@ -42,22 +42,22 @@
   },
   "storylines": [
     {
-      "id": "market-selloff",
-      "title": "The market selloff and rebound",
-      "line": "A pause: the Dow rose, the Nasdaq fell and the S&P 500 was flat.",
-      "changed": true,
-      "storyId": "dow-gains-322-nasdaq-slips-nvidia-weighs-dec-2-2026"
-    },
-    {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: I found no readout of the House interviews.",
+      "line": "Huang's public Senate hearing is today at 10 AM ET.",
+      "changed": true,
+      "storyId": "huang-public-senate-banking-export-controls-hearing-dec-3-2026"
+    },
+    {
+      "id": "market-selloff",
+      "title": "The market selloff and rebound",
+      "line": "Futures are lower after a mixed Wednesday.",
       "changed": false
     },
     {
       "id": "opec-2027",
       "title": "OPEC+ and oil",
-      "line": "No change: the baseline decision is pushed to June.",
+      "line": "One report says oil is firm on reported Gulf tanker attacks; unverified.",
       "changed": false
     },
     {
@@ -74,39 +74,28 @@
     }
   ],
   "feature": {
-    "kind": "debate",
-    "date": "2026-12-02",
-    "title": "Debate: buy the AI dip, or wait for the 10-year?",
+    "kind": "sector-spotlight",
+    "date": "2026-12-03",
+    "title": "Energy spotlight: why $95 oil is a Fed story",
     "body": [
-      "Setup: the S&P 500 has risen about 7% since Nov. 20, and a chipmaker's soft forecast has Nasdaq futures lower while the 10-year Treasury yield sits near 5%. Is a pullback an entry point?",
-      "The bull case: demand for AI chips is strong, Nvidia has led, and dips have been bought quickly. A soft forecast from one company is a stock story, not a trend.",
-      "The bear case: when the 10-year yield is near 5%, the discount rate on distant profits is high. Oil near $95 keeps inflation, and a December hike, in play. That combination has pressured high-valuation stocks before.",
-      "How a desk would trade it: not by picking a side but by naming the trigger. A bull would want chip guidance and Friday's jobs report to stay calm. A bear would want yields to rise above the recent range. The view is only useful with a level or a data point that would change it."
+      "Brent has been trading near $95 to $96 a barrel, up from about $73 before the Iran war began in late February, according to reports. That makes energy more than a sector story: it is an input into inflation.",
+      "Supply policy is unsettled. OPEC+ held its first-quarter 2027 targets steady on Sunday and pushed its decision on production baselines to June, so the group is not adding barrels.",
+      "Why it matters for rates: higher fuel costs feed headline inflation, and the Fed has a December meeting on Dec. 8-9 with a hike in play. Oil near $95 and a 10-year yield near 5% are linked, because both push in the direction of higher rates.",
+      "The desk question for energy: who has spare capacity and who is constrained? The Gulf producers that are pumping below quota because of the war are the swing factor. Watch Brent against recent ranges and the next OPEC+ headlines, not the daily noise."
     ]
-  },
-  "numberOfDay": {
-    "value": "321.99",
-    "label": "Points the Dow gained on a day the Nasdaq fell 111 points",
-    "why": "A rotation out of tech: the Dow rose 0.6% while the S&P 500 stayed flat."
   },
   "calendar": [
     {
-      "date": "2026-12-02",
-      "time": "TBD",
-      "label": "Nvidia general counsel House interview",
-      "why": "Scheduled by the same committees."
-    },
-    {
       "date": "2026-12-03",
-      "time": "TBD",
-      "label": "Requested Senate Banking hearing",
-      "why": "Unconfirmed."
+      "time": "10:00 AM ET",
+      "label": "Senate Banking hearing: Huang on export controls",
+      "why": "Huang's first public testimony before Congress, per reports."
     },
     {
       "date": "2026-12-04",
       "time": "8:30 AM ET",
       "label": "November jobs report",
-      "why": "Date and time not confirmed."
+      "why": "Release time not confirmed."
     },
     {
       "date": "2026-12-09",
@@ -128,86 +117,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "huang-closed-door-house-interviews-dec-1-2026",
-      "beat": "policy",
-      "headline": "Huang answers House lawmakers' questions behind closed doors; Nvidia's counsel is next on Wednesday",
-      "dek": "Reports say Huang took questions on Capitol Hill as Nvidia led a market rally. The session was closed, and I found no readout of what was said.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-01T06:54:00-05:00",
-      "updatedAt": "2026-12-01T16:53:00-05:00",
-      "updateNote": "Added that Huang's session took place.",
-      "readMinutes": 2,
-      "tldr": [
-        "A live market blog reported that Huang testified in Washington behind closed doors while Nvidia led the AI rally.",
-        "Nvidia's general counsel is scheduled for Dec. 2; the Senate Dec. 3 hearing is still unconfirmed."
-      ],
-      "whatHappened": [
-        "Jensen Huang answered questions from lawmakers behind closed doors on Capitol Hill on Tuesday, according to market coverage, in the transcribed interview with three House committees. I found no readout of what was said, and transcripts are not public unless the committees release them.",
-        "Nvidia shares rose with the AI rebound. Nvidia's general counsel is scheduled for Wednesday, and a requested Senate Banking hearing on Dec. 3 remains unconfirmed."
-      ],
-      "background": [
-        "A transcribed interview is a staff-led, closed-door session whose answers are recorded and may be released later. It is less formal than a public hearing, so there is usually no live testimony for markets to react to.",
-        "For investors, the risk is in what comes out later: transcripts, referrals, or new export restrictions on chips to China. Nvidia is the market's largest and most closely watched stock, so a policy shock around it can move the whole index."
-      ],
-      "whyItMatters": [
-        "Nvidia's governance and China exposure are open questions even with the CEO back. Congress controls the headlines, and export rules could change what Nvidia can sell."
-      ],
-      "views": [
-        {
-          "camp": "Headline noise",
-          "thesis": "Closed-door interviews rarely change the business.",
-          "argument": "Nvidia's board has reinstated Huang and said it saw no national security risk; nothing is public from today."
-        },
-        {
-          "camp": "A real policy risk",
-          "thesis": "The probe could lead to chip-export limits.",
-          "argument": "The committees are focused on Chinese access to chips, which is revenue Nvidia cares about."
-        }
-      ],
-      "interview": {
-        "question": "Nvidia's CEO is being questioned by Congress behind closed doors. How do you think about the stock?",
-        "answer": "My view is that the near-term risk is headline-driven, not earnings-driven. The reason is that closed-door sessions rarely give the market new facts the same day. I'd change my mind if a transcript or new export rules show real revenue at risk.",
-        "followUp": {
-          "question": "What would you watch first?",
-          "answer": "Any statement from the committees, news on export rules, and whether the Senate hearing is confirmed."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "transcribed interview",
-          "definition": "A recorded question-and-answer session with congressional staff, often closed to the public.",
-          "example": "Huang's session with three House committees."
-        },
-        {
-          "term": "export controls",
-          "definition": "Government limits on selling certain technology, such as advanced chips, to other countries.",
-          "example": "Limits on advanced AI chip sales to China."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Wed Dec 2",
-          "what": "Nvidia's general counsel is scheduled for a House interview."
-        },
-        {
-          "when": "Thu Dec 3",
-          "what": "Requested Senate Banking hearing (unconfirmed)."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Finance: Stock market today as Nvidia leads AI rebound, Huang testifies in DC",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html"
-        },
-        {
-          "name": "Axios: Jensen Huang agrees to face Congress over Nvidia scandal",
-          "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
-        }
-      ]
-    },
     {
       "id": "stocks-third-straight-gain-nvidia-leads-s-and-p-7404-dec-1-2026",
       "beat": "markets",
@@ -436,6 +345,90 @@
         {
           "name": "Investrade: Market review, December 2, 2026",
           "url": "https://investrade.com/market-review-december-02-2026/"
+        }
+      ]
+    },
+    {
+      "id": "huang-public-senate-banking-export-controls-hearing-dec-3-2026",
+      "beat": "policy",
+      "headline": "Huang testifies in public before the Senate Banking Committee at 10 AM ET on chip export controls",
+      "dek": "It is the first time Huang is set to testify in public before Congress, according to reports. Futures were lower as traders waited.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-03T06:54:00-05:00",
+      "updatedAt": "2026-12-03T06:54:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "The committee's hearing page lists \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" at **10:00 AM ET** with Huang as the sole witness.",
+        "Chairman Tim Scott's office said Huang accepted the request; he had declined a June invitation from the committee's ranking member.",
+        "Futures were down about 0.3% to 0.5%, with traders positioned cautiously; I could not find reporting on the hearing itself."
+      ],
+      "whatHappened": [
+        "Jensen Huang is scheduled to testify today before the Senate Banking Committee at a hearing titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls,\" per the committee's own hearing page, which lists him as the only witness. Chairman Tim Scott's office said Huang accepted the committee's request, and a report citing The Hill says it is the first time he testifies in public before Congress. A report says the page does not say whether he will be under oath.",
+        "The hearing follows closed-door House interviews earlier this week and the board's Nov. 23 decision to reinstate Huang. Premarket, S&P 500 futures were down about 0.3% to 0.5% and Dow futures about 170 points, according to CNBC and another premarket note, with traders cautious ahead of the hearing. I found nothing yet on what is said."
+      ],
+      "background": [
+        "[[Export controls]] are government limits on selling advanced chips to certain countries. For Nvidia, they decide how much of its most advanced hardware can be sold to China, which makes the rules a direct driver of revenue.",
+        "A public hearing is different from last week's closed-door interviews: whatever Huang says is on the record and can move policy, headlines and the stock the same day."
+      ],
+      "whyItMatters": [
+        "Nvidia is the market's largest and most closely watched stock. Anything Huang says about China sales or about what Congress should do on export rules could move chip stocks and the Nasdaq. The risk is both a policy shock and a surprise from lawmakers' questions."
+      ],
+      "views": [
+        {
+          "camp": "Mostly theater",
+          "thesis": "Hearings seldom change policy quickly.",
+          "argument": "The board has reinstated Huang, and rules are set by the Commerce Department, not the committee."
+        },
+        {
+          "camp": "A real policy risk",
+          "thesis": "The hearing can shape tighter chip-export limits.",
+          "argument": "Bipartisan pressure on China access is high, and Nvidia's China sales are a large revenue line."
+        }
+      ],
+      "interview": {
+        "question": "Nvidia's CEO testifies publicly on export controls this morning. How do you trade around that?",
+        "answer": "My view is to stay small and wait for the content. The reason is that the stock can move on one quote and nobody knows the questions in advance. I'd change my mind if he signals support for stricter limits or a change in China sales, which would be a real shift.",
+        "followUp": {
+          "question": "Why not just sell ahead of it?",
+          "answer": "Because the move can go either way: a calm hearing can remove risk and lift the stock, so a sale ahead of it adds risk instead of hedging."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "export controls",
+          "definition": "Government limits on selling certain technology, such as advanced chips, to other countries.",
+          "example": "Limits on sales of advanced AI chips to China."
+        },
+        {
+          "term": "futures",
+          "definition": "Contracts on an index that trade nearly around the clock and show where stocks are expected to open.",
+          "example": "S&P futures down 0.3% at 7 AM point to a lower open."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Thu 10:00 AM ET",
+          "what": "The hearing begins."
+        },
+        {
+          "when": "Fri Dec 4",
+          "what": "The November jobs report."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Senate Banking Committee: hearing page, Oversight of U.S. Export Controls",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "name": "Fortune: Senate Banking Committee summons Huang and Lutnick",
+          "url": "https://fortune.com/2026/11/13/senate-banking-committee-nvidia-jensen-huang-howard-lutnick/"
+        },
+        {
+          "name": "CNBC: Stock futures decline after Dow extends gains (Dec. 2 live)",
+          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
         }
       ]
     }
