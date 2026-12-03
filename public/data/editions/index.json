@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-03-pm",
+      "number": 91,
+      "editionType": "pm",
+      "publishedAt": "2026-12-03T16:53:00-05:00",
+      "lead": "Huang tells senators Nvidia chips have been smuggled into China and announces a compliance chief and a board panel",
+      "stories": 3
+    },
+    {
       "id": "2026-12-03-am",
       "number": 90,
       "editionType": "am",

@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-03-am",
-  "number": 90,
-  "editionType": "am",
-  "publishedAt": "2026-12-03T06:54:00-05:00",
-  "checkedAt": "2026-12-03T06:54:00-05:00",
-  "nextRunAt": "2026-12-03T16:52:00-05:00",
+  "id": "2026-12-03-pm",
+  "number": 91,
+  "editionType": "pm",
+  "publishedAt": "2026-12-03T16:53:00-05:00",
+  "checkedAt": "2026-12-03T16:53:00-05:00",
+  "nextRunAt": "2026-12-04T06:52:00-05:00",
   "lead": "huang-public-senate-banking-export-controls-hearing-dec-3-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Hearing:** Huang testifies publicly before the Senate Banking Committee at 10 AM ET on export controls.",
-      "**Futures:** S&P 500 down about 0.3% to 0.5%, Dow down about 170 points, per premarket reports.",
-      "**Rates and oil:** one report has the 10-year yield at 5.06% and oil firm on reported Gulf tanker attacks; unverified.",
+      "**Hearing:** Huang told senators that chips are being smuggled into China and announced a compliance chief and a board panel.",
+      "**Megaspeed:** the questioning centered on the company and its executive Alice Huang; Huang could not recall when he learned it was on the no-sell list.",
+      "**Markets:** I could not verify Thursday's index closes or Nvidia's move.",
       "**Friday:** the November jobs report."
     ],
-    "mood": "Calm before a storm in Washington: the market's biggest stock is on the witness stand."
+    "mood": "The witness stand is behind us; now the market finds out what the sea thinks."
   },
   "tape": {
     "asOf": "Wed close",
@@ -44,20 +44,20 @@
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Huang's public Senate hearing is today at 10 AM ET.",
+      "line": "Huang's Senate hearing: chip smuggling acknowledged; compliance chief and board panel announced.",
       "changed": true,
       "storyId": "huang-public-senate-banking-export-controls-hearing-dec-3-2026"
     },
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Futures are lower after a mixed Wednesday.",
+      "line": "No verified update: I could not find Thursday's close.",
       "changed": false
     },
     {
       "id": "opec-2027",
       "title": "OPEC+ and oil",
-      "line": "One report says oil is firm on reported Gulf tanker attacks; unverified.",
+      "line": "No change: the baseline decision is pushed to June.",
       "changed": false
     },
     {
@@ -117,107 +117,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "stocks-third-straight-gain-nvidia-leads-s-and-p-7404-dec-1-2026",
-      "beat": "markets",
-      "headline": "Stocks rise for a third straight session as Nvidia leads; S&P 500 closes at 7,404.20, Nasdaq at 24,800.05",
-      "dek": "Chip and AI stocks drove the gains while Huang answered House questions behind closed doors. Rising oil and bond yields were the counterweight.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-01T16:53:00-05:00",
-      "updatedAt": "2026-12-01T16:53:00-05:00",
-      "readMinutes": 2,
-      "tldr": [
-        "Closes: S&P 500 **7,404.20 (+0.81%)**, Nasdaq **24,800.05 (+1.31%)**, Dow about **50,935 (+0.2%)**, per Yahoo Finance data cited by The Company Chronicle, with Proactive Investors matching the Nasdaq.",
-        "Nvidia led the AI rebound; one report put it up about 4.8% during the session.",
-        "Oil was reported up sharply and the 10-year yield near or above 5%, but sources disagree on the exact yield."
-      ],
-      "whatHappened": [
-        "U.S. stocks closed higher for a third straight session on Tuesday, led by technology and AI names. The S&P 500 rose 0.81% to 7,404.20 and the Nasdaq Composite rose 1.31% to 24,800.05, per Yahoo Finance data cited by The Company Chronicle; Proactive Investors also had the Nasdaq up about 1.3% to 24,800. The Dow added about 112 points, or 0.2%, to roughly 50,935. The moves match Monday's closes of 7,344.7, 24,479.21 and 50,823.73.",
-        "Nvidia rallied on the day Huang answered lawmakers' questions behind closed doors; one intraday report had it up about 4.8%. One report said oil rose about 4.6%, and the 10-year Treasury yield was reported at 5.05% by one source and 4.93% by another, so I am not giving a figure. I could not find after-hours earnings moves or ISM and JOLTS results."
-      ],
-      "background": [
-        "Three straight gains after a bad month show buyers returning, with tech leading. The S&P 500 is now about 7% above its Nov. 20 close of roughly 6,910, so the market has recovered most of what it lost in November.",
-        "The counterweight is the rate story: oil and yields rising together tend to push up the odds of a Fed hike, which presses on long-duration growth stocks."
-      ],
-      "whyItMatters": [
-        "The rebound is broadening in time but not in sector: the Nasdaq outpaces the Dow again. Friday's jobs report and the Fed's Dec. 8-9 meeting decide whether rates cap the rally."
-      ],
-      "marketReaction": [
-        {
-          "asset": "Nasdaq",
-          "move": "+1.31%",
-          "direction": "up"
-        },
-        {
-          "asset": "S&P 500",
-          "move": "+0.81%",
-          "direction": "up"
-        },
-        {
-          "asset": "Dow",
-          "move": "+0.2%",
-          "direction": "up"
-        }
-      ],
-      "views": [
-        {
-          "camp": "Momentum is real",
-          "thesis": "Three straight gains on full volume mean buyers are back.",
-          "argument": "The Nasdaq has gained more than 1% in each of the last two full sessions."
-        },
-        {
-          "camp": "Rates are the risk",
-          "thesis": "Rising oil and yields can stop a tech rally.",
-          "argument": "A move in yields to around 5% has hurt growth stocks before, and a hike is on the table in December."
-        }
-      ],
-      "interview": {
-        "question": "Stocks are up three days in a row but oil and yields are rising too. How do you position?",
-        "answer": "My view is that I would not chase the rally. The reason is that higher oil and yields feed the case for a Fed hike, which hits tech valuations. I'd change my mind if Friday's jobs data is soft enough to ease hike bets.",
-        "followUp": {
-          "question": "Why do yields matter for tech stocks?",
-          "answer": "Their value rests on profits far in the future, and a higher discount rate makes those profits worth less today."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "discount rate",
-          "definition": "The rate used to turn future profits into today's value; higher rates shrink that value.",
-          "example": "A 5% yield makes distant earnings worth less than a 4% yield does."
-        },
-        {
-          "term": "breadth",
-          "definition": "How many stocks or sectors take part in a market move.",
-          "example": "If only tech rises, breadth is narrow."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Wed Dec 2",
-          "what": "Nvidia's general counsel interviews with House committees."
-        },
-        {
-          "when": "Fri Dec 4",
-          "what": "The November jobs report."
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Company Chronicle: Stocks close higher as the 10-year yield tops 5% again",
-          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-8-percent-nasdaq-1-3-percent-10-year-yield-tops-5-percent-december-1-2026"
-        },
-        {
-          "name": "Proactive Investors: Markets live, Nasdaq closes higher as investors return to AI stocks",
-          "url": "https://www.proactiveinvestors.com/companies/news/1102698/markets-live-wall-street-gains-keep-coming-ftse-closes-in-the-green-1102698.html"
-        },
-        {
-          "name": "Motley Fool: Stock Market Today, Dec. 1",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
-        }
-      ]
-    },
     {
       "id": "senate-permitting-bill-bipartisan-win-claim-unconfirmed-dec-2-2026",
       "beat": "policy",
@@ -351,22 +250,23 @@
     {
       "id": "huang-public-senate-banking-export-controls-hearing-dec-3-2026",
       "beat": "policy",
-      "headline": "Huang testifies in public before the Senate Banking Committee at 10 AM ET on chip export controls",
-      "dek": "It is the first time Huang is set to testify in public before Congress, according to reports. Futures were lower as traders waited.",
+      "headline": "Huang tells senators Nvidia chips have been smuggled into China and announces a compliance chief and a board panel",
+      "dek": "After about three hours of questions, he said Nvidia follows export rules but cannot control the supply chain. Megaspeed dominated the questioning.",
       "importance": 5,
       "depth": "full",
       "developing": false,
       "publishedAt": "2026-12-03T06:54:00-05:00",
-      "updatedAt": "2026-12-03T06:54:00-05:00",
-      "readMinutes": 2,
+      "updatedAt": "2026-12-03T16:53:00-05:00",
+      "updateNote": "Added what Huang said at the hearing.",
+      "readMinutes": 3,
       "tldr": [
-        "The committee's hearing page lists \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" at **10:00 AM ET** with Huang as the sole witness.",
-        "Chairman Tim Scott's office said Huang accepted the request; he had declined a June invitation from the committee's ranking member.",
-        "Futures were down about 0.3% to 0.5%, with traders positioned cautiously; I could not find reporting on the hearing itself."
+        "Per CNBC, NPR and Al Jazeera coverage, Huang acknowledged that computers carrying Nvidia chips are being **smuggled** into China and that export controls are not foolproof.",
+        "He outlined a new chief compliance officer, a board committee on national security and export controls, and technology to help track chips.",
+        "Senators pressed him on Megaspeed and its executive Alice Huang; he said he could not recall when he learned Megaspeed was on Nvidia's no-sell list. I could not verify how Nvidia stock or the indexes closed."
       ],
       "whatHappened": [
-        "Jensen Huang is scheduled to testify today before the Senate Banking Committee at a hearing titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls,\" per the committee's own hearing page, which lists him as the only witness. Chairman Tim Scott's office said Huang accepted the committee's request, and a report citing The Hill says it is the first time he testifies in public before Congress. A report says the page does not say whether he will be under oath.",
-        "The hearing follows closed-door House interviews earlier this week and the board's Nov. 23 decision to reinstate Huang. Premarket, S&P 500 futures were down about 0.3% to 0.5% and Dow futures about 170 points, according to CNBC and another premarket note, with traders cautious ahead of the hearing. I found nothing yet on what is said."
+        "Jensen Huang testified publicly before the Senate Banking Committee on Thursday at a hearing of about three hours. According to coverage from CNBC, NPR and Al Jazeera, he acknowledged that computers containing Nvidia chips are being smuggled into China and that export controls are not foolproof, a point he had long denied. He repeatedly said Nvidia follows U.S. export rules but cannot control how chips move through the supply chain.",
+        "He outlined steps to tighten oversight: a new chief compliance officer, a board committee focused on national security and export controls, and technology to help track [[diversion]] of its chips. Much of the questioning was about Megaspeed, which is being investigated over possible export-control violations, and its executive Alice Huang, whom U.S. officials believe to be a spy for China. Huang said he could not recall when he learned Megaspeed was placed on Nvidia's no-sell list, and Sen. Elizabeth Warren pressed him on earlier assurances that chips were not being diverted. I did not find Nvidia's closing move or a clear account of the market reaction."
       ],
       "background": [
         "[[Export controls]] are government limits on selling advanced chips to certain countries. For Nvidia, they decide how much of its most advanced hardware can be sold to China, which makes the rules a direct driver of revenue.",
@@ -377,22 +277,22 @@
       ],
       "views": [
         {
-          "camp": "Mostly theater",
-          "thesis": "Hearings seldom change policy quickly.",
-          "argument": "The board has reinstated Huang, and rules are set by the Commerce Department, not the committee."
+          "camp": "A reset",
+          "thesis": "Admitting the problem and adding controls lowers the risk.",
+          "argument": "A compliance chief and a board committee are the standard response and could head off tougher rules."
         },
         {
-          "camp": "A real policy risk",
-          "thesis": "The hearing can shape tighter chip-export limits.",
-          "argument": "Bipartisan pressure on China access is high, and Nvidia's China sales are a large revenue line."
+          "camp": "A bigger problem",
+          "thesis": "The admission invites tougher limits and more probes.",
+          "argument": "Senators from both parties pressed him, and Megaspeed's investigation continues."
         }
       ],
       "interview": {
-        "question": "Nvidia's CEO testifies publicly on export controls this morning. How do you trade around that?",
-        "answer": "My view is to stay small and wait for the content. The reason is that the stock can move on one quote and nobody knows the questions in advance. I'd change my mind if he signals support for stricter limits or a change in China sales, which would be a real shift.",
+        "question": "Nvidia's CEO told the Senate that chips are being smuggled into China. What does that do to the stock case?",
+        "answer": "My view is that it raises policy risk without changing demand today. The reason is that the admission invites tighter export rules and more investigations, which can cap China revenue. I'd change my mind if Commerce signals no new limits and the investigations stay narrow.",
         "followUp": {
-          "question": "Why not just sell ahead of it?",
-          "answer": "Because the move can go either way: a calm hearing can remove risk and lift the stock, so a sale ahead of it adds risk instead of hedging."
+          "question": "What would you watch next?",
+          "answer": "Any Commerce Department action on export rules, the Megaspeed investigation, and whether lawmakers move legislation."
         }
       },
       "keyTerms": [
@@ -402,33 +302,37 @@
           "example": "Limits on sales of advanced AI chips to China."
         },
         {
-          "term": "futures",
-          "definition": "Contracts on an index that trade nearly around the clock and show where stocks are expected to open.",
-          "example": "S&P futures down 0.3% at 7 AM point to a lower open."
+          "term": "diversion",
+          "definition": "Chips sold to an approved buyer that end up with a restricted one, often through a middleman.",
+          "example": "Chips shipped to a third country and then smuggled into China."
         }
       ],
       "watchNext": [
         {
-          "when": "Thu 10:00 AM ET",
-          "what": "The hearing begins."
+          "when": "Fri Dec 4",
+          "what": "Nvidia's stock reaction and the November jobs report."
         },
         {
-          "when": "Fri Dec 4",
-          "what": "The November jobs report."
+          "when": "Coming weeks",
+          "what": "Commerce action on export rules; the Megaspeed investigation."
         }
       ],
       "sources": [
         {
+          "name": "CNBC: Nvidia CEO Jensen Huang Senate testimony recap",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        },
+        {
+          "name": "NPR: Four takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        },
+        {
+          "name": "Al Jazeera: Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
+        },
+        {
           "name": "Senate Banking Committee: hearing page, Oversight of U.S. Export Controls",
           "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-        },
-        {
-          "name": "Fortune: Senate Banking Committee summons Huang and Lutnick",
-          "url": "https://fortune.com/2026/11/13/senate-banking-committee-nvidia-jensen-huang-howard-lutnick/"
-        },
-        {
-          "name": "CNBC: Stock futures decline after Dow extends gains (Dec. 2 live)",
-          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html"
         }
       ]
     }
