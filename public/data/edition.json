@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-03-pm",
-  "number": 91,
-  "editionType": "pm",
-  "publishedAt": "2026-12-03T16:53:00-05:00",
-  "checkedAt": "2026-12-03T16:53:00-05:00",
-  "nextRunAt": "2026-12-04T06:52:00-05:00",
-  "lead": "huang-public-senate-banking-export-controls-hearing-dec-3-2026",
+  "id": "2026-12-04-am",
+  "number": 92,
+  "editionType": "am",
+  "publishedAt": "2026-12-04T06:53:00-05:00",
+  "checkedAt": "2026-12-04T06:53:00-05:00",
+  "nextRunAt": "2026-12-04T16:52:00-05:00",
+  "lead": "november-jobs-report-preview-86000-expected-fed-hike-dec-4-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Hearing:** Huang told senators that chips are being smuggled into China and announced a compliance chief and a board panel.",
-      "**Megaspeed:** the questioning centered on the company and its executive Alice Huang; Huang could not recall when he learned it was on the no-sell list.",
-      "**Markets:** I could not verify Thursday's index closes or Nvidia's move.",
-      "**Friday:** the November jobs report."
+      "**Jobs report:** due at 8:30 AM ET; consensus about 86,000 jobs, unemployment steady at 4.1%.",
+      "**Fed:** the Dec. 8-9 meeting is next, with a hike in play per reports.",
+      "**Nvidia:** after Huang's Senate hearing, I could not verify the stock's reaction.",
+      "**Claims and layoffs:** reported jobless claims very low while Challenger layoffs are reported high; both unverified."
     ],
-    "mood": "The witness stand is behind us; now the market finds out what the sea thinks."
+    "mood": "Calm before data: the sea is flat, and the jobs report is the next wave."
   },
   "tape": {
     "asOf": "Wed close",
@@ -42,11 +42,17 @@
   },
   "storylines": [
     {
+      "id": "fed-december",
+      "title": "The Fed's December decision",
+      "line": "Jobs report at 8:30 AM ET today; a hike is in play for Dec. 8-9, per reports.",
+      "changed": true,
+      "storyId": "november-jobs-report-preview-86000-expected-fed-hike-dec-4-2026"
+    },
+    {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Huang's Senate hearing: chip smuggling acknowledged; compliance chief and board panel announced.",
-      "changed": true,
-      "storyId": "huang-public-senate-banking-export-controls-hearing-dec-3-2026"
+      "line": "No change: I could not find a verified market reaction to the hearing.",
+      "changed": false
     },
     {
       "id": "market-selloff",
@@ -61,12 +67,6 @@
       "changed": false
     },
     {
-      "id": "fed-december",
-      "title": "The Fed's December decision",
-      "line": "No change: jobs report Friday, then the Dec. 8-9 meeting.",
-      "changed": false
-    },
-    {
       "id": "permitting",
       "title": "The permitting reform bill",
       "line": "No change: no final vote is confirmed.",
@@ -74,23 +74,74 @@
     }
   ],
   "feature": {
-    "kind": "sector-spotlight",
-    "date": "2026-12-03",
-    "title": "Energy spotlight: why $95 oil is a Fed story",
+    "kind": "week-in-review",
+    "date": "2026-12-04",
+    "title": "The week in review: a rally, a hearing and a rotation",
     "body": [
-      "Brent has been trading near $95 to $96 a barrel, up from about $73 before the Iran war began in late February, according to reports. That makes energy more than a sector story: it is an input into inflation.",
-      "Supply policy is unsettled. OPEC+ held its first-quarter 2027 targets steady on Sunday and pushed its decision on production baselines to June, so the group is not adding barrels.",
-      "Why it matters for rates: higher fuel costs feed headline inflation, and the Fed has a December meeting on Dec. 8-9 with a hike in play. Oil near $95 and a 10-year yield near 5% are linked, because both push in the direction of higher rates.",
-      "The desk question for energy: who has spare capacity and who is constrained? The Gulf producers that are pumping below quota because of the war are the swing factor. Watch Brent against recent ranges and the next OPEC+ headlines, not the daily noise."
+      "The week began with a rebound: after last week's rally of more than 5% in the S&P 500, the first full session on Monday saw the Nasdaq rise 1.45% and November still finish down. OPEC+ froze its first-quarter 2027 targets and pushed its production-baseline decision to June.",
+      "On Tuesday the S&P 500 closed at 7,404.20 on a third straight gain, led by Nvidia as Huang answered House questions behind closed doors. On Wednesday the Dow rose 0.6% while the Nasdaq fell 0.4%, a rotation out of tech.",
+      "Thursday's main event was Washington: Huang told the Senate Banking Committee that computers carrying Nvidia chips are being smuggled into China, and announced a compliance chief and a board committee. I could not verify Thursday's market close.",
+      "Quiz below: five questions on what moved the market this week."
+    ],
+    "quiz": [
+      {
+        "q": "What did OPEC+ decide at its Sunday meeting?",
+        "options": [
+          "Raise output for 2027",
+          "Keep Q1 2027 targets unchanged and push baselines to June",
+          "Cut output by 2 million barrels a day"
+        ],
+        "answer": 1,
+        "explain": "It left Q1 2027 quotas flat and extended its capacity review, pushing the baseline decision to June."
+      },
+      {
+        "q": "Where did the S&P 500 close on Tuesday, Dec. 1?",
+        "options": [
+          "7,404.20",
+          "7,297.49",
+          "7,344.7"
+        ],
+        "answer": 0,
+        "explain": "It rose 0.81% to 7,404.20 for a third straight gain."
+      },
+      {
+        "q": "On Wednesday the Dow rose and the Nasdaq fell. What is that pattern called?",
+        "options": [
+          "A rotation",
+          "A short squeeze",
+          "A circuit breaker"
+        ],
+        "answer": 0,
+        "explain": "Money moved out of tech into other sectors, keeping the S&P 500 about flat."
+      },
+      {
+        "q": "What did Huang say about Nvidia chips at the Senate hearing?",
+        "options": [
+          "No chips have reached China",
+          "Computers carrying Nvidia chips are being smuggled into China",
+          "Nvidia will stop selling to Asia"
+        ],
+        "answer": 1,
+        "explain": "Per CNBC, NPR and Al Jazeera, he acknowledged smuggling and announced a compliance chief and a board panel."
+      },
+      {
+        "q": "What does Moody's 'stable outlook' on Nvidia's Aa1 rating mean?",
+        "options": [
+          "A downgrade is expected soon",
+          "No rating change is expected in the near term",
+          "The rating was withdrawn"
+        ],
+        "answer": 1,
+        "explain": "An outlook shows the likely direction of a rating; stable means no change is expected, after it was positive."
+      }
     ]
   },
+  "numberOfDay": {
+    "value": "86,000",
+    "label": "The consensus forecast for November payroll gains (Dow Jones), a forecast and not a result",
+    "why": "The market reacts to the surprise versus this number."
+  },
   "calendar": [
-    {
-      "date": "2026-12-03",
-      "time": "10:00 AM ET",
-      "label": "Senate Banking hearing: Huang on export controls",
-      "why": "Huang's first public testimony before Congress, per reports."
-    },
     {
       "date": "2026-12-04",
       "time": "8:30 AM ET",
@@ -117,39 +168,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "senate-permitting-bill-bipartisan-win-claim-unconfirmed-dec-2-2026",
-      "beat": "policy",
-      "headline": "Trump hails a 'bipartisan victory' on permitting reform; I could not confirm a final vote",
-      "dek": "A Benzinga headline cites the claim. The last verified step: the Senate advanced the bill 73-25 on Nov. 9, with more hurdles ahead.",
-      "importance": 3,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-02T06:53:00-05:00",
-      "updatedAt": "2026-12-02T06:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "Benzinga's headline says Trump hailed a bipartisan victory after the permitting reform bill; I found no report of a final vote or signing.",
-        "On Nov. 9 the Senate advanced the Bipartisan American Affordability and Jobs Act 73-25 on a procedural vote."
-      ],
-      "whatHappened": [
-        "Benzinga's market note on Wednesday cites Trump hailing what it calls a bipartisan victory after the permitting reform bill. I could not find the underlying statement or a report of a final Senate or House vote, so treat the claim as unconfirmed.",
-        "The last verified step was Nov. 9, when the Senate advanced the bill 73-25 on a procedural vote. It would overhaul environmental review for energy and infrastructure projects. Reports say Democrats were divided and wind power was a sticking point."
-      ],
-      "whyItMatters": [
-        "Faster permitting would shorten the time to build power plants, pipelines and grid projects, which matters for energy supply and AI data-center demand. I'll update this when a vote is confirmed."
-      ],
-      "sources": [
-        {
-          "name": "Axios: Senate advances bipartisan permitting bill in key test vote",
-          "url": "https://www.axios.com/2026/11/09/senate-advances-bipartisan-permitting-bill-key-test-vote"
-        },
-        {
-          "name": "Benzinga: Stock market today, Dec. 2",
-          "url": "https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus"
-        }
-      ]
-    },
     {
       "id": "dow-gains-322-nasdaq-slips-nvidia-weighs-dec-2-2026",
       "beat": "markets",
@@ -333,6 +351,90 @@
         {
           "name": "Senate Banking Committee: hearing page, Oversight of U.S. Export Controls",
           "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        }
+      ]
+    },
+    {
+      "id": "november-jobs-report-preview-86000-expected-fed-hike-dec-4-2026",
+      "beat": "fed-macro",
+      "headline": "November jobs report is due at 8:30 AM ET: economists expect about 86,000 jobs and a steady 4.1% unemployment rate",
+      "dek": "It is the last big data point before the Fed's Dec. 8-9 meeting, where reports say a rate hike is in play. The figures below are forecasts, not results.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-04T06:53:00-05:00",
+      "updatedAt": "2026-12-04T06:53:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "The report is scheduled for **8:30 AM ET**; the Dow Jones consensus is about **86,000** payrolls, with other forecasts from roughly 75,000 to 100,000.",
+        "Most forecasts have unemployment steady at 4.1%, with wages up about 0.3% on the month and 3% from a year earlier.",
+        "Expected, not reported: the report is not out yet, so read every number as a forecast."
+      ],
+      "whatHappened": [
+        "The Labor Department's November employment report is scheduled for 8:30 AM ET today. According to CNBC's preview and others, economists expect nonfarm payrolls to rise by about 86,000, down from a stronger October gain reported at 165,000, with forecasts ranging from about 75,000 to 100,000. Unemployment is expected to hold at 4.1%, though one bank expects 4.2%, and average hourly earnings are forecast up about 0.3% for the month and 3% from a year ago.",
+        "Other data in the week point both ways, per reports: initial jobless claims in the week to Nov. 28 were reported at 181,000, a very low level, while a Challenger report was said to show November layoffs at their highest since 2022. I could not verify those two figures from a second source. Coverage says the Fed's Dec. 8-9 meeting is the next step, with a rate hike in play."
+      ],
+      "background": [
+        "[[Nonfarm payrolls]] counts how many jobs the economy added outside of farms in a month. The [[consensus]] forecast is the average economists' guess; the market reacts to the surprise versus consensus, not to the number alone.",
+        "With the Fed weighing a hike, strong hiring raises the odds and a weak report lowers them. That is why bonds, the dollar and tech stocks can all swing within seconds of the release."
+      ],
+      "whyItMatters": [
+        "This report can reset the Fed's December path. A number well above 86,000 with steady wages would raise hike odds and pressure yields and growth stocks; a number well below would do the reverse."
+      ],
+      "views": [
+        {
+          "camp": "Hike is likely",
+          "thesis": "The labor market is steady enough, and inflation is the problem.",
+          "argument": "Low claims and steady unemployment support the case for another increase."
+        },
+        {
+          "camp": "Cooling is coming",
+          "thesis": "Slowing job growth and higher layoffs argue for patience.",
+          "argument": "If payrolls come in near 75,000 and layoffs are rising, the Fed may wait."
+        }
+      ],
+      "interview": {
+        "question": "Payrolls are expected at 86,000. What would you do if the print is 150,000?",
+        "answer": "My view is that a 150,000 print would raise December hike odds and push yields up. The reason is that it would be well above consensus with the Fed already worried about inflation. I'd change my mind if wages and the unemployment rate come in soft, which would show the headline is not broad.",
+        "followUp": {
+          "question": "Why look at wages as well?",
+          "answer": "Because wage growth feeds inflation: a strong jobs number with soft wages is less of a hike signal."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "nonfarm payrolls",
+          "definition": "The monthly count of jobs added in the U.S. economy outside of farms.",
+          "example": "A forecast of 86,000 means economists expect that many jobs added."
+        },
+        {
+          "term": "consensus",
+          "definition": "The average forecast of economists for a data release; markets move on surprises against it.",
+          "example": "The consensus for November payrolls is about 86,000."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Fri 8:30 AM ET",
+          "what": "The November jobs report."
+        },
+        {
+          "when": "Wed Dec 9",
+          "what": "FOMC decision and dot plot."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: The November 2026 jobs report will be released Friday. Here's what to expect",
+          "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+        },
+        {
+          "name": "Unusual Whales: November jobs report preview and Fed hike odds",
+          "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03"
+        },
+        {
+          "name": "TradingKey: US nonfarm payrolls due Friday, growth seen slowing to 90,000",
+          "url": "https://tradingkey.com/analysis/economic/indicators/262332740-us-nonfarm-payrolls-friday-job-fed-hike-bets-unwind-tradingkey"
         }
       ]
     }
