@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-04-pm",
+      "number": 93,
+      "editionType": "pm",
+      "publishedAt": "2026-12-04T16:53:00-05:00",
+      "lead": "U.S. payrolls fell by 6,000 in November, far below forecasts of about 80,000 to 90,000; unemployment slipped to 4.0%",
+      "stories": 3
+    },
+    {
       "id": "2026-12-04-am",
       "number": 92,
       "editionType": "am",
