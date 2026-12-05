@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-05-weekend",
+      "number": 94,
+      "editionType": "weekend",
+      "publishedAt": "2026-12-05T11:53:00-05:00",
+      "lead": "Stocks sink as AI shares sell off after the jobs miss: Nasdaq -2.37%, S&P 500 -1.47%, erasing the week's gains",
+      "stories": 4
+    },
+    {
       "id": "2026-12-04-pm",
       "number": 93,
       "editionType": "pm",

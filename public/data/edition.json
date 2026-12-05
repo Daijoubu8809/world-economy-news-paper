@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-04-pm",
-  "number": 93,
-  "editionType": "pm",
-  "publishedAt": "2026-12-04T16:53:00-05:00",
-  "checkedAt": "2026-12-04T16:53:00-05:00",
-  "nextRunAt": "2026-12-05T11:52:00-05:00",
-  "lead": "november-payrolls-fall-6000-unemployment-4-percent-dec-4-2026",
+  "id": "2026-12-05-weekend",
+  "number": 94,
+  "editionType": "weekend",
+  "publishedAt": "2026-12-05T11:53:00-05:00",
+  "checkedAt": "2026-12-05T11:53:00-05:00",
+  "nextRunAt": "2026-12-06T11:52:00-05:00",
+  "lead": "stocks-sink-nasdaq-2-37-percent-ai-selloff-jobs-miss-dec-4-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Jobs:** payrolls fell 6,000 in November vs forecasts of about 80,000 to 90,000; unemployment 4.0%.",
-      "**Under the hood:** participation fell to 62.3%; health care +17,000, manufacturing +13,000.",
-      "**Fed:** hike case now harder to read before Dec. 8-9; I could not verify hike odds.",
-      "**Markets:** I could not verify Friday's closes, yields or Nvidia's move."
+      "**Close:** Nasdaq -2.37%, S&P 500 -1.47% to 7,297.07, Dow -0.77%; the VIX rose 16.68% to 21.54.",
+      "**Week:** the S&P 500 ended essentially flat, about 0.4 point below the prior Friday.",
+      "**Nvidia:** reported down about 7%; its 10-Q delay is cited; I could not confirm a filing.",
+      "**Fed:** weak jobs may lessen hike urgency; I could not verify odds."
     ],
-    "mood": "A flat calm on the data side: the first negative jobs print leaves the Fed's compass spinning."
+    "mood": "The sea turned on a Friday: the wave came for the AI names first."
   },
   "tape": {
     "asOf": "Wed close",
@@ -42,23 +42,23 @@
   },
   "storylines": [
     {
-      "id": "fed-december",
-      "title": "The Fed's December decision",
-      "line": "Payrolls fell 6,000 and unemployment slipped to 4.0%; the hike call is now harder.",
+      "id": "market-selloff",
+      "title": "The market selloff and rebound",
+      "line": "Friday's AI-led selloff erased the week's gains; the S&P 500 ended the week flat.",
       "changed": true,
-      "storyId": "november-payrolls-fall-6000-unemployment-4-percent-dec-4-2026"
+      "storyId": "stocks-sink-nasdaq-2-37-percent-ai-selloff-jobs-miss-dec-4-2026"
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: I could not find a verified market reaction to the hearing.",
-      "changed": false
+      "line": "Nvidia fell sharply Friday; a delayed 10-Q is cited; I could not confirm a filing.",
+      "changed": true
     },
     {
-      "id": "market-selloff",
-      "title": "The market selloff and rebound",
-      "line": "No verified update: I could not find Thursday's or Friday's close.",
-      "changed": false
+      "id": "fed-december",
+      "title": "The Fed's December decision",
+      "line": "Weak jobs may lessen urgency to hike; I could not verify odds.",
+      "changed": true
     },
     {
       "id": "opec-2027",
@@ -74,80 +74,22 @@
     }
   ],
   "feature": {
-    "kind": "week-in-review",
-    "date": "2026-12-04",
-    "title": "The week in review: a rally, a hearing and a rotation",
+    "kind": "long-read",
+    "date": "2026-12-05",
+    "title": "The VIX: how the fear gauge was built",
     "body": [
-      "The week began with a rebound: after last week's rally of more than 5% in the S&P 500, the first full session on Monday saw the Nasdaq rise 1.45% and November still finish down. OPEC+ froze its first-quarter 2027 targets and pushed its production-baseline decision to June.",
-      "On Tuesday the S&P 500 closed at 7,404.20 on a third straight gain, led by Nvidia as Huang answered House questions behind closed doors. On Wednesday the Dow rose 0.6% while the Nasdaq fell 0.4%, a rotation out of tech.",
-      "Thursday's main event was Washington: Huang told the Senate Banking Committee that computers carrying Nvidia chips are being smuggled into China, and announced a compliance chief and a board committee. I could not verify Thursday's market close.",
-      "Quiz below: five questions on what moved the market this week."
-    ],
-    "quiz": [
-      {
-        "q": "What did OPEC+ decide at its Sunday meeting?",
-        "options": [
-          "Raise output for 2027",
-          "Keep Q1 2027 targets unchanged and push baselines to June",
-          "Cut output by 2 million barrels a day"
-        ],
-        "answer": 1,
-        "explain": "It left Q1 2027 quotas flat and extended its capacity review, pushing the baseline decision to June."
-      },
-      {
-        "q": "Where did the S&P 500 close on Tuesday, Dec. 1?",
-        "options": [
-          "7,404.20",
-          "7,297.49",
-          "7,344.7"
-        ],
-        "answer": 0,
-        "explain": "It rose 0.81% to 7,404.20 for a third straight gain."
-      },
-      {
-        "q": "On Wednesday the Dow rose and the Nasdaq fell. What is that pattern called?",
-        "options": [
-          "A rotation",
-          "A short squeeze",
-          "A circuit breaker"
-        ],
-        "answer": 0,
-        "explain": "Money moved out of tech into other sectors, keeping the S&P 500 about flat."
-      },
-      {
-        "q": "What did Huang say about Nvidia chips at the Senate hearing?",
-        "options": [
-          "No chips have reached China",
-          "Computers carrying Nvidia chips are being smuggled into China",
-          "Nvidia will stop selling to Asia"
-        ],
-        "answer": 1,
-        "explain": "Per CNBC, NPR and Al Jazeera, he acknowledged smuggling and announced a compliance chief and a board panel."
-      },
-      {
-        "q": "What does Moody's 'stable outlook' on Nvidia's Aa1 rating mean?",
-        "options": [
-          "A downgrade is expected soon",
-          "No rating change is expected in the near term",
-          "The rating was withdrawn"
-        ],
-        "answer": 1,
-        "explain": "An outlook shows the likely direction of a rating; stable means no change is expected, after it was positive."
-      }
+      "On Friday the VIX jumped 16.68% to 21.54. Most people know the number as the fear gauge, but few know what it measures.",
+      "The VIX was introduced by the Chicago Board Options Exchange in the early 1990s. It takes prices of options on the S&P 500 and backs out how much movement traders expect over the next 30 days. When investors rush to buy options to protect their portfolios, option prices rise and so does the VIX.",
+      "That is why it often jumps when stocks fall: the index is a price for insurance. A reading in the high teens to low 20s is often described as an ordinary level, and much higher readings have come in crises. Treat any rule of thumb with care.",
+      "For a trader the VIX is useful for two reasons. It tells you how crowded the hedging is, and it moves in the opposite direction to stocks on most days, so it is a quick read of the market's mood. The question to ask is not whether it is high but whether it is rising faster than stocks are falling."
     ]
   },
   "numberOfDay": {
-    "value": "-6,000",
-    "label": "November change in U.S. nonfarm payrolls, against forecasts of about 80,000 to 90,000",
-    "why": "The first fall in payrolls complicates the Fed's Dec. 9 decision."
+    "value": "21.54",
+    "label": "The VIX on Friday's close, up 16.68% on the day",
+    "why": "It signals traders paying more for protection after the jobs miss and AI selloff."
   },
   "calendar": [
-    {
-      "date": "2026-12-04",
-      "time": "8:30 AM ET",
-      "label": "November jobs report",
-      "why": "Release time not confirmed."
-    },
     {
       "date": "2026-12-09",
       "time": "2:00 PM ET",
@@ -371,6 +313,112 @@
         {
           "name": "Wichita Liberty: November 2026 jobs report, payrolls fall 6,000",
           "url": "https://www.wichitaliberty.org/economics/november-2026-jobs-report-employment-situation/"
+        }
+      ]
+    },
+    {
+      "id": "stocks-sink-nasdaq-2-37-percent-ai-selloff-jobs-miss-dec-4-2026",
+      "beat": "markets",
+      "headline": "Stocks sink as AI shares sell off after the jobs miss: Nasdaq -2.37%, S&P 500 -1.47%, erasing the week's gains",
+      "dek": "Chip and AI names led the drop, with Nvidia reported down about 7%. The S&P 500 finished the week essentially flat; the VIX jumped nearly 17%.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-05T11:53:00-05:00",
+      "updatedAt": "2026-12-05T11:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Closes per Anadolu and BNN Bloomberg: Dow **50,760.79 (-0.77%)**, S&P 500 **7,297.07 (-1.47%)**, Nasdaq **24,186.78 (-2.37%)**; the VIX rose 16.68% to **21.54**.",
+        "The S&P 500 ended the week about 0.4 point below the prior Friday's close of 7,297.49, so the week's gains vanished.",
+        "Drivers named: the payroll drop, AI profit worries and Nvidia's delayed 10-Q; one Reuters-based report shows smaller moves, so treat the figures as the widely reported set."
+      ],
+      "whatHappened": [
+        "U.S. stocks closed sharply lower on Friday after payrolls fell by 6,000 in November and AI shares sold off, according to Anadolu Agency and BNN Bloomberg. The Dow fell 396.08 points, or 0.77%, to 50,760.79, the S&P 500 fell 1.47% to 7,297.07 and the Nasdaq Composite fell 2.37% to 24,186.78. The VIX volatility index rose 16.68% to 21.54. One report that cites Reuters gives smaller declines, so the exact moves differ by source.",
+        "Selling was concentrated in AI and chip stocks, including worries about AI profitability and reports that Nvidia delayed its quarterly 10-Q filing; FXEmpire put Nvidia down about 7%. Compared with last Friday's closes of 7,297.49 for the S&P 500 and 50,774.94 for the Dow, the S&P 500 was down about 0.4 point and the Dow about 14 points on the week, while the Nasdaq was up about 57 points. Reports said weak jobs data could lessen the Fed's urgency to hike. I could not confirm yields, oil or whether Nvidia filed its 10-Q."
+      ],
+      "background": [
+        "The [[VIX]] is a gauge of how much volatility options traders expect in the S&P 500 over the next 30 days. It tends to jump when stocks fall quickly, which is why it is called a fear gauge.",
+        "A day like this combines two stories: a growth scare from the jobs data and a repricing of AI stocks that had led the rebound. When both hit at once, the largest, most crowded names fall furthest."
+      ],
+      "whyItMatters": [
+        "The rebound that began in late November has given back its gains. The Fed meets Dec. 8-9, and the market now has to weigh weaker growth against inflation, while the AI trade has lost its leader. Monday's open is the test."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Nasdaq",
+          "move": "-2.37%",
+          "direction": "down"
+        },
+        {
+          "asset": "S&P 500",
+          "move": "-1.47%",
+          "direction": "down"
+        },
+        {
+          "asset": "Dow",
+          "move": "-0.77%",
+          "direction": "down"
+        },
+        {
+          "asset": "VIX",
+          "move": "+16.68% to 21.54",
+          "direction": "up"
+        }
+      ],
+      "views": [
+        {
+          "camp": "A sharp but normal pullback",
+          "thesis": "A one-day drop after a big rally does not break the trend.",
+          "argument": "The S&P 500 ended the week flat, and the VIX at about 21 is elevated but not extreme."
+        },
+        {
+          "camp": "A regime shift",
+          "thesis": "Bad jobs news and an AI repricing together mark a turn.",
+          "argument": "If AI leaders keep falling and growth data weakens, the rally lacks a driver."
+        }
+      ],
+      "interview": {
+        "question": "The S&P 500 fell 1.5% and the VIX is at 21.5 after a jobs miss. How do you read it?",
+        "answer": "My view is that it is a growth-scare repricing concentrated in AI, not yet a broad panic. The reason is that the VIX is elevated but not extreme and the S&P 500 is flat on the week. I'd change my mind if the VIX stays above the mid-20s and the selling spreads outside tech.",
+        "followUp": {
+          "question": "Why does the delayed Nvidia filing matter?",
+          "answer": "Because it raises the risk of new disclosures tied to the investigation, which adds uncertainty to the stock that anchors the group."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "VIX",
+          "definition": "An index of expected 30-day volatility in the S&P 500, derived from options prices.",
+          "example": "A rise from 18.5 to 21.5 shows traders paying more for protection."
+        },
+        {
+          "term": "breadth",
+          "definition": "How many stocks or sectors take part in a market move.",
+          "example": "A drop concentrated in tech is narrower than one across all sectors."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Mon Dec 7",
+          "what": "Does the AI selloff continue at the open?"
+        },
+        {
+          "when": "Wed Dec 9",
+          "what": "FOMC decision and dot plot."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Anadolu: US stocks close sharply lower on surprise job losses, AI sell-off",
+          "url": "https://www.aa.com.tr/en/economy/us-stocks-close-sharply-lower-on-surprise-job-losses-ai-sell-off/4148472"
+        },
+        {
+          "name": "BNN Bloomberg: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/"
+        },
+        {
+          "name": "FXEmpire: Nvidia plunges 7% as AI concerns hit tech stocks",
+          "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
         }
       ]
     }
