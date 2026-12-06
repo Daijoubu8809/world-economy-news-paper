@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-06-weekend",
+      "number": 95,
+      "editionType": "weekend",
+      "publishedAt": "2026-12-06T11:53:00-05:00",
+      "lead": "Week ahead: the Fed is expected to raise rates again on Wednesday even after payrolls fell; CPI follows Thursday",
+      "stories": 4
+    },
+    {
       "id": "2026-12-05-weekend",
       "number": 94,
       "editionType": "weekend",
