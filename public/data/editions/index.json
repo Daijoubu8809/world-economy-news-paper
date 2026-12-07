@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-07-pm",
+      "number": 97,
+      "editionType": "pm",
+      "publishedAt": "2026-12-07T16:53:00-05:00",
+      "lead": "Stocks fall again as Nvidia and Tesla slide: S&P 500 -1.02% to 7,222.54, Nasdaq -1.49% to 23,826.04",
+      "stories": 4
+    },
+    {
       "id": "2026-12-07-am",
       "number": 96,
       "editionType": "am",

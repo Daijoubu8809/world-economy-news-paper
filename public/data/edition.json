@@ -1,64 +1,64 @@
 {
   "version": 2,
-  "id": "2026-12-07-am",
-  "number": 96,
-  "editionType": "am",
-  "publishedAt": "2026-12-07T06:54:00-05:00",
-  "checkedAt": "2026-12-07T06:54:00-05:00",
-  "nextRunAt": "2026-12-07T16:52:00-05:00",
-  "lead": "nvidia-material-weaknesses-late-10-q-due-wednesday-dec-7-2026",
+  "id": "2026-12-07-pm",
+  "number": 97,
+  "editionType": "pm",
+  "publishedAt": "2026-12-07T16:53:00-05:00",
+  "checkedAt": "2026-12-07T16:53:00-05:00",
+  "nextRunAt": "2026-12-08T06:52:00-05:00",
+  "lead": "stocks-fall-nvidia-tesla-sp-7222-nasdaq-23826-dec-7-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Nvidia:** disclosed material weaknesses in internal controls and missed its 10-Q deadline; due Wednesday.",
-      "**Friday:** Nvidia fell more than 11%, per AP, versus an earlier report of about 7%.",
-      "**Futures:** mixed to lower, Nasdaq down about 0.5%; Asia weak, with Taiex down 4.1%, per AP.",
-      "**Fed:** one report says a hike on Wednesday is fully priced."
+      "**Close:** Nasdaq -1.49%, S&P 500 -1.02% to 7,222.54, Dow -0.67% to 50,420.61.",
+      "**Nvidia and Tesla:** Nvidia reported down about 5.8%; Tesla about 10% after SpaceX talks ended.",
+      "**Wednesday:** the Fed decision at 2 PM ET and Nvidia's 10-Q deadline.",
+      "**Thursday:** November CPI."
     ],
-    "mood": "A heavy swell hit the biggest ship in the fleet: the market watches whether the others follow."
+    "mood": "The swell is building: two big waves land on Wednesday."
   },
   "tape": {
-    "asOf": "Wed close",
+    "asOf": "Mon close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "7,401.26",
-        "change": "-0.04%",
-        "direction": "flat"
+        "value": "7,222.54",
+        "change": "-1.02%",
+        "direction": "down"
       },
       {
         "label": "Nasdaq",
-        "value": "24,689.01",
-        "change": "-0.4%",
+        "value": "23,826.04",
+        "change": "-1.49%",
         "direction": "down"
       },
       {
         "label": "Dow",
-        "value": "51,257.32",
-        "change": "+0.6%",
-        "direction": "up"
+        "value": "50,420.61",
+        "change": "-0.67%",
+        "direction": "down"
       }
     ]
   },
   "storylines": [
     {
-      "id": "nvidia-rating",
-      "title": "Nvidia's governance questions",
-      "line": "Material weaknesses disclosed and the 10-Q delayed to Dec. 9.",
-      "changed": true,
-      "storyId": "nvidia-material-weaknesses-late-10-q-due-wednesday-dec-7-2026"
-    },
-    {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Futures are mixed to lower Monday after Friday's AI selloff; Asia weak.",
+      "line": "Second straight drop: the S&P 500 closed at 7,222.54; the Nasdaq is down about 3.9% from Tuesday.",
+      "changed": true,
+      "storyId": "stocks-fall-nvidia-tesla-sp-7222-nasdaq-23826-dec-7-2026"
+    },
+    {
+      "id": "nvidia-rating",
+      "title": "Nvidia's governance questions",
+      "line": "Nvidia was reported down about 5.8% Monday; the 10-Q is due Wednesday.",
       "changed": true
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "One report says a hike is fully priced for Wednesday; CPI is Thursday.",
-      "changed": true
+      "line": "No change: a hike is expected Wednesday; CPI follows Thursday.",
+      "changed": false
     },
     {
       "id": "opec-2027",
@@ -85,9 +85,9 @@
     ]
   },
   "numberOfDay": {
-    "value": "$2.6 trillion",
-    "label": "Nvidia's market value lost since its October peak, per AP",
-    "why": "Friday's drop of more than 11% added to the slide."
+    "value": "-3.9%",
+    "label": "The Nasdaq's decline from Tuesday's close of 24,800.05 to Monday's 23,826.04",
+    "why": "A three-session slide ahead of the Fed decision and Nvidia's filing."
   },
   "calendar": [
     {
@@ -95,6 +95,12 @@
       "time": "2:00 PM ET",
       "label": "FOMC decision + dot plot, Warsh press conference",
       "why": "Meeting Dec. 8-9; a quarter-point hike is expected, per previews."
+    },
+    {
+      "date": "2026-12-09",
+      "time": "After close",
+      "label": "Nvidia 10-Q deadline; Broadcom and Adobe earnings",
+      "why": "Earnings dates are from one preview."
     },
     {
       "date": "2026-12-10",
@@ -116,112 +122,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "stocks-sink-nasdaq-2-37-percent-ai-selloff-jobs-miss-dec-4-2026",
-      "beat": "markets",
-      "headline": "Stocks sink as AI shares sell off after the jobs miss: Nasdaq -2.37%, S&P 500 -1.47%, erasing the week's gains",
-      "dek": "Chip and AI names led the drop, with Nvidia reported down about 7%. The S&P 500 finished the week essentially flat; the VIX jumped nearly 17%.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-05T11:53:00-05:00",
-      "updatedAt": "2026-12-05T11:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Closes per Anadolu and BNN Bloomberg: Dow **50,760.79 (-0.77%)**, S&P 500 **7,297.07 (-1.47%)**, Nasdaq **24,186.78 (-2.37%)**; the VIX rose 16.68% to **21.54**.",
-        "The S&P 500 ended the week about 0.4 point below the prior Friday's close of 7,297.49, so the week's gains vanished.",
-        "Drivers named: the payroll drop, AI profit worries and Nvidia's delayed 10-Q; one Reuters-based report shows smaller moves, so treat the figures as the widely reported set."
-      ],
-      "whatHappened": [
-        "U.S. stocks closed sharply lower on Friday after payrolls fell by 6,000 in November and AI shares sold off, according to Anadolu Agency and BNN Bloomberg. The Dow fell 396.08 points, or 0.77%, to 50,760.79, the S&P 500 fell 1.47% to 7,297.07 and the Nasdaq Composite fell 2.37% to 24,186.78. The VIX volatility index rose 16.68% to 21.54. One report that cites Reuters gives smaller declines, so the exact moves differ by source.",
-        "Selling was concentrated in AI and chip stocks, including worries about AI profitability and reports that Nvidia delayed its quarterly 10-Q filing; FXEmpire put Nvidia down about 7% at one point, and AP's Monday report says it fell more than 11% on the day, so the exact drop differs by source. Compared with last Friday's closes of 7,297.49 for the S&P 500 and 50,774.94 for the Dow, the S&P 500 was down about 0.4 point and the Dow about 14 points on the week, while the Nasdaq was up about 57 points. Reports said weak jobs data could lessen the Fed's urgency to hike. I could not confirm yields, oil or whether Nvidia filed its 10-Q."
-      ],
-      "background": [
-        "The [[VIX]] is a gauge of how much volatility options traders expect in the S&P 500 over the next 30 days. It tends to jump when stocks fall quickly, which is why it is called a fear gauge.",
-        "A day like this combines two stories: a growth scare from the jobs data and a repricing of AI stocks that had led the rebound. When both hit at once, the largest, most crowded names fall furthest."
-      ],
-      "whyItMatters": [
-        "The rebound that began in late November has given back its gains. The Fed meets Dec. 8-9, and the market now has to weigh weaker growth against inflation, while the AI trade has lost its leader. Monday's open is the test."
-      ],
-      "marketReaction": [
-        {
-          "asset": "Nasdaq",
-          "move": "-2.37%",
-          "direction": "down"
-        },
-        {
-          "asset": "S&P 500",
-          "move": "-1.47%",
-          "direction": "down"
-        },
-        {
-          "asset": "Dow",
-          "move": "-0.77%",
-          "direction": "down"
-        },
-        {
-          "asset": "VIX",
-          "move": "+16.68% to 21.54",
-          "direction": "up"
-        }
-      ],
-      "views": [
-        {
-          "camp": "A sharp but normal pullback",
-          "thesis": "A one-day drop after a big rally does not break the trend.",
-          "argument": "The S&P 500 ended the week flat, and the VIX at about 21 is elevated but not extreme."
-        },
-        {
-          "camp": "A regime shift",
-          "thesis": "Bad jobs news and an AI repricing together mark a turn.",
-          "argument": "If AI leaders keep falling and growth data weakens, the rally lacks a driver."
-        }
-      ],
-      "interview": {
-        "question": "The S&P 500 fell 1.5% and the VIX is at 21.5 after a jobs miss. How do you read it?",
-        "answer": "My view is that it is a growth-scare repricing concentrated in AI, not yet a broad panic. The reason is that the VIX is elevated but not extreme and the S&P 500 is flat on the week. I'd change my mind if the VIX stays above the mid-20s and the selling spreads outside tech.",
-        "followUp": {
-          "question": "Why does the delayed Nvidia filing matter?",
-          "answer": "Because it raises the risk of new disclosures tied to the investigation, which adds uncertainty to the stock that anchors the group."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "VIX",
-          "definition": "An index of expected 30-day volatility in the S&P 500, derived from options prices.",
-          "example": "A rise from 18.5 to 21.5 shows traders paying more for protection."
-        },
-        {
-          "term": "breadth",
-          "definition": "How many stocks or sectors take part in a market move.",
-          "example": "A drop concentrated in tech is narrower than one across all sectors."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Dec 7",
-          "what": "Does the AI selloff continue at the open?"
-        },
-        {
-          "when": "Wed Dec 9",
-          "what": "FOMC decision and dot plot."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Anadolu: US stocks close sharply lower on surprise job losses, AI sell-off",
-          "url": "https://www.aa.com.tr/en/economy/us-stocks-close-sharply-lower-on-surprise-job-losses-ai-sell-off/4148472"
-        },
-        {
-          "name": "BNN Bloomberg: Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-          "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/"
-        },
-        {
-          "name": "FXEmpire: Nvidia plunges 7% as AI concerns hit tech stocks",
-          "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
-        }
-      ]
-    },
     {
       "id": "fed-hike-expected-wednesday-cpi-thursday-week-ahead-dec-6-2026",
       "beat": "fed-macro",
@@ -391,6 +291,140 @@
         {
           "name": "AP via The Star: Asia shares edge down, with wary eye on Nvidia",
           "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
+        }
+      ]
+    },
+    {
+      "id": "stocks-fall-nvidia-tesla-sp-7222-nasdaq-23826-dec-7-2026",
+      "beat": "markets",
+      "headline": "Stocks fall again as Nvidia and Tesla slide: S&P 500 -1.02% to 7,222.54, Nasdaq -1.49% to 23,826.04",
+      "dek": "The Nasdaq is now about 3.9% below Tuesday's close. The drop comes two days before a Fed decision expected to be a hike.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-07T16:53:00-05:00",
+      "updatedAt": "2026-12-07T16:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Closes per CNBC's live coverage: Dow **50,420.61 (-0.67%)**, S&P 500 **7,222.54 (-1.02%)**, Nasdaq **23,826.04 (-1.49%)**; a 24/7 Wall St. report has slightly different levels.",
+        "Nvidia was reported down about 5.8% after delaying its 10-Q, and Tesla about 9% to 11% after merger talks with SpaceX ended.",
+        "Reports tie the slide to AI-spending doubts and Wednesday's Fed decision; I could not verify yields, oil or after-hours moves."
+      ],
+      "whatHappened": [
+        "U.S. stocks fell for the second straight session, led by technology. According to CNBC's live blog, the S&P 500 fell 1.02% to 7,222.54, the Nasdaq Composite fell 1.49% to 23,826.04 and the Dow fell 0.67% to 50,420.61. 24/7 Wall St. gave a Dow close of 50,408.40 and an S&P 500 near 7,218, so the exact closes differ slightly by outlet. They fit Friday's closes of 7,297.07, 24,186.78 and 50,760.79.",
+        "Nvidia was reported down about 5.8% after delaying its quarterly filing and citing material weaknesses in internal controls, and Tesla dropped roughly 9% to 11% after merger talks with SpaceX ended, per Benzinga and Yahoo Finance. Analysts cited doubts about AI spending and the Fed decision expected on Wednesday. Compared with Tuesday, Dec. 1, when the Nasdaq closed at 24,800.05, it is down about 3.9%. I found no verified Treasury yield, oil or after-hours earnings figures."
+      ],
+      "background": [
+        "A [[pullback]] is a decline of several percent from a recent high. It is smaller than a correction (10%) and happens often in a rally; what matters is whether buyers show up.",
+        "The worry has moved from one story to a pile-up: weak jobs, AI-spending doubts, Nvidia's control problems and a Fed that is expected to hike. When several risks hit together, the biggest, most crowded stocks fall the most."
+      ],
+      "whyItMatters": [
+        "Tech is carrying the damage, and the next three days hold the biggest catalysts: the Fed decision and dot plot, Nvidia's 10-Q deadline on Wednesday, and CPI on Thursday. A volatile reaction is likely whichever way they go."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Nasdaq",
+          "move": "-1.49%",
+          "direction": "down"
+        },
+        {
+          "asset": "S&P 500",
+          "move": "-1.02%",
+          "direction": "down"
+        },
+        {
+          "asset": "Dow",
+          "move": "-0.67%",
+          "direction": "down"
+        }
+      ],
+      "views": [
+        {
+          "camp": "Buy the dip",
+          "thesis": "The drop is a pullback, not a break.",
+          "argument": "The Nasdaq is only about 4% off Tuesday's level and the S&P 500's decline is in line with a normal pullback."
+        },
+        {
+          "camp": "More to fall",
+          "thesis": "The catalysts are skewed negative.",
+          "argument": "A hike, a controls problem at the market's largest stock and weak jobs leave little to support valuations."
+        }
+      ],
+      "interview": {
+        "question": "The Nasdaq is down about 4% in three sessions with the Fed on Wednesday. Do you add or wait?",
+        "answer": "My view is to wait until after the Fed and Nvidia's filing. The reason is that two large binary events land on Wednesday, and a priced hike makes the dot plot the risk. I'd change my mind if Nvidia files on time with no restatement and the Fed signals a pause, which would be a relief.",
+        "followUp": {
+          "question": "How would you size the risk before then?",
+          "answer": "Smaller positions, hedges on the index, and levels that would make me wrong: a breakdown in breadth or a rising VIX."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "pullback",
+          "definition": "A decline of several percent from a recent high, smaller than a 10% correction.",
+          "example": "The Nasdaq is down about 3.9% from Tuesday's close."
+        },
+        {
+          "term": "breadth",
+          "definition": "How many stocks or sectors take part in a market move.",
+          "example": "A tech-led drop is narrower than a market-wide one."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed Dec 9",
+          "what": "Fed decision at 2:00 PM ET and Nvidia's 10-Q deadline."
+        },
+        {
+          "when": "Thu Dec 10",
+          "what": "November CPI."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "24/7 Wall St.: S&P 500 closes down 1.1% as tech leads a broad retreat",
+          "url": "https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr"
+        },
+        {
+          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+        }
+      ]
+    },
+    {
+      "id": "tesla-spacex-merger-talks-end-shares-fall-dec-7-2026",
+      "beat": "markets",
+      "headline": "Tesla falls about 10% after merger talks with SpaceX end, its biggest one-day loss in value, per one report",
+      "dek": "Reports put the drop between about 9% and 11%. I could not find the companies' own statements.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-07T16:53:00-05:00",
+      "updatedAt": "2026-12-07T16:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Benzinga and Yahoo Finance report that talks to combine Tesla and SpaceX ended and Tesla shares fell about 10.7% in one day.",
+        "One report calls it Tesla's largest one-day loss in market value; I could not confirm that or the reason talks collapsed."
+      ],
+      "whatHappened": [
+        "Tesla shares fell sharply on Monday after reports that talks about a combination with SpaceX had ended. Benzinga headlined a 10.7% decline and Yahoo Finance reported a drop of more than 10%, while another outlet had Tesla down about 9%. One report calls it the largest one-day loss in Tesla's market value.",
+        "I did not find a statement from either company, the terms that were discussed or why talks collapsed, so treat the details as unconfirmed."
+      ],
+      "whyItMatters": [
+        "Tesla is one of the largest U.S. stocks, so a 10% drop weighs on the Nasdaq and S&P 500 by itself, and it adds to the tech pile-up before the Fed decision."
+      ],
+      "sources": [
+        {
+          "name": "Benzinga: Tesla tumbles 10.7%, SpaceX talks collapse",
+          "url": "https://benzinga.com/markets/equities/26/12/63926426/stock-market-today-tesla-spacex-merger-talks-end-nvidia-10q"
+        },
+        {
+          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla sinks",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
         }
       ]
     }
