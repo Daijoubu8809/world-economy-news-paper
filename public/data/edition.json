@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-06-weekend",
-  "number": 95,
-  "editionType": "weekend",
-  "publishedAt": "2026-12-06T11:53:00-05:00",
-  "checkedAt": "2026-12-06T11:53:00-05:00",
-  "nextRunAt": "2026-12-07T06:52:00-05:00",
-  "lead": "fed-hike-expected-wednesday-cpi-thursday-week-ahead-dec-6-2026",
+  "id": "2026-12-07-am",
+  "number": 96,
+  "editionType": "am",
+  "publishedAt": "2026-12-07T06:54:00-05:00",
+  "checkedAt": "2026-12-07T06:54:00-05:00",
+  "nextRunAt": "2026-12-07T16:52:00-05:00",
+  "lead": "nvidia-material-weaknesses-late-10-q-due-wednesday-dec-7-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Fed:** a quarter-point hike is expected Wednesday, about 95% in futures per one preview.",
-      "**CPI:** November inflation is due Thursday, consensus near 3.7% headline, 2.9% core.",
-      "**Earnings:** Broadcom, Adobe and Costco report this week, per previews.",
-      "**Nvidia:** more fallout flagged; I could not confirm whether the 10-Q was filed."
+      "**Nvidia:** disclosed material weaknesses in internal controls and missed its 10-Q deadline; due Wednesday.",
+      "**Friday:** Nvidia fell more than 11%, per AP, versus an earlier report of about 7%.",
+      "**Futures:** mixed to lower, Nasdaq down about 0.5%; Asia weak, with Taiex down 4.1%, per AP.",
+      "**Fed:** one report says a hike on Wednesday is fully priced."
     ],
-    "mood": "The sea is quiet before the Fed: everyone knows the hike, and the dots are the weather."
+    "mood": "A heavy swell hit the biggest ship in the fleet: the market watches whether the others follow."
   },
   "tape": {
     "asOf": "Wed close",
@@ -42,22 +42,22 @@
   },
   "storylines": [
     {
-      "id": "fed-december",
-      "title": "The Fed's December decision",
-      "line": "A hike is widely expected Wednesday; the dot plot is the risk; CPI follows Thursday.",
+      "id": "nvidia-rating",
+      "title": "Nvidia's governance questions",
+      "line": "Material weaknesses disclosed and the 10-Q delayed to Dec. 9.",
       "changed": true,
-      "storyId": "fed-hike-expected-wednesday-cpi-thursday-week-ahead-dec-6-2026"
+      "storyId": "nvidia-material-weaknesses-late-10-q-due-wednesday-dec-7-2026"
     },
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "No change: Friday's AI selloff erased the week's gains; the week ahead tests the rebound.",
-      "changed": false
+      "line": "Futures are mixed to lower Monday after Friday's AI selloff; Asia weak.",
+      "changed": true
     },
     {
-      "id": "nvidia-rating",
-      "title": "Nvidia's governance questions",
-      "line": "Previews flag more Nvidia fallout; I could not confirm a 10-Q filing.",
+      "id": "fed-december",
+      "title": "The Fed's December decision",
+      "line": "One report says a hike is fully priced for Wednesday; CPI is Thursday.",
       "changed": true
     },
     {
@@ -74,15 +74,20 @@
     }
   ],
   "feature": {
-    "kind": "long-read",
-    "date": "2026-12-06",
-    "title": "1994: the year a rate hike broke the bond market",
+    "kind": "week-ahead",
+    "date": "2026-12-07",
+    "title": "The week ahead: a Fed hike, Nvidia's filing and a CPI test",
     "body": [
-      "In February 1994, the Federal Reserve began raising interest rates after holding them low for more than a year. The first move was a quarter-point increase, from 3% to 3.25%, and it surprised many investors.",
-      "Over the following year the Fed raised rates several more times, to 6% by early 1995, roughly doubling the cost of money. Bond prices fell and yields rose sharply, and 1994 became known as the year of the bond massacre.",
-      "The damage showed up where borrowing was concentrated. In December 1994, Orange County, California, filed for bankruptcy after losses on investments that were leveraged against low rates.",
-      "The lesson for a trader is about the path, not the first hike. Markets were prepared for a hike and not for how fast and how far the Fed would go. That is why the dot plot matters in a week like this one: when the decision is priced, the information is in the signal about what comes next."
+      "Three things decide the week. On Wednesday, Dec. 9, the Fed announces its decision at 2:00 PM ET with new projections, and previews say a quarter-point hike is largely priced. The dot plot and the press conference are where a surprise could come.",
+      "The same day, Nvidia faces its extended deadline to file its 10-Q after disclosing material weaknesses in its controls. A clean, on-time filing would calm the AI group; a second delay would not.",
+      "On Thursday, November CPI arrives, with reported consensus near 3.7% for headline and 2.9% for core inflation.",
+      "Previews also list Broadcom, Adobe and Costco earnings this week, but I could not confirm the exact dates. Later in the week, Anthropic's fast entry to the Russell indexes is set for after the close on Friday, Dec. 11, if it qualifies."
     ]
+  },
+  "numberOfDay": {
+    "value": "$2.6 trillion",
+    "label": "Nvidia's market value lost since its October peak, per AP",
+    "why": "Friday's drop of more than 11% added to the slide."
   },
   "calendar": [
     {
@@ -112,123 +117,6 @@
   ],
   "stories": [
     {
-      "id": "november-payrolls-fall-6000-unemployment-4-percent-dec-4-2026",
-      "beat": "fed-macro",
-      "headline": "U.S. payrolls fell by 6,000 in November, far below forecasts of about 80,000 to 90,000; unemployment slipped to 4.0%",
-      "dek": "The first drop in payrolls is a hard call for a Fed that was weighing a hike on Dec. 9. Unemployment fell only because the labor force shrank.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-04T16:53:00-05:00",
-      "updatedAt": "2026-12-04T16:53:00-05:00",
-      "readMinutes": 2,
-      "tldr": [
-        "Nonfarm payrolls **fell 6,000** in November against forecasts of roughly 80,000 to 90,000; October was first reported at 165,000.",
-        "The unemployment rate edged down to **4.0%** from 4.1%, but the participation rate also fell, to 62.3%.",
-        "Manufacturing added about 13,000 jobs and health care about 17,000, per reports. I could not verify how markets or Fed hike odds reacted."
-      ],
-      "whatHappened": [
-        "The Labor Department reported that employers cut 6,000 jobs in November, versus forecasts of about 80,000 (Unusual Whales) to 90,000 (AP, as cited by another outlet), according to HousingWire, Unusual Whales and Yahoo Finance coverage. October was first reported at 165,000. Reports say prior months were also revised down.",
-        "The unemployment rate fell to 4.0% from 4.1%, but commentators say that is because the labor force shrank, with the participation rate down a tenth of a point to 62.3%. Manufacturing added about 13,000 jobs and health care about 17,000. Yahoo Finance noted that the last time payrolls fell, the Fed under Kevin Warsh raised rates anyway. I did not find reporting on Treasury yields, stocks or hike odds after the release."
-      ],
-      "background": [
-        "[[Nonfarm payrolls]] is the monthly count of jobs added outside farms. A negative number means the economy lost jobs in the month, which is rare outside recessions.",
-        "The unemployment rate can fall even when jobs do not rise, if people stop looking for work: they leave the count of the unemployed because they are no longer in the labor force. That is why analysts look at participation too."
-      ],
-      "whyItMatters": [
-        "The Fed meets Dec. 8-9 with a hike on the table. A negative jobs number weakens the case for raising rates, but a falling unemployment rate and sticky inflation keep it alive. The next signals are inflation data and what the Fed says."
-      ],
-      "views": [
-        {
-          "camp": "Hold",
-          "thesis": "Falling payrolls argue for patience.",
-          "argument": "The first drop in payrolls, with downward revisions, suggests demand is cooling faster than the unemployment rate shows."
-        },
-        {
-          "camp": "Hike anyway",
-          "thesis": "Inflation, not jobs, is the target.",
-          "argument": "Unemployment at 4.0% and a shrinking labor force can still mean a tight market, and the Fed raised rates after a prior payroll drop."
-        }
-      ],
-      "interview": {
-        "question": "Payrolls fell 6,000 but unemployment dropped to 4.0%. Hike on Dec. 9 or hold?",
-        "answer": "My view is that it is a closer call than before, and I lean to a hold or a smaller signal. The reason is that the headline is negative with downward revisions, while the unemployment drop comes from fewer people looking for work. I'd change my mind if inflation data comes in hot, which would put price stability ahead of the jobs miss.",
-        "followUp": {
-          "question": "What would you look at next?",
-          "answer": "Wage growth, participation, and the Fed's own signals before the meeting."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "nonfarm payrolls",
-          "definition": "The monthly count of jobs added in the U.S. economy outside of farms.",
-          "example": "A reading of minus 6,000 means jobs fell."
-        },
-        {
-          "term": "participation rate",
-          "definition": "The share of the working-age population that is working or looking for work.",
-          "example": "A fall to 62.3% shrinks the labor force."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Dec 7",
-          "what": "Market reaction and any Fed signals."
-        },
-        {
-          "when": "Wed Dec 9",
-          "what": "FOMC decision and dot plot."
-        }
-      ],
-      "sources": [
-        {
-          "name": "HousingWire: November payrolls fall 6,000",
-          "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/"
-        },
-        {
-          "name": "Unusual Whales: November payrolls fell 6,000 vs 80,000 forecast",
-          "url": "https://unusualwhales.com/news/jobs-report-live-updates-november-2026"
-        },
-        {
-          "name": "Yahoo Finance: Jobs report shows the U.S. lost 6,000 jobs in November",
-          "url": "https://finance.yahoo.com/economy/policy/articles/jobs-report-today-shows-u-143537528.html"
-        }
-      ]
-    },
-    {
-      "id": "unemployment-falls-labor-force-shrinks-participation-62-3-dec-4-2026",
-      "beat": "fed-macro",
-      "headline": "Unemployment fell to 4.0% because people left the labor force; participation slipped to 62.3%",
-      "dek": "The drop in the jobless rate looks better than it is. Health care and manufacturing added jobs while payrolls fell overall.",
-      "importance": 4,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-04T16:53:00-05:00",
-      "updatedAt": "2026-12-04T16:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "Reports attribute the fall in unemployment to a smaller labor force; participation fell by 0.1 point to 62.3%.",
-        "Health care added about 17,000 jobs and manufacturing about 13,000, per reports."
-      ],
-      "whatHappened": [
-        "Unemployment fell to 4.0% from 4.1% in November, but commentary on the report says the cause was a shrinking labor force, not hiring. The participation rate fell a tenth of a point to 62.3%.",
-        "By sector, reports have health care adding about 17,000 jobs and manufacturing about 13,000, even as total payrolls fell by 6,000. I could not confirm the other sectors' figures or the exact revisions."
-      ],
-      "whyItMatters": [
-        "A falling jobless rate that comes from lower participation is a weaker signal than one that comes from hiring. It gives the Fed less reason to see a tight labor market, and it is why the jobs report is a messy input for the Dec. 9 decision."
-      ],
-      "sources": [
-        {
-          "name": "IndexBox: November jobs report, payrolls decline 6,000, unemployment 4.0%",
-          "url": "https://www.indexbox.io/blog/us-labor-market-holds-steady-in-november-payrolls-down-6000-unemployment-at-40/"
-        },
-        {
-          "name": "Wichita Liberty: November 2026 jobs report, payrolls fall 6,000",
-          "url": "https://www.wichitaliberty.org/economics/november-2026-jobs-report-employment-situation/"
-        }
-      ]
-    },
-    {
       "id": "stocks-sink-nasdaq-2-37-percent-ai-selloff-jobs-miss-dec-4-2026",
       "beat": "markets",
       "headline": "Stocks sink as AI shares sell off after the jobs miss: Nasdaq -2.37%, S&P 500 -1.47%, erasing the week's gains",
@@ -246,7 +134,7 @@
       ],
       "whatHappened": [
         "U.S. stocks closed sharply lower on Friday after payrolls fell by 6,000 in November and AI shares sold off, according to Anadolu Agency and BNN Bloomberg. The Dow fell 396.08 points, or 0.77%, to 50,760.79, the S&P 500 fell 1.47% to 7,297.07 and the Nasdaq Composite fell 2.37% to 24,186.78. The VIX volatility index rose 16.68% to 21.54. One report that cites Reuters gives smaller declines, so the exact moves differ by source.",
-        "Selling was concentrated in AI and chip stocks, including worries about AI profitability and reports that Nvidia delayed its quarterly 10-Q filing; FXEmpire put Nvidia down about 7%. Compared with last Friday's closes of 7,297.49 for the S&P 500 and 50,774.94 for the Dow, the S&P 500 was down about 0.4 point and the Dow about 14 points on the week, while the Nasdaq was up about 57 points. Reports said weak jobs data could lessen the Fed's urgency to hike. I could not confirm yields, oil or whether Nvidia filed its 10-Q."
+        "Selling was concentrated in AI and chip stocks, including worries about AI profitability and reports that Nvidia delayed its quarterly 10-Q filing; FXEmpire put Nvidia down about 7% at one point, and AP's Monday report says it fell more than 11% on the day, so the exact drop differs by source. Compared with last Friday's closes of 7,297.49 for the S&P 500 and 50,774.94 for the Dow, the S&P 500 was down about 0.4 point and the Dow about 14 points on the week, while the Nasdaq was up about 57 points. Reports said weak jobs data could lessen the Fed's urgency to hike. I could not confirm yields, oil or whether Nvidia filed its 10-Q."
       ],
       "background": [
         "The [[VIX]] is a gauge of how much volatility options traders expect in the S&P 500 over the next 30 days. It tends to jump when stocks fall quickly, which is why it is called a fear gauge.",
@@ -415,6 +303,94 @@
         {
           "name": "GazeWire: Fed decision, Broadcom earnings, Nvidia fallout, week ahead",
           "url": "https://gazewire.com/economy/capital-markets/fed-rate-decision-broadcom-earnings-and-nvidia-fallout-dominate-week-ahead"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-material-weaknesses-late-10-q-due-wednesday-dec-7-2026",
+      "beat": "markets",
+      "headline": "Nvidia flags material weaknesses in its internal controls and misses its 10-Q deadline; filing now due Wednesday",
+      "dek": "The disclosure, filed Friday, ties the problems to the board's investigation of Huang. Nvidia says no errors were found in financial statements already published.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-07T06:54:00-05:00",
+      "updatedAt": "2026-12-07T06:54:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Nvidia filed a late-filing notice on Dec. 4, saying it identified **material weaknesses** in internal control over financial reporting, including that senior management failed to set an appropriate \"tone at the top\".",
+        "It said on Dec. 3 that its last annual report's finding that controls were effective should no longer be relied on; it says published financials were not found to contain errors.",
+        "The 10-Q is now due **Wednesday, Dec. 9**; Nvidia fell more than 11% Friday, per AP, and futures were lower Monday morning."
+      ],
+      "whatHappened": [
+        "Nvidia told the SEC on Friday that it could not file its quarterly report on time and that it had identified [[material weaknesses|material weakness]] in its internal control over financial reporting, according to Axios, the Associated Press and others. The company said senior management failed to set an appropriate tone at the top and that reports to its Speak Up hotline were not escalated. It tied the issues to the board's investigation of CEO Jensen Huang, which began on Nov. 8 and covers his relationship with a former executive of Singapore's Megaspeed. On Dec. 3, Nvidia decided its prior annual report's conclusion that its controls were effective should no longer be relied upon, and it says the weaknesses have not led to errors in published financial statements.",
+        "Under the notice, Nvidia has five calendar days to file the [[10-Q]], which puts the deadline on Wednesday, Dec. 9. AP's Monday report says Nvidia shares fell more than 11% on Friday, erasing about $2.6 trillion of market value since the October peak, and that Taiwan's Taiex fell 4.1% on Monday after Taiwan's government said it was cooperating with U.S. authorities on a probe into possible illegal transshipment of AI servers to China. U.S. futures were mixed to lower, with Nasdaq futures down about 0.5%. A claim in one report that the Justice Department found no evidence of criminal wrongdoing was not confirmed in any other source, so I am not using it."
+      ],
+      "background": [
+        "A [[material weakness]] is an accounting term for a flaw in a company's controls that creates a reasonable possibility that a serious misstatement would not be caught in time. It does not mean the numbers are wrong, but it does mean investors cannot rely on the process that produces them.",
+        "The 10-Q is the quarterly report that public companies file with the SEC. Missing the deadline is rare for a company of Nvidia's size. A five-day extension is the standard grace period, and missing it again would raise the stakes."
+      ],
+      "whyItMatters": [
+        "Nvidia is the market's largest and most closely tracked stock. A company whose governance has been questioned for weeks now says its controls were weak. That raises the risk of new disclosures, legal exposure and a loss of confidence in the AI group it leads."
+      ],
+      "views": [
+        {
+          "camp": "Contained",
+          "thesis": "The weaknesses are about governance, not the numbers.",
+          "argument": "Nvidia says no errors were found in published results and the 10-Q is due within days."
+        },
+        {
+          "camp": "Credibility problem",
+          "thesis": "A material weakness plus a probe is a serious signal.",
+          "argument": "The company withdrew reliance on its annual-report conclusion, and the root cause is the CEO investigation."
+        }
+      ],
+      "interview": {
+        "question": "Nvidia says it has material weaknesses in internal controls and missed its 10-Q deadline. How do you think about the stock?",
+        "answer": "My view is that this raises risk without proving the numbers are wrong. The reason is that Nvidia says published financials are not affected, but the control failure and the investigation leave room for further disclosures. I'd change my mind if the 10-Q arrives on time and shows no restatement.",
+        "followUp": {
+          "question": "What would worry you most on Wednesday?",
+          "answer": "A second delay, a restatement, or new risk factors that point to wider legal exposure."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "material weakness",
+          "definition": "A flaw in a company's financial reporting controls that creates a real chance a serious misstatement would go undetected.",
+          "example": "Nvidia disclosed material weaknesses tied to tone at the top and hotline reports."
+        },
+        {
+          "term": "10-Q",
+          "definition": "The quarterly financial report public companies must file with the SEC.",
+          "example": "Nvidia's 10-Q is now due Dec. 9."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed Dec 9",
+          "what": "Nvidia's 10-Q deadline, same day as the Fed decision."
+        },
+        {
+          "when": "Mon open",
+          "what": "Whether Nvidia stabilizes after Friday's drop."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Axios: Nvidia acknowledges material weaknesses in internal control",
+          "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+        },
+        {
+          "name": "AP via AJC: Nvidia misses an SEC deadline as it investigates Huang's affairs",
+          "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+        },
+        {
+          "name": "StockAnalysis: Nvidia delays its 10-Q and reports material weaknesses",
+          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+        },
+        {
+          "name": "AP via The Star: Asia shares edge down, with wary eye on Nvidia",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
         }
       ]
     }
