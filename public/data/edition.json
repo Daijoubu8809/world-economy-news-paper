@@ -1,42 +1,42 @@
 {
   "version": 2,
-  "id": "2026-12-08-am",
-  "number": 98,
-  "editionType": "am",
-  "publishedAt": "2026-12-08T06:53:00-05:00",
-  "checkedAt": "2026-12-08T06:53:00-05:00",
-  "nextRunAt": "2026-12-08T16:52:00-05:00",
-  "lead": "futures-rebound-fed-meeting-begins-nvidia-recovers-dec-8-2026",
+  "id": "2026-12-08-pm",
+  "number": 99,
+  "editionType": "pm",
+  "publishedAt": "2026-12-08T16:53:00-05:00",
+  "checkedAt": "2026-12-08T16:53:00-05:00",
+  "nextRunAt": "2026-12-09T06:52:00-05:00",
+  "lead": "stocks-snap-slide-software-rallies-chips-fall-sp-7257-dec-8-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Futures:** higher after two tech selloffs: Dow about +0.1%, S&P 500 about +0.3%, Nasdaq-100 about +0.4% (Reuters-based, early).",
-      "**Nvidia:** up about 1.4% premarket after losing more than 16% in four sessions; 10-Q due Wednesday.",
-      "**Tesla correction:** the end of SpaceX merger talks is unconfirmed; Tesla said on Dec. 3 talks continue.",
-      "**Fed:** the two-day meeting begins; a hike is expected Wednesday."
+      "**Close:** S&P 500 +0.48% to 7,257.08, Nasdaq +0.84%, Dow +0.63% to 50,738.80.",
+      "**Leadership:** software and large tech up, chips down; the typical stock went nowhere, per one report.",
+      "**Wednesday:** the Fed decision at 2 PM ET and Nvidia's 10-Q deadline.",
+      "**Thursday:** November CPI."
     ],
-    "mood": "A lull between swells: the Fed wave rolls in tomorrow."
+    "mood": "A short calm between swells: the big wave arrives Wednesday."
   },
   "tape": {
-    "asOf": "Mon close",
+    "asOf": "Tue close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "7,222.54",
-        "change": "-1.02%",
-        "direction": "down"
+        "value": "7,257.08",
+        "change": "+0.48%",
+        "direction": "up"
       },
       {
         "label": "Nasdaq",
-        "value": "23,826.04",
-        "change": "-1.49%",
-        "direction": "down"
+        "value": "24,026.11",
+        "change": "+0.84%",
+        "direction": "up"
       },
       {
         "label": "Dow",
-        "value": "50,420.61",
-        "change": "-0.67%",
-        "direction": "down"
+        "value": "50,738.80",
+        "change": "+0.63%",
+        "direction": "up"
       }
     ]
   },
@@ -44,28 +44,27 @@
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Futures bounce after two tech selloffs; Fed meeting begins.",
+      "line": "A narrow bounce on Tuesday: software up, chips down, the S&P 500 at 7,257.08.",
       "changed": true,
-      "storyId": "futures-rebound-fed-meeting-begins-nvidia-recovers-dec-8-2026"
+      "storyId": "stocks-snap-slide-software-rallies-chips-fall-sp-7257-dec-8-2026"
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Up about 1.4% premarket; 10-Q due Wednesday; a House appearance by Huang is reported for Dec. 10.",
-      "changed": true
+      "line": "No change: the 10-Q is due Wednesday; I found no news Tuesday evening.",
+      "changed": false
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "The two-day meeting begins; a 25bp hike is expected Wednesday.",
-      "changed": true
+      "line": "No change: the meeting's first day passed; a 25bp hike is expected Wednesday.",
+      "changed": false
     },
     {
       "id": "tesla-spacex",
       "title": "Tesla and SpaceX",
-      "line": "Talks status unclear: Tesla said Dec. 3 talks continue; one report says they ended.",
-      "changed": true,
-      "storyId": "tesla-spacex-merger-talks-end-shares-fall-dec-7-2026"
+      "line": "No change: the end of talks is unconfirmed.",
+      "changed": false
     },
     {
       "id": "opec-2027",
@@ -118,90 +117,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "fed-hike-expected-wednesday-cpi-thursday-week-ahead-dec-6-2026",
-      "beat": "fed-macro",
-      "headline": "Week ahead: the Fed is expected to raise rates again on Wednesday even after payrolls fell; CPI follows Thursday",
-      "dek": "Previews say futures price a quarter-point hike at roughly 95%, and the dot plot is the real risk. Stocks are coming off a Friday AI selloff.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-06T11:53:00-05:00",
-      "updatedAt": "2026-12-06T11:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Previews put the chance of a **quarter-point hike** on Dec. 9 at about 95% in futures (one report); the Fed's meeting runs Dec. 8-9 with projections and a press conference.",
-        "November CPI is due Thursday, Dec. 10, with a reported consensus near 3.7% headline and 2.9% core on a year-over-year basis.",
-        "Broadcom, Adobe and Costco report earnings this week, per previews, and the market is also watching Nvidia fallout; I could not verify exact dates or whether Nvidia filed its 10-Q."
-      ],
-      "whatHappened": [
-        "Week-ahead coverage, including Reuters' Wall St Week Ahead piece carried by Fidelity, frames the Fed's last meeting of 2026 as a test of a fragile rebound after Friday's selloff. One preview says futures give about a 95% probability to a quarter-point increase, with the rest on a larger move; Chair Kevin Warsh holds a press conference after the decision on Wednesday, Dec. 9, which also brings new economic projections.",
-        "November CPI follows on Thursday, with reported consensus of about 3.7% for headline and 2.9% for core inflation over a year earlier. Previews also list Broadcom, Adobe and Costco earnings and more Nvidia fallout. These are previews, so numbers differ by source; one item I found was unreliable and I excluded it."
-      ],
-      "background": [
-        "The [[dot plot]] is the chart of where each Fed official expects interest rates to be in coming years. It is published four times a year with the projections and often moves markets more than the decision itself.",
-        "[[Core CPI]] strips out food and energy to show the underlying trend in consumer prices. The Fed watches it closely because oil and food swings can be temporary."
-      ],
-      "whyItMatters": [
-        "A hike into a negative payroll print would be a statement that inflation is the priority. The dot plot and Warsh's press conference decide whether markets expect more hikes in 2027. Stocks, especially the AI names that fell Friday, are sensitive to that signal."
-      ],
-      "views": [
-        {
-          "camp": "Hike and signal more",
-          "thesis": "Inflation is still too high.",
-          "argument": "Headline inflation near 3.7% and a falling unemployment rate leave the Fed little room to stop, despite one weak payroll month."
-        },
-        {
-          "camp": "Hike and pause",
-          "thesis": "A hike is priced; the signal is about the pause.",
-          "argument": "With payrolls falling and revisions negative, the Fed may raise now but hint that it is near the end."
-        }
-      ],
-      "interview": {
-        "question": "The Fed is about to hike after a negative payroll print. What do you watch on Wednesday?",
-        "answer": "My view is that the dot plot and the press conference matter more than the decision. The reason is that the hike is priced at about 95% in futures, so the surprise lies in the path for 2027. I'd change my mind if the Fed signals a pause, which would be a shift from what the market expects.",
-        "followUp": {
-          "question": "How do you trade a priced event?",
-          "answer": "You trade the gap between what is priced and what the Fed signals; with a decision at 95%, the dots and the language are the trade."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "dot plot",
-          "definition": "The Fed's chart of officials' individual forecasts for interest rates.",
-          "example": "Dots shifting higher signal more hikes ahead."
-        },
-        {
-          "term": "core CPI",
-          "definition": "Consumer price inflation excluding food and energy.",
-          "example": "Core CPI near 2.9% is the underlying trend."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Wed Dec 9, 2:00 PM ET",
-          "what": "FOMC decision, dot plot and Warsh's press conference."
-        },
-        {
-          "when": "Thu Dec 10",
-          "what": "November CPI."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters via Fidelity: Wall St Week Ahead, Fed outlook set to test stocks' rebound",
-          "url": "https://www.fidelity.com/news/article/us-markets/202612060900RTRSNEWSCOMBINED_L6N47F13P_1"
-        },
-        {
-          "name": "Yahoo Finance: A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout",
-          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
-        },
-        {
-          "name": "GazeWire: Fed decision, Broadcom earnings, Nvidia fallout, week ahead",
-          "url": "https://gazewire.com/economy/capital-markets/fed-rate-decision-broadcom-earnings-and-nvidia-fallout-dominate-week-ahead"
-        }
-      ]
-    },
     {
       "id": "nvidia-material-weaknesses-late-10-q-due-wednesday-dec-7-2026",
       "beat": "markets",
@@ -426,86 +341,99 @@
       ]
     },
     {
-      "id": "futures-rebound-fed-meeting-begins-nvidia-recovers-dec-8-2026",
+      "id": "stocks-snap-slide-software-rallies-chips-fall-sp-7257-dec-8-2026",
       "beat": "markets",
-      "headline": "Futures rebound as the Fed's two-day meeting begins and Nvidia recovers after about 16% in losses over four sessions",
-      "dek": "Index futures are higher after two tech selloffs. A hike is expected Wednesday, and a report says Huang is due before a House committee on Dec. 10.",
+      "headline": "Stocks snap a two-day slide as software rallies and chips fall: S&P 500 +0.48% to 7,257.08, Nasdaq +0.84%",
+      "dek": "The Dow rose 0.63% on the first day of the Fed's meeting. The gains were narrow: one report says the average stock went nowhere.",
       "importance": 4,
       "depth": "full",
       "developing": false,
-      "publishedAt": "2026-12-08T06:53:00-05:00",
-      "updatedAt": "2026-12-08T06:53:00-05:00",
+      "publishedAt": "2026-12-08T16:53:00-05:00",
+      "updatedAt": "2026-12-08T16:53:00-05:00",
       "readMinutes": 2,
       "tldr": [
-        "Per Reuters and other premarket notes, futures were up: Dow about **0.1%**, S&P 500 about **0.3% to 0.55%** and Nasdaq-100 about **0.4% to 0.9%**, depending on the time of the report.",
-        "Nvidia was up about 1.4% premarket after losing more than 16% over four sessions, per one report.",
-        "The Fed meets Dec. 8-9 with a 25-basis-point hike expected; I could not verify Asia, Europe, yields or oil."
+        "Closes per The Company Chronicle and Proactive Investors: Dow **50,738.80 (+0.63%)**, S&P 500 **7,257.08 (+0.48%)**, Nasdaq **24,026.11 (+0.84%)**.",
+        "Software and large tech led, with Microsoft reported up about 4%, while chip stocks fell.",
+        "The equal-weight S&P 500 was reported flat and small caps slipped; the Fed's decision is Wednesday at 2 PM ET."
       ],
       "whatHappened": [
-        "U.S. [[futures]] pointed higher on Tuesday as AI stocks recovered, with the Fed's two-day meeting starting later in the day. A Reuters-based report had Dow E-minis up 0.12%, S&P 500 E-minis up 0.30% and Nasdaq-100 E-minis up 0.44% at 5:06 AM ET, while another outlet had larger gains later in the morning, so the figures differ by time.",
-        "Nvidia gained about 1.4% premarket after shedding more than 16% in four sessions, according to one report. The same report says it delayed its 10-Q on Friday to evaluate internal controls and that Huang is due before the House intelligence committee on Dec. 10; I could not confirm that date from a second source. Markets expect a 25-basis-point hike on Wednesday. I found no Asia or Europe closes, yields or oil prices."
+        "Wall Street ended a two-day slide on Tuesday, the first day of the Fed's final meeting of the year. The S&P 500 rose 34.54 points, or 0.48%, to 7,257.08, the Nasdaq Composite gained 200.07 points, or 0.84%, to 24,026.11 and the Dow added 318.19 points, or 0.63%, to 50,738.80, according to The Company Chronicle (citing Yahoo Finance data) and Proactive Investors. The moves fit Monday's closes.",
+        "Tech and software led the gains, with Microsoft reported up about 4%, while chip stocks fell, per the same reports. One report said the equal-weight S&P 500 was flat and small caps slipped, which means the rise came from a few large stocks, a sign of narrow [[breadth]]. I could not verify yields, oil or Nvidia's close, nor after-hours earnings moves."
       ],
       "background": [
-        "Futures trade almost around the clock, so they show where traders expect stocks to open. A rebound after two selloffs shows buyers returning, but it says little about whether the gains hold through the day.",
-        "The week is stacked with events, so moves are likely to be large. Futures can swing by the time of day, which is why different outlets show different percentages for the same session."
+        "Breadth tells you how many stocks join an index move. The S&P 500 is weighted by size, so a few giants can lift it while the typical stock is flat, as one report said happened Tuesday.",
+        "The split inside tech also matters: software rose while chips fell, so money moved within the AI trade, not out of it."
       ],
       "whyItMatters": [
-        "The market is trying to stabilize ahead of the Fed decision, Nvidia's filing deadline on Wednesday and CPI on Thursday. A bounce would help, but each of those can reverse it."
+        "The bounce is not yet a recovery: it is narrow and it came before the biggest events of the week. The Fed decision and dot plot, Nvidia's filing and Thursday's CPI can each move the market more than Tuesday did."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Nasdaq",
+          "move": "+0.84%",
+          "direction": "up"
+        },
+        {
+          "asset": "S&P 500",
+          "move": "+0.48%",
+          "direction": "up"
+        },
+        {
+          "asset": "Dow",
+          "move": "+0.63%",
+          "direction": "up"
+        }
       ],
       "views": [
         {
-          "camp": "A relief bounce",
-          "thesis": "After two selloffs, buyers are stepping in.",
-          "argument": "Nvidia is recovering and futures are positive, which supports a short-term low."
+          "camp": "A start to stabilization",
+          "thesis": "The slide stopped, and software leadership shows buyers are selective.",
+          "argument": "Tech is rebuilding from the top without needing chips to lead."
         },
         {
-          "camp": "A dead-cat bounce",
-          "thesis": "The catalysts are still ahead.",
-          "argument": "A hike, an Nvidia filing and CPI can each trigger another leg down."
+          "camp": "A thin bounce",
+          "thesis": "A flat average stock says there is little conviction.",
+          "argument": "With small caps down and chips weak, any bad news on Wednesday can send it back."
         }
       ],
       "interview": {
-        "question": "Futures are up 0.3% after two selloffs, with the Fed tomorrow. What do you do?",
-        "answer": "My view is to treat it as noise until the events pass. The reason is that three binary catalysts land in 48 hours and a premarket bounce does not change them. I'd change my mind if the bounce holds through the cash session on rising volume.",
+        "question": "The S&P 500 rose 0.5% but the equal-weight index was flat. What does that say?",
+        "answer": "My view is that the bounce is narrow and low conviction. The reason is that a few big names carried the cap-weighted index while the typical stock did not move. I'd change my mind if the equal-weight index and small caps start to rise, which would show breadth improving.",
         "followUp": {
-          "question": "What would you look at to judge the bounce?",
-          "answer": "Whether Nvidia holds its gain and whether breadth improves beyond tech."
+          "question": "Why does it matter before the Fed?",
+          "answer": "Because a fragile, narrow market is more likely to react sharply to a surprise from the dot plot."
         }
       },
       "keyTerms": [
         {
-          "term": "futures",
-          "definition": "Contracts on an index that trade nearly around the clock, so they show where stocks are expected to open.",
-          "example": "S&P futures up 0.3% at 5 AM point to a higher open."
+          "term": "breadth",
+          "definition": "How many stocks or sectors take part in a market move.",
+          "example": "A flat equal-weight index with a rising S&P 500 is narrow breadth."
         },
         {
-          "term": "dead-cat bounce",
-          "definition": "A brief recovery after a sharp fall that does not change the downtrend.",
-          "example": "A one-day rebound followed by another drop."
+          "term": "equal-weight index",
+          "definition": "An index that gives each stock the same weight instead of weighting by company size.",
+          "example": "If it is flat while the S&P 500 rises, the gain came from the largest stocks."
         }
       ],
       "watchNext": [
         {
-          "when": "Wed Dec 9",
-          "what": "Fed decision and Nvidia's 10-Q deadline."
+          "when": "Wed Dec 9, 2:00 PM ET",
+          "what": "Fed decision, dot plot and Warsh's press conference."
         },
         {
-          "when": "Thu Dec 10",
-          "what": "November CPI; a House appearance by Huang is reported."
+          "when": "Wed Dec 9",
+          "what": "Nvidia's 10-Q deadline."
         }
       ],
       "sources": [
         {
-          "name": "Reuters via Investing.com: Wall St futures edge up as AI firms recover; Fed in focus",
-          "url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
+          "name": "The Company Chronicle: Stocks close, Microsoft jumps 4%, S&P 500 gains 0.5%",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-5-percent-microsoft-4-percent-chips-fall-december-8-2026"
         },
         {
-          "name": "FXStreet: Dow Jones futures rise as AI stocks rebound ahead of Fed meeting",
-          "url": "https://www.fxstreet.com/news/dow-jones-futures-rise-as-ai-stocks-rebound-ahead-of-fed-meeting-202612080830"
-        },
-        {
-          "name": "Eurasia Business News: Futures rise before the Fed meeting after two tech sell-offs",
-          "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
+          "name": "Proactive Investors: Markets live, indexes finish higher as tech stocks diverge",
+          "url": "https://www.proactiveinvestors.com/companies/news/1103116/markets-live-ftse-100-faces-cautious-open-as-retail-sales-weaken-1103116.html"
         }
       ]
     }

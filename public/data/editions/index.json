@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-08-pm",
+      "number": 99,
+      "editionType": "pm",
+      "publishedAt": "2026-12-08T16:53:00-05:00",
+      "lead": "Stocks snap a two-day slide as software rallies and chips fall: S&P 500 +0.48% to 7,257.08, Nasdaq +0.84%",
+      "stories": 4
+    },
+    {
       "id": "2026-12-08-am",
       "number": 98,
       "editionType": "am",
