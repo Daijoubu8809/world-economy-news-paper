@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-07-pm",
-  "number": 97,
-  "editionType": "pm",
-  "publishedAt": "2026-12-07T16:53:00-05:00",
-  "checkedAt": "2026-12-07T16:53:00-05:00",
-  "nextRunAt": "2026-12-08T06:52:00-05:00",
-  "lead": "stocks-fall-nvidia-tesla-sp-7222-nasdaq-23826-dec-7-2026",
+  "id": "2026-12-08-am",
+  "number": 98,
+  "editionType": "am",
+  "publishedAt": "2026-12-08T06:53:00-05:00",
+  "checkedAt": "2026-12-08T06:53:00-05:00",
+  "nextRunAt": "2026-12-08T16:52:00-05:00",
+  "lead": "futures-rebound-fed-meeting-begins-nvidia-recovers-dec-8-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** Nasdaq -1.49%, S&P 500 -1.02% to 7,222.54, Dow -0.67% to 50,420.61.",
-      "**Nvidia and Tesla:** Nvidia reported down about 5.8%; Tesla about 10% after SpaceX talks ended.",
-      "**Wednesday:** the Fed decision at 2 PM ET and Nvidia's 10-Q deadline.",
-      "**Thursday:** November CPI."
+      "**Futures:** higher after two tech selloffs: Dow about +0.1%, S&P 500 about +0.3%, Nasdaq-100 about +0.4% (Reuters-based, early).",
+      "**Nvidia:** up about 1.4% premarket after losing more than 16% in four sessions; 10-Q due Wednesday.",
+      "**Tesla correction:** the end of SpaceX merger talks is unconfirmed; Tesla said on Dec. 3 talks continue.",
+      "**Fed:** the two-day meeting begins; a hike is expected Wednesday."
     ],
-    "mood": "The swell is building: two big waves land on Wednesday."
+    "mood": "A lull between swells: the Fed wave rolls in tomorrow."
   },
   "tape": {
     "asOf": "Mon close",
@@ -44,50 +44,46 @@
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Second straight drop: the S&P 500 closed at 7,222.54; the Nasdaq is down about 3.9% from Tuesday.",
+      "line": "Futures bounce after two tech selloffs; Fed meeting begins.",
       "changed": true,
-      "storyId": "stocks-fall-nvidia-tesla-sp-7222-nasdaq-23826-dec-7-2026"
+      "storyId": "futures-rebound-fed-meeting-begins-nvidia-recovers-dec-8-2026"
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Nvidia was reported down about 5.8% Monday; the 10-Q is due Wednesday.",
+      "line": "Up about 1.4% premarket; 10-Q due Wednesday; a House appearance by Huang is reported for Dec. 10.",
       "changed": true
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "No change: a hike is expected Wednesday; CPI follows Thursday.",
-      "changed": false
+      "line": "The two-day meeting begins; a 25bp hike is expected Wednesday.",
+      "changed": true
+    },
+    {
+      "id": "tesla-spacex",
+      "title": "Tesla and SpaceX",
+      "line": "Talks status unclear: Tesla said Dec. 3 talks continue; one report says they ended.",
+      "changed": true,
+      "storyId": "tesla-spacex-merger-talks-end-shares-fall-dec-7-2026"
     },
     {
       "id": "opec-2027",
       "title": "OPEC+ and oil",
       "line": "No change: the baseline decision is pushed to June.",
       "changed": false
-    },
-    {
-      "id": "permitting",
-      "title": "The permitting reform bill",
-      "line": "No change: no final vote is confirmed.",
-      "changed": false
     }
   ],
   "feature": {
-    "kind": "week-ahead",
-    "date": "2026-12-07",
-    "title": "The week ahead: a Fed hike, Nvidia's filing and a CPI test",
+    "kind": "explainer",
+    "date": "2026-12-08",
+    "title": "What 'priced in' means, and why the Fed's dots matter more than the hike",
     "body": [
-      "Three things decide the week. On Wednesday, Dec. 9, the Fed announces its decision at 2:00 PM ET with new projections, and previews say a quarter-point hike is largely priced. The dot plot and the press conference are where a surprise could come.",
-      "The same day, Nvidia faces its extended deadline to file its 10-Q after disclosing material weaknesses in its controls. A clean, on-time filing would calm the AI group; a second delay would not.",
-      "On Thursday, November CPI arrives, with reported consensus near 3.7% for headline and 2.9% for core inflation.",
-      "Previews also list Broadcom, Adobe and Costco earnings this week, but I could not confirm the exact dates. Later in the week, Anthropic's fast entry to the Russell indexes is set for after the close on Friday, Dec. 11, if it qualifies."
+      "Markets look ahead. When traders believe the Fed will raise rates by a quarter point on Wednesday, they have already moved bond yields, the dollar and stock prices to reflect it. That is what 'priced in' means.",
+      "Futures on the Fed's rate give a rough probability. If the market assigns a probability close to 100% to a hike, the hike itself carries almost no new information. The price move comes from the gap between what traders expected and what actually happens.",
+      "That gap can show up in three places on Wednesday: the decision itself, the language in the statement, and the dot plot, which shows where each official expects rates to go over the next years. A higher path than markets expect is a hawkish surprise; a lower path is dovish.",
+      "For a desk, the habit is to ask not 'what will the Fed do?' but 'what is already in the price, and what would change it?'. A priced hike with a pause signal can lift stocks, while a priced hike with more to come can hit them."
     ]
-  },
-  "numberOfDay": {
-    "value": "-3.9%",
-    "label": "The Nasdaq's decline from Tuesday's close of 24,800.05 to Monday's 23,826.04",
-    "why": "A three-session slide ahead of the Fed decision and Nvidia's filing."
   },
   "calendar": [
     {
@@ -307,12 +303,12 @@
       "readMinutes": 3,
       "tldr": [
         "Closes per CNBC's live coverage: Dow **50,420.61 (-0.67%)**, S&P 500 **7,222.54 (-1.02%)**, Nasdaq **23,826.04 (-1.49%)**; a 24/7 Wall St. report has slightly different levels.",
-        "Nvidia was reported down about 5.8% after delaying its 10-Q, and Tesla about 9% to 11% after merger talks with SpaceX ended.",
+        "Nvidia was reported down about 5.8% after delaying its 10-Q, and Tesla about 9% to 11% after reports that merger talks with SpaceX ended, which I could not confirm.",
         "Reports tie the slide to AI-spending doubts and Wednesday's Fed decision; I could not verify yields, oil or after-hours moves."
       ],
       "whatHappened": [
         "U.S. stocks fell for the second straight session, led by technology. According to CNBC's live blog, the S&P 500 fell 1.02% to 7,222.54, the Nasdaq Composite fell 1.49% to 23,826.04 and the Dow fell 0.67% to 50,420.61. 24/7 Wall St. gave a Dow close of 50,408.40 and an S&P 500 near 7,218, so the exact closes differ slightly by outlet. They fit Friday's closes of 7,297.07, 24,186.78 and 50,760.79.",
-        "Nvidia was reported down about 5.8% after delaying its quarterly filing and citing material weaknesses in internal controls, and Tesla dropped roughly 9% to 11% after merger talks with SpaceX ended, per Benzinga and Yahoo Finance. Analysts cited doubts about AI spending and the Fed decision expected on Wednesday. Compared with Tuesday, Dec. 1, when the Nasdaq closed at 24,800.05, it is down about 3.9%. I found no verified Treasury yield, oil or after-hours earnings figures."
+        "Nvidia was reported down about 5.8% after delaying its quarterly filing and citing material weaknesses in internal controls, and Tesla dropped roughly 9% to 11% after reports that merger talks with SpaceX ended, which I could not confirm, per Benzinga and Yahoo Finance. Analysts cited doubts about AI spending and the Fed decision expected on Wednesday. Compared with Tuesday, Dec. 1, when the Nasdaq closed at 24,800.05, it is down about 3.9%. I found no verified Treasury yield, oil or after-hours earnings figures."
       ],
       "background": [
         "A [[pullback]] is a decline of several percent from a recent high. It is smaller than a correction (10%) and happens often in a rally; what matters is whether buyers show up.",
@@ -398,33 +394,118 @@
     {
       "id": "tesla-spacex-merger-talks-end-shares-fall-dec-7-2026",
       "beat": "markets",
-      "headline": "Tesla falls about 10% after merger talks with SpaceX end, its biggest one-day loss in value, per one report",
-      "dek": "Reports put the drop between about 9% and 11%. I could not find the companies' own statements.",
+      "headline": "Tesla's roughly 10% drop is tied to the end of SpaceX talks by one outlet, but Tesla said Dec. 3 that talks continue",
+      "dek": "Correction: I reported the talks as ended. I could not confirm that; the last status I found, from Dec. 3, was that no deal was agreed and work continues.",
       "importance": 4,
       "depth": "brief",
       "developing": false,
       "publishedAt": "2026-12-07T16:53:00-05:00",
-      "updatedAt": "2026-12-07T16:53:00-05:00",
+      "updatedAt": "2026-12-08T06:53:00-05:00",
+      "updateNote": "Correction: the end of talks is unconfirmed; Tesla said on Dec. 3 that talks continue.",
       "readMinutes": 1,
       "tldr": [
-        "Benzinga and Yahoo Finance report that talks to combine Tesla and SpaceX ended and Tesla shares fell about 10.7% in one day.",
-        "One report calls it Tesla's largest one-day loss in market value; I could not confirm that or the reason talks collapsed."
+        "Benzinga linked Tesla's drop of about 10% to the end of merger talks with SpaceX; I could not confirm that from a second source.",
+        "On Dec. 3 Tesla said it continues to work with advisors and SpaceX counterparts; no definitive agreement had been announced."
       ],
       "whatHappened": [
-        "Tesla shares fell sharply on Monday after reports that talks about a combination with SpaceX had ended. Benzinga headlined a 10.7% decline and Yahoo Finance reported a drop of more than 10%, while another outlet had Tesla down about 9%. One report calls it the largest one-day loss in Tesla's market value.",
-        "I did not find a statement from either company, the terms that were discussed or why talks collapsed, so treat the details as unconfirmed."
+        "Tesla shares fell about 9% to 11% on Monday, according to Benzinga, Yahoo Finance and others. Benzinga's headline said merger talks with SpaceX had ended, but I could not find a company statement or a second report saying so. TechCrunch reported on Dec. 3 that Tesla and SpaceX were not merging yet, that Tesla said it continues to work with its advisors and SpaceX on complex issues, and that no definitive agreement had been announced.",
+        "My earlier edition and headline described the talks as ended and the drop as Tesla's biggest in value. Neither claim is confirmed, so I have corrected them."
       ],
       "whyItMatters": [
         "Tesla is one of the largest U.S. stocks, so a 10% drop weighs on the Nasdaq and S&P 500 by itself, and it adds to the tech pile-up before the Fed decision."
       ],
       "sources": [
         {
-          "name": "Benzinga: Tesla tumbles 10.7%, SpaceX talks collapse",
-          "url": "https://benzinga.com/markets/equities/26/12/63926426/stock-market-today-tesla-spacex-merger-talks-end-nvidia-10q"
+          "name": "TechCrunch: Tesla and SpaceX aren't merging yet, we cannot guarantee that we will",
+          "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
         },
         {
-          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower, Tesla sinks",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+          "name": "Benzinga: Tesla tumbles 10.7%, SpaceX talks collapse",
+          "url": "https://benzinga.com/markets/equities/26/12/63926426/stock-market-today-tesla-spacex-merger-talks-end-nvidia-10q"
+        }
+      ]
+    },
+    {
+      "id": "futures-rebound-fed-meeting-begins-nvidia-recovers-dec-8-2026",
+      "beat": "markets",
+      "headline": "Futures rebound as the Fed's two-day meeting begins and Nvidia recovers after about 16% in losses over four sessions",
+      "dek": "Index futures are higher after two tech selloffs. A hike is expected Wednesday, and a report says Huang is due before a House committee on Dec. 10.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-08T06:53:00-05:00",
+      "updatedAt": "2026-12-08T06:53:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "Per Reuters and other premarket notes, futures were up: Dow about **0.1%**, S&P 500 about **0.3% to 0.55%** and Nasdaq-100 about **0.4% to 0.9%**, depending on the time of the report.",
+        "Nvidia was up about 1.4% premarket after losing more than 16% over four sessions, per one report.",
+        "The Fed meets Dec. 8-9 with a 25-basis-point hike expected; I could not verify Asia, Europe, yields or oil."
+      ],
+      "whatHappened": [
+        "U.S. [[futures]] pointed higher on Tuesday as AI stocks recovered, with the Fed's two-day meeting starting later in the day. A Reuters-based report had Dow E-minis up 0.12%, S&P 500 E-minis up 0.30% and Nasdaq-100 E-minis up 0.44% at 5:06 AM ET, while another outlet had larger gains later in the morning, so the figures differ by time.",
+        "Nvidia gained about 1.4% premarket after shedding more than 16% in four sessions, according to one report. The same report says it delayed its 10-Q on Friday to evaluate internal controls and that Huang is due before the House intelligence committee on Dec. 10; I could not confirm that date from a second source. Markets expect a 25-basis-point hike on Wednesday. I found no Asia or Europe closes, yields or oil prices."
+      ],
+      "background": [
+        "Futures trade almost around the clock, so they show where traders expect stocks to open. A rebound after two selloffs shows buyers returning, but it says little about whether the gains hold through the day.",
+        "The week is stacked with events, so moves are likely to be large. Futures can swing by the time of day, which is why different outlets show different percentages for the same session."
+      ],
+      "whyItMatters": [
+        "The market is trying to stabilize ahead of the Fed decision, Nvidia's filing deadline on Wednesday and CPI on Thursday. A bounce would help, but each of those can reverse it."
+      ],
+      "views": [
+        {
+          "camp": "A relief bounce",
+          "thesis": "After two selloffs, buyers are stepping in.",
+          "argument": "Nvidia is recovering and futures are positive, which supports a short-term low."
+        },
+        {
+          "camp": "A dead-cat bounce",
+          "thesis": "The catalysts are still ahead.",
+          "argument": "A hike, an Nvidia filing and CPI can each trigger another leg down."
+        }
+      ],
+      "interview": {
+        "question": "Futures are up 0.3% after two selloffs, with the Fed tomorrow. What do you do?",
+        "answer": "My view is to treat it as noise until the events pass. The reason is that three binary catalysts land in 48 hours and a premarket bounce does not change them. I'd change my mind if the bounce holds through the cash session on rising volume.",
+        "followUp": {
+          "question": "What would you look at to judge the bounce?",
+          "answer": "Whether Nvidia holds its gain and whether breadth improves beyond tech."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "futures",
+          "definition": "Contracts on an index that trade nearly around the clock, so they show where stocks are expected to open.",
+          "example": "S&P futures up 0.3% at 5 AM point to a higher open."
+        },
+        {
+          "term": "dead-cat bounce",
+          "definition": "A brief recovery after a sharp fall that does not change the downtrend.",
+          "example": "A one-day rebound followed by another drop."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed Dec 9",
+          "what": "Fed decision and Nvidia's 10-Q deadline."
+        },
+        {
+          "when": "Thu Dec 10",
+          "what": "November CPI; a House appearance by Huang is reported."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Investing.com: Wall St futures edge up as AI firms recover; Fed in focus",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
+        },
+        {
+          "name": "FXStreet: Dow Jones futures rise as AI stocks rebound ahead of Fed meeting",
+          "url": "https://www.fxstreet.com/news/dow-jones-futures-rise-as-ai-stocks-rebound-ahead-of-fed-meeting-202612080830"
+        },
+        {
+          "name": "Eurasia Business News: Futures rise before the Fed meeting after two tech sell-offs",
+          "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
         }
       ]
     }

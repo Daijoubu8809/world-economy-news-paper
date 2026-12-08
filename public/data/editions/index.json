@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-08-am",
+      "number": 98,
+      "editionType": "am",
+      "publishedAt": "2026-12-08T06:53:00-05:00",
+      "lead": "Futures rebound as the Fed's two-day meeting begins and Nvidia recovers after about 16% in losses over four sessions",
+      "stories": 5
+    },
+    {
       "id": "2026-12-07-pm",
       "number": 97,
       "editionType": "pm",
