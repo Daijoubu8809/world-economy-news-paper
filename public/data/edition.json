@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-08-pm",
-  "number": 99,
-  "editionType": "pm",
-  "publishedAt": "2026-12-08T16:53:00-05:00",
-  "checkedAt": "2026-12-08T16:53:00-05:00",
-  "nextRunAt": "2026-12-09T06:52:00-05:00",
-  "lead": "stocks-snap-slide-software-rallies-chips-fall-sp-7257-dec-8-2026",
+  "id": "2026-12-09-am",
+  "number": 100,
+  "editionType": "am",
+  "publishedAt": "2026-12-09T06:53:00-05:00",
+  "checkedAt": "2026-12-09T06:53:00-05:00",
+  "nextRunAt": "2026-12-09T16:52:00-05:00",
+  "lead": "fed-decision-day-hike-expected-futures-slip-dec-9-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** S&P 500 +0.48% to 7,257.08, Nasdaq +0.84%, Dow +0.63% to 50,738.80.",
-      "**Leadership:** software and large tech up, chips down; the typical stock went nowhere, per one report.",
-      "**Wednesday:** the Fed decision at 2 PM ET and Nvidia's 10-Q deadline.",
-      "**Thursday:** November CPI."
+      "**Fed:** a 25bp hike is widely expected at 2 PM ET; the dot plot and Warsh's press conference are the test.",
+      "**Futures:** S&P 500 down about 0.6%, Nasdaq-100 about 1.1%; chips lower premarket.",
+      "**Nvidia:** the 10-Q is due today; I found no second delay or restatement.",
+      "**After the close:** Broadcom and Adobe report; CPI is Thursday."
     ],
-    "mood": "A short calm between swells: the big wave arrives Wednesday."
+    "mood": "The big wave arrives at 2 PM: everyone has braced for the hike, but the dots are the weather."
   },
   "tape": {
     "asOf": "Tue close",
@@ -42,23 +42,24 @@
   },
   "storylines": [
     {
-      "id": "market-selloff",
-      "title": "The market selloff and rebound",
-      "line": "A narrow bounce on Tuesday: software up, chips down, the S&P 500 at 7,257.08.",
+      "id": "fed-december",
+      "title": "The Fed's December decision",
+      "line": "Decision at 2 PM ET: a 25bp hike is widely expected; the dots are the risk.",
       "changed": true,
-      "storyId": "stocks-snap-slide-software-rallies-chips-fall-sp-7257-dec-8-2026"
+      "storyId": "fed-decision-day-hike-expected-futures-slip-dec-9-2026"
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: the 10-Q is due Wednesday; I found no news Tuesday evening.",
-      "changed": false
+      "line": "The 10-Q is due today; no second delay or restatement found.",
+      "changed": true,
+      "storyId": "nvidia-material-weaknesses-late-10-q-due-wednesday-dec-7-2026"
     },
     {
-      "id": "fed-december",
-      "title": "The Fed's December decision",
-      "line": "No change: the meeting's first day passed; a 25bp hike is expected Wednesday.",
-      "changed": false
+      "id": "market-selloff",
+      "title": "The market selloff and rebound",
+      "line": "Futures are lower before the Fed after Tuesday's narrow bounce.",
+      "changed": true
     },
     {
       "id": "tesla-spacex",
@@ -74,28 +75,39 @@
     }
   ],
   "feature": {
-    "kind": "explainer",
-    "date": "2026-12-08",
-    "title": "What 'priced in' means, and why the Fed's dots matter more than the hike",
+    "kind": "debate",
+    "date": "2026-12-09",
+    "title": "Debate: hike and signal more, or hike and pause?",
     "body": [
-      "Markets look ahead. When traders believe the Fed will raise rates by a quarter point on Wednesday, they have already moved bond yields, the dollar and stock prices to reflect it. That is what 'priced in' means.",
-      "Futures on the Fed's rate give a rough probability. If the market assigns a probability close to 100% to a hike, the hike itself carries almost no new information. The price move comes from the gap between what traders expected and what actually happens.",
-      "That gap can show up in three places on Wednesday: the decision itself, the language in the statement, and the dot plot, which shows where each official expects rates to go over the next years. A higher path than markets expect is a hawkish surprise; a lower path is dovish.",
-      "For a desk, the habit is to ask not 'what will the Fed do?' but 'what is already in the price, and what would change it?'. A priced hike with a pause signal can lift stocks, while a priced hike with more to come can hit them."
+      "Setup: the Fed is expected to raise rates by a quarter point today even though November payrolls fell. The decision is priced; the question is what officials say about 2027.",
+      "The case for signaling more hikes: inflation is still above target, markets already expect about two more increases next year, and a Fed that hints at fewer risks losing credibility. Higher-for-longer would pressure growth stocks and keep the dollar firm.",
+      "The case for signaling a pause: the first fall in payrolls, downward revisions and a shrinking labor force suggest demand is cooling. A hike with a signal that the cycle is nearly over could be read as relief and lift stocks and bonds.",
+      "How a desk would trade it: not by picking a side but by naming the level that would prove it wrong. If the dots show a higher path than the market expects, long-duration assets are at risk. If they show a lower path, the reverse. The press conference can still reverse the first reaction, so size accordingly."
     ]
+  },
+  "numberOfDay": {
+    "value": "94.6%",
+    "label": "The CME-implied probability of a 25-basis-point Fed hike as of Dec. 4",
+    "why": "The decision is largely priced in, so the dot plot is the surprise risk."
   },
   "calendar": [
     {
       "date": "2026-12-09",
       "time": "2:00 PM ET",
       "label": "FOMC decision + dot plot, Warsh press conference",
-      "why": "Meeting Dec. 8-9; a quarter-point hike is expected, per previews."
+      "why": "A quarter-point hike is widely expected."
+    },
+    {
+      "date": "2026-12-09",
+      "time": "Deadline",
+      "label": "Nvidia 10-Q due",
+      "why": "The extended deadline after the Dec. 4 late-filing notice."
     },
     {
       "date": "2026-12-09",
       "time": "After close",
-      "label": "Nvidia 10-Q deadline; Broadcom and Adobe earnings",
-      "why": "Earnings dates are from one preview."
+      "label": "Broadcom and Adobe earnings",
+      "why": "Dates are from one preview."
     },
     {
       "date": "2026-12-10",
@@ -120,22 +132,22 @@
     {
       "id": "nvidia-material-weaknesses-late-10-q-due-wednesday-dec-7-2026",
       "beat": "markets",
-      "headline": "Nvidia flags material weaknesses in its internal controls and misses its 10-Q deadline; filing now due Wednesday",
-      "dek": "The disclosure, filed Friday, ties the problems to the board's investigation of Huang. Nvidia says no errors were found in financial statements already published.",
+      "headline": "Nvidia's 10-Q is due today; reports say no restatement is expected, and the shares are down about 1% premarket",
+      "dek": "The filing already says past controls conclusions no longer stand. A second delay would raise the stakes.",
       "importance": 5,
       "depth": "full",
       "developing": false,
       "publishedAt": "2026-12-07T06:54:00-05:00",
-      "updatedAt": "2026-12-07T06:54:00-05:00",
+      "updatedAt": "2026-12-09T06:53:00-05:00",
+      "updateNote": "Added the Dec. 9 deadline and what reports say about restatement.",
       "readMinutes": 3,
       "tldr": [
-        "Nvidia filed a late-filing notice on Dec. 4, saying it identified **material weaknesses** in internal control over financial reporting, including that senior management failed to set an appropriate \"tone at the top\".",
-        "It said on Dec. 3 that its last annual report's finding that controls were effective should no longer be relied on; it says published financials were not found to contain errors.",
-        "The 10-Q is now due **Wednesday, Dec. 9**; Nvidia fell more than 11% Friday, per AP, and futures were lower Monday morning."
+        "Nvidia's extended deadline for its 10-Q is today, Dec. 9; I found no report that it has been filed or delayed again.",
+        "Reports say the weaknesses did not cause a misstatement of previously issued financials; the notice also withdrew reliance on controls conclusions from its April and July quarterly reports."
       ],
       "whatHappened": [
-        "Nvidia told the SEC on Friday that it could not file its quarterly report on time and that it had identified [[material weaknesses|material weakness]] in its internal control over financial reporting, according to Axios, the Associated Press and others. The company said senior management failed to set an appropriate tone at the top and that reports to its Speak Up hotline were not escalated. It tied the issues to the board's investigation of CEO Jensen Huang, which began on Nov. 8 and covers his relationship with a former executive of Singapore's Megaspeed. On Dec. 3, Nvidia decided its prior annual report's conclusion that its controls were effective should no longer be relied upon, and it says the weaknesses have not led to errors in published financial statements.",
-        "Under the notice, Nvidia has five calendar days to file the [[10-Q]], which puts the deadline on Wednesday, Dec. 9. AP's Monday report says Nvidia shares fell more than 11% on Friday, erasing about $2.6 trillion of market value since the October peak, and that Taiwan's Taiex fell 4.1% on Monday after Taiwan's government said it was cooperating with U.S. authorities on a probe into possible illegal transshipment of AI servers to China. U.S. futures were mixed to lower, with Nasdaq futures down about 0.5%. A claim in one report that the Justice Department found no evidence of criminal wrongdoing was not confirmed in any other source, so I am not using it."
+        "Nvidia's extended deadline for its quarterly report is today. In its Dec. 4 late-filing notice, the company said it identified [[material weakness]] issues tied to the board's investigation of CEO Jensen Huang, and reports say it also said the weaknesses did not result in a misstatement of previously issued financial statements. Coverage notes this is Nvidia's first late quarterly report since 2006 (one source), that disclosure-controls conclusions in its April and July quarterly reports no longer stand, and that the SEC is already examining its accounting.",
+        "Semafor, as relayed by another outlet, reports disagreements over the language of the filing delayed it; I could not verify that. Nvidia fell about 1% premarket. I found nothing indicating a second delay or a restatement."
       ],
       "background": [
         "A [[material weakness]] is an accounting term for a flaw in a company's controls that creates a reasonable possibility that a serious misstatement would not be caught in time. It does not mean the numbers are wrong, but it does mean investors cannot rely on the process that produces them.",
@@ -188,20 +200,16 @@
       ],
       "sources": [
         {
+          "name": "The Next Web: Nvidia misses 10-Q deadline after finding material weaknesses",
+          "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"
+        },
+        {
+          "name": "24/7 Wall St.: Nvidia delays its 10-Q; past sign-offs should no longer be relied upon",
+          "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
+        },
+        {
           "name": "Axios: Nvidia acknowledges material weaknesses in internal control",
           "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
-        },
-        {
-          "name": "AP via AJC: Nvidia misses an SEC deadline as it investigates Huang's affairs",
-          "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
-        },
-        {
-          "name": "StockAnalysis: Nvidia delays its 10-Q and reports material weaknesses",
-          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
-        },
-        {
-          "name": "AP via The Star: Asia shares edge down, with wary eye on Nvidia",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia"
         }
       ]
     },
@@ -434,6 +442,94 @@
         {
           "name": "Proactive Investors: Markets live, indexes finish higher as tech stocks diverge",
           "url": "https://www.proactiveinvestors.com/companies/news/1103116/markets-live-ftse-100-faces-cautious-open-as-retail-sales-weaken-1103116.html"
+        }
+      ]
+    },
+    {
+      "id": "fed-decision-day-hike-expected-futures-slip-dec-9-2026",
+      "beat": "fed-macro",
+      "headline": "Fed decision day: a quarter-point hike is widely expected at 2 PM ET as stock futures slip and chips lead lower",
+      "dek": "Reuters calls it the Fed's second hike this year. The dot plot and Chair Warsh's press conference are the real tests, with Nvidia's 10-Q and CPI also due.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-09T06:53:00-05:00",
+      "updatedAt": "2026-12-09T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "The Fed is widely expected to raise rates by **25 basis points**; CME data on Dec. 4 showed about **94.6%** for a quarter-point hike and 5.4% for a half-point.",
+        "Futures were lower: S&P 500 about **0.6%** and Nasdaq-100 about **1.1%**, with Nvidia, AMD, Micron and Broadcom down 1% to 2.6% premarket.",
+        "Also today: Nvidia's 10-Q deadline, then Broadcom and Adobe earnings after the close; November CPI is Thursday."
+      ],
+      "whatHappened": [
+        "The Fed concludes its two-day meeting this afternoon, and a Reuters report says it is widely expected to raise rates by 25 basis points, its second hike this year. The decision comes at 2:00 PM ET with new economic projections, including the [[dot plot]], and a press conference by Chair Kevin Warsh. Morningstar's preview says market odds and many analysts anticipate one hike in December and two more in 2027. CME FedWatch data from Dec. 4 gave about a 94.6% probability to a 25-basis-point hike and 5.4% to a 50-basis-point move.",
+        "Premarket, S&P 500 futures were down about 0.6% and Nasdaq-100 futures about 1.1%, per Reuters and another note, with AMD down 2.1%, Micron 2.6%, Broadcom 2% and Nvidia about 1%. Broadcom and Adobe report after the close; one preview puts Broadcom's consensus at about $34.9 billion in revenue and $3.83 per share, and Adobe's at about $6.83 billion and $6.33. I could not verify yields, oil or Asia and Europe closes."
+      ],
+      "background": [
+        "When a move is already priced at about 95%, the hike itself carries little news. Markets trade the gap between what they expect and what the Fed says: the dot plot, the statement's wording and Warsh's answers.",
+        "The Fed's second hike this year comes as payrolls fell 6,000 in November. That tension, weak jobs against sticky inflation, is why the guidance on 2027 matters more than the decision."
+      ],
+      "whyItMatters": [
+        "The decision lands with the market on edge after three days of tech selling. A signal of more hikes in 2027 could hit growth stocks; a signal of a pause could lift them. CPI on Thursday then tests the Fed's case."
+      ],
+      "views": [
+        {
+          "camp": "Hike and signal more",
+          "thesis": "Inflation still needs tightening.",
+          "argument": "Markets expect two more hikes in 2027, and a Fed that hints at fewer risks losing credibility on inflation."
+        },
+        {
+          "camp": "Hike and signal a pause",
+          "thesis": "Weak jobs argue for the end of the cycle.",
+          "argument": "With payrolls down and revisions negative, the Fed may hike now and tell markets it is close to done."
+        }
+      ],
+      "interview": {
+        "question": "The Fed is 95% priced for a hike today. What is the trade?",
+        "answer": "My view is that the trade is the dot plot, not the decision. The reason is that a priced hike carries no surprise, so the move depends on the 2027 path versus market pricing. I'd change my mind if the Fed's language is clearly more hawkish or dovish than the two hikes the market expects.",
+        "followUp": {
+          "question": "How would you position before 2 PM?",
+          "answer": "Small, with a defined view on the dots, since the press conference can reverse the first reaction."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "dot plot",
+          "definition": "The Fed's chart of officials' individual forecasts for interest rates.",
+          "example": "Dots shifting higher signal more hikes ahead."
+        },
+        {
+          "term": "basis point",
+          "definition": "One hundredth of a percentage point.",
+          "example": "A 25-basis-point hike is a quarter of a percentage point."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed 2:00 PM ET",
+          "what": "Fed decision, dot plot and Warsh's press conference."
+        },
+        {
+          "when": "Wed after close",
+          "what": "Broadcom and Adobe earnings."
+        },
+        {
+          "when": "Thu 8:30 AM ET",
+          "what": "November CPI."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Investing.com: US stock futures edge down after recovery; Fed in focus",
+          "url": "https://www.investing.com/news/economy-news/us-stock-futures-edge-down-after-recovery-fed-in-focus-5075954"
+        },
+        {
+          "name": "Morningstar: What to expect from the Fed's last meeting of 2026",
+          "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026"
+        },
+        {
+          "name": "CME Group: A 94.6% hike probability sets the stage for the Fed and CPI",
+          "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.hideRightRail.hideHeader.hideSubnav.hideFooter.hideAddThisExt.html"
         }
       ]
     }

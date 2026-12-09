@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-09-am",
+      "number": 100,
+      "editionType": "am",
+      "publishedAt": "2026-12-09T06:53:00-05:00",
+      "lead": "Fed decision day: a quarter-point hike is widely expected at 2 PM ET as stock futures slip and chips lead lower",
+      "stories": 5
+    },
+    {
       "id": "2026-12-08-pm",
       "number": 99,
       "editionType": "pm",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-11-15T09:34:00-05:00",
       "lead": "Trump and Xi are expected to meet at APEC in Shenzhen this week, with the trade truce already extended",
       "stories": 6
-    },
-    {
-      "id": "2026-11-14-weekend",
-      "number": 60,
-      "editionType": "weekend",
-      "publishedAt": "2026-11-13T18:54:00-05:00",
-      "lead": "Wall Street ends a volatile week higher as Nvidia drags the Nasdaq down 0.9% on Friday",
-      "stories": 8
     }
   ]
 }
