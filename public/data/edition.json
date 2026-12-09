@@ -1,65 +1,41 @@
 {
   "version": 2,
-  "id": "2026-12-09-am",
-  "number": 100,
-  "editionType": "am",
-  "publishedAt": "2026-12-09T06:53:00-05:00",
-  "checkedAt": "2026-12-09T06:53:00-05:00",
-  "nextRunAt": "2026-12-09T16:52:00-05:00",
-  "lead": "fed-decision-day-hike-expected-futures-slip-dec-9-2026",
+  "id": "2026-12-09-pm",
+  "number": 101,
+  "editionType": "pm",
+  "publishedAt": "2026-12-09T16:53:00-05:00",
+  "checkedAt": "2026-12-09T16:53:00-05:00",
+  "nextRunAt": "2026-12-10T06:52:00-05:00",
+  "lead": "fed-hikes-quarter-point-4-to-4-25-signals-more-dec-9-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Fed:** a 25bp hike is widely expected at 2 PM ET; the dot plot and Warsh's press conference are the test.",
-      "**Futures:** S&P 500 down about 0.6%, Nasdaq-100 about 1.1%; chips lower premarket.",
-      "**Nvidia:** the 10-Q is due today; I found no second delay or restatement.",
-      "**After the close:** Broadcom and Adobe report; CPI is Thursday."
+      "**Fed:** raised rates 25bp to 4%-4.25% in a 12-0 vote; median projection 4.6% by the end of next year.",
+      "**Warsh:** submitted no dot of his own; said the move was independent of Trump's push to cut rates.",
+      "**Markets:** I could not verify the close, yields or the reaction to the decision.",
+      "**Thursday:** November CPI."
     ],
-    "mood": "The big wave arrives at 2 PM: everyone has braced for the hike, but the dots are the weather."
-  },
-  "tape": {
-    "asOf": "Tue close",
-    "items": [
-      {
-        "label": "S&P 500",
-        "value": "7,257.08",
-        "change": "+0.48%",
-        "direction": "up"
-      },
-      {
-        "label": "Nasdaq",
-        "value": "24,026.11",
-        "change": "+0.84%",
-        "direction": "up"
-      },
-      {
-        "label": "Dow",
-        "value": "50,738.80",
-        "change": "+0.63%",
-        "direction": "up"
-      }
-    ]
+    "mood": "The wave broke as expected: now the market sees how much water comes next year."
   },
   "storylines": [
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "Decision at 2 PM ET: a 25bp hike is widely expected; the dots are the risk.",
+      "line": "Hiked 25bp to 4%-4.25% in a 12-0 vote; the median points to 4.6% by the end of next year.",
       "changed": true,
-      "storyId": "fed-decision-day-hike-expected-futures-slip-dec-9-2026"
+      "storyId": "fed-hikes-quarter-point-4-to-4-25-signals-more-dec-9-2026"
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "The 10-Q is due today; no second delay or restatement found.",
-      "changed": true,
-      "storyId": "nvidia-material-weaknesses-late-10-q-due-wednesday-dec-7-2026"
+      "line": "The 10-Q was due today; I could not confirm whether it was filed.",
+      "changed": true
     },
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Futures are lower before the Fed after Tuesday's narrow bounce.",
-      "changed": true
+      "line": "No verified update: I could not find Wednesday's close or the reaction.",
+      "changed": false
     },
     {
       "id": "tesla-spacex",
@@ -86,9 +62,9 @@
     ]
   },
   "numberOfDay": {
-    "value": "94.6%",
-    "label": "The CME-implied probability of a 25-basis-point Fed hike as of Dec. 4",
-    "why": "The decision is largely priced in, so the dot plot is the surprise risk."
+    "value": "4.6%",
+    "label": "The Fed's median projection for its policy rate at the end of next year",
+    "why": "It implies at least two more quarter-point hikes beyond today's 4%-4.25%."
   },
   "calendar": [
     {
@@ -210,107 +186,6 @@
         {
           "name": "Axios: Nvidia acknowledges material weaknesses in internal control",
           "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
-        }
-      ]
-    },
-    {
-      "id": "stocks-fall-nvidia-tesla-sp-7222-nasdaq-23826-dec-7-2026",
-      "beat": "markets",
-      "headline": "Stocks fall again as Nvidia and Tesla slide: S&P 500 -1.02% to 7,222.54, Nasdaq -1.49% to 23,826.04",
-      "dek": "The Nasdaq is now about 3.9% below Tuesday's close. The drop comes two days before a Fed decision expected to be a hike.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-07T16:53:00-05:00",
-      "updatedAt": "2026-12-07T16:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Closes per CNBC's live coverage: Dow **50,420.61 (-0.67%)**, S&P 500 **7,222.54 (-1.02%)**, Nasdaq **23,826.04 (-1.49%)**; a 24/7 Wall St. report has slightly different levels.",
-        "Nvidia was reported down about 5.8% after delaying its 10-Q, and Tesla about 9% to 11% after reports that merger talks with SpaceX ended, which I could not confirm.",
-        "Reports tie the slide to AI-spending doubts and Wednesday's Fed decision; I could not verify yields, oil or after-hours moves."
-      ],
-      "whatHappened": [
-        "U.S. stocks fell for the second straight session, led by technology. According to CNBC's live blog, the S&P 500 fell 1.02% to 7,222.54, the Nasdaq Composite fell 1.49% to 23,826.04 and the Dow fell 0.67% to 50,420.61. 24/7 Wall St. gave a Dow close of 50,408.40 and an S&P 500 near 7,218, so the exact closes differ slightly by outlet. They fit Friday's closes of 7,297.07, 24,186.78 and 50,760.79.",
-        "Nvidia was reported down about 5.8% after delaying its quarterly filing and citing material weaknesses in internal controls, and Tesla dropped roughly 9% to 11% after reports that merger talks with SpaceX ended, which I could not confirm, per Benzinga and Yahoo Finance. Analysts cited doubts about AI spending and the Fed decision expected on Wednesday. Compared with Tuesday, Dec. 1, when the Nasdaq closed at 24,800.05, it is down about 3.9%. I found no verified Treasury yield, oil or after-hours earnings figures."
-      ],
-      "background": [
-        "A [[pullback]] is a decline of several percent from a recent high. It is smaller than a correction (10%) and happens often in a rally; what matters is whether buyers show up.",
-        "The worry has moved from one story to a pile-up: weak jobs, AI-spending doubts, Nvidia's control problems and a Fed that is expected to hike. When several risks hit together, the biggest, most crowded stocks fall the most."
-      ],
-      "whyItMatters": [
-        "Tech is carrying the damage, and the next three days hold the biggest catalysts: the Fed decision and dot plot, Nvidia's 10-Q deadline on Wednesday, and CPI on Thursday. A volatile reaction is likely whichever way they go."
-      ],
-      "marketReaction": [
-        {
-          "asset": "Nasdaq",
-          "move": "-1.49%",
-          "direction": "down"
-        },
-        {
-          "asset": "S&P 500",
-          "move": "-1.02%",
-          "direction": "down"
-        },
-        {
-          "asset": "Dow",
-          "move": "-0.67%",
-          "direction": "down"
-        }
-      ],
-      "views": [
-        {
-          "camp": "Buy the dip",
-          "thesis": "The drop is a pullback, not a break.",
-          "argument": "The Nasdaq is only about 4% off Tuesday's level and the S&P 500's decline is in line with a normal pullback."
-        },
-        {
-          "camp": "More to fall",
-          "thesis": "The catalysts are skewed negative.",
-          "argument": "A hike, a controls problem at the market's largest stock and weak jobs leave little to support valuations."
-        }
-      ],
-      "interview": {
-        "question": "The Nasdaq is down about 4% in three sessions with the Fed on Wednesday. Do you add or wait?",
-        "answer": "My view is to wait until after the Fed and Nvidia's filing. The reason is that two large binary events land on Wednesday, and a priced hike makes the dot plot the risk. I'd change my mind if Nvidia files on time with no restatement and the Fed signals a pause, which would be a relief.",
-        "followUp": {
-          "question": "How would you size the risk before then?",
-          "answer": "Smaller positions, hedges on the index, and levels that would make me wrong: a breakdown in breadth or a rising VIX."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "pullback",
-          "definition": "A decline of several percent from a recent high, smaller than a 10% correction.",
-          "example": "The Nasdaq is down about 3.9% from Tuesday's close."
-        },
-        {
-          "term": "breadth",
-          "definition": "How many stocks or sectors take part in a market move.",
-          "example": "A tech-led drop is narrower than a market-wide one."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Wed Dec 9",
-          "what": "Fed decision at 2:00 PM ET and Nvidia's 10-Q deadline."
-        },
-        {
-          "when": "Thu Dec 10",
-          "what": "November CPI."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off",
-          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "24/7 Wall St.: S&P 500 closes down 1.1% as tech leads a broad retreat",
-          "url": "https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr"
-        },
-        {
-          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
         }
       ]
     },
@@ -446,90 +321,90 @@
       ]
     },
     {
-      "id": "fed-decision-day-hike-expected-futures-slip-dec-9-2026",
+      "id": "fed-hikes-quarter-point-4-to-4-25-signals-more-dec-9-2026",
       "beat": "fed-macro",
-      "headline": "Fed decision day: a quarter-point hike is widely expected at 2 PM ET as stock futures slip and chips lead lower",
-      "dek": "Reuters calls it the Fed's second hike this year. The dot plot and Chair Warsh's press conference are the real tests, with Nvidia's 10-Q and CPI also due.",
+      "headline": "Fed raises rates a quarter point to 4%-4.25% in a 12-0 vote and projects 4.6% by the end of next year",
+      "dek": "The median projection implies at least two more hikes. Warsh said he did not submit his own projection and rejected the idea that politics drove the move.",
       "importance": 5,
       "depth": "full",
       "developing": false,
-      "publishedAt": "2026-12-09T06:53:00-05:00",
-      "updatedAt": "2026-12-09T06:53:00-05:00",
+      "publishedAt": "2026-12-09T16:53:00-05:00",
+      "updatedAt": "2026-12-09T16:53:00-05:00",
       "readMinutes": 3,
       "tldr": [
-        "The Fed is widely expected to raise rates by **25 basis points**; CME data on Dec. 4 showed about **94.6%** for a quarter-point hike and 5.4% for a half-point.",
-        "Futures were lower: S&P 500 about **0.6%** and Nasdaq-100 about **1.1%**, with Nvidia, AMD, Micron and Broadcom down 1% to 2.6% premarket.",
-        "Also today: Nvidia's 10-Q deadline, then Broadcom and Adobe earnings after the close; November CPI is Thursday."
+        "The Fed voted **12-0** to raise the federal funds rate by **25 basis points** to a target range of **4% to 4.25%**, per coverage of the decision.",
+        "The committee's median projection has the rate at about **4.6%** at the end of next year, which would require at least two more quarter-point hikes.",
+        "Warsh said he submitted no dot plot projection of his own; I could not find how stocks, yields or the dollar reacted."
       ],
       "whatHappened": [
-        "The Fed concludes its two-day meeting this afternoon, and a Reuters report says it is widely expected to raise rates by 25 basis points, its second hike this year. The decision comes at 2:00 PM ET with new economic projections, including the [[dot plot]], and a press conference by Chair Kevin Warsh. Morningstar's preview says market odds and many analysts anticipate one hike in December and two more in 2027. CME FedWatch data from Dec. 4 gave about a 94.6% probability to a 25-basis-point hike and 5.4% to a 50-basis-point move.",
-        "Premarket, S&P 500 futures were down about 0.6% and Nasdaq-100 futures about 1.1%, per Reuters and another note, with AMD down 2.1%, Micron 2.6%, Broadcom 2% and Nvidia about 1%. Broadcom and Adobe report after the close; one preview puts Broadcom's consensus at about $34.9 billion in revenue and $3.83 per share, and Adobe's at about $6.83 billion and $6.33. I could not verify yields, oil or Asia and Europe closes."
+        "The Federal Reserve raised its benchmark interest rate by a quarter point on Wednesday, to a target range of 4% to 4.25%, in a unanimous 12-0 vote, according to coverage from AP, Fox Business and CNBC. It is the Fed's second hike this year. The committee's median projection has the [[federal funds rate]] at 4.6% at the end of next year, which implies at least two more quarter-point increases.",
+        "At his press conference, Chair Kevin Warsh said he did not submit his own projection for the [[dot plot]] and will \"dutifully report\" the projections of his colleagues until the committee settles on a different practice, which he expects in the new year. He rejected the idea that the decision was driven by President Trump's push to cut rates, and said the Fed has to be confident that underlying inflation is moving to its 2% objective \"clearly and at sufficient speed,\" per AP. I found no reporting on market moves after 2:00 PM ET, so I am not giving closes."
       ],
       "background": [
-        "When a move is already priced at about 95%, the hike itself carries little news. Markets trade the gap between what they expect and what the Fed says: the dot plot, the statement's wording and Warsh's answers.",
-        "The Fed's second hike this year comes as payrolls fell 6,000 in November. That tension, weak jobs against sticky inflation, is why the guidance on 2027 matters more than the decision."
+        "The Fed raises rates to make borrowing more expensive and cool inflation. The dot plot shows each official's forecast, and the median is the number markets watch for the path ahead.",
+        "A hike was about 95% priced, so the news is in the projections. A median of 4.6% means officials expect a further two increases next year, which matches what markets had been pricing."
       ],
       "whyItMatters": [
-        "The decision lands with the market on edge after three days of tech selling. A signal of more hikes in 2027 could hit growth stocks; a signal of a pause could lift them. CPI on Thursday then tests the Fed's case."
+        "The Fed chose inflation over the weak November jobs report and signaled more to come. That keeps pressure on growth stocks and long-term bonds. Thursday's CPI will test whether the Fed's case holds."
       ],
       "views": [
         {
-          "camp": "Hike and signal more",
-          "thesis": "Inflation still needs tightening.",
-          "argument": "Markets expect two more hikes in 2027, and a Fed that hints at fewer risks losing credibility on inflation."
+          "camp": "Staying the course",
+          "thesis": "Two more hikes are needed for inflation.",
+          "argument": "The unanimous vote and a path to 4.6% show a committee united on tightening despite weaker payrolls."
         },
         {
-          "camp": "Hike and signal a pause",
-          "thesis": "Weak jobs argue for the end of the cycle.",
-          "argument": "With payrolls down and revisions negative, the Fed may hike now and tell markets it is close to done."
+          "camp": "Overtightening risk",
+          "thesis": "The Fed is hiking into a weakening labor market.",
+          "argument": "With payrolls falling and revisions negative, a further 50 basis points of hikes risks a slowdown."
         }
       ],
       "interview": {
-        "question": "The Fed is 95% priced for a hike today. What is the trade?",
-        "answer": "My view is that the trade is the dot plot, not the decision. The reason is that a priced hike carries no surprise, so the move depends on the 2027 path versus market pricing. I'd change my mind if the Fed's language is clearly more hawkish or dovish than the two hikes the market expects.",
+        "question": "The Fed hiked and projects 4.6% next year. Is that hawkish or in line?",
+        "answer": "My view is that it is in line with pricing, so the reaction depends on the press conference. The reason is that markets already expected about two more hikes, and Warsh did not add a new hawkish signal. I'd change my mind if CPI on Thursday is hot, which would push the market toward more than two hikes.",
         "followUp": {
-          "question": "How would you position before 2 PM?",
-          "answer": "Small, with a defined view on the dots, since the press conference can reverse the first reaction."
+          "question": "Why does it matter that Warsh submitted no dot?",
+          "answer": "It means the median reflects the other officials only, and the chair's own view is unknown, which leaves markets guessing about how he leans."
         }
       },
       "keyTerms": [
         {
-          "term": "dot plot",
-          "definition": "The Fed's chart of officials' individual forecasts for interest rates.",
-          "example": "Dots shifting higher signal more hikes ahead."
+          "term": "federal funds rate",
+          "definition": "The interest rate banks charge each other for overnight loans, the Fed's main policy rate.",
+          "example": "The target range is now 4% to 4.25%."
         },
         {
-          "term": "basis point",
-          "definition": "One hundredth of a percentage point.",
-          "example": "A 25-basis-point hike is a quarter of a percentage point."
+          "term": "dot plot",
+          "definition": "The Fed's chart of officials' individual forecasts for interest rates.",
+          "example": "The median points to 4.6% at the end of next year."
         }
       ],
       "watchNext": [
         {
-          "when": "Wed 2:00 PM ET",
-          "what": "Fed decision, dot plot and Warsh's press conference."
-        },
-        {
-          "when": "Wed after close",
-          "what": "Broadcom and Adobe earnings."
-        },
-        {
           "when": "Thu 8:30 AM ET",
           "what": "November CPI."
+        },
+        {
+          "when": "Thu",
+          "what": "Market reaction to the Fed and Nvidia's 10-Q, if filed."
         }
       ],
       "sources": [
         {
-          "name": "Reuters via Investing.com: US stock futures edge down after recovery; Fed in focus",
-          "url": "https://www.investing.com/news/economy-news/us-stock-futures-edge-down-after-recovery-fed-in-focus-5075954"
+          "name": "Federal Reserve: Transcript of Chairman Warsh's press conference opening statement, Dec. 9",
+          "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
         },
         {
-          "name": "Morningstar: What to expect from the Fed's last meeting of 2026",
-          "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026"
+          "name": "CNBC: Fed interest rate decision December 2026, live updates",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
         },
         {
-          "name": "CME Group: A 94.6% hike probability sets the stage for the Fed and CPI",
-          "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.hideRightRail.hideHeader.hideSubnav.hideFooter.hideAddThisExt.html"
+          "name": "Fox Business: December FOMC, Fed hikes interest rates amid stubborn inflation",
+          "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
+        },
+        {
+          "name": "AP via Shaw Local: Fed lifts key rate, signals more hikes to come",
+          "url": "https://www.shawlocal.com/news/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/"
         }
       ]
     }

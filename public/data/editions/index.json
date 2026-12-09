@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-09-pm",
+      "number": 101,
+      "editionType": "pm",
+      "publishedAt": "2026-12-09T16:53:00-05:00",
+      "lead": "Fed raises rates a quarter point to 4%-4.25% in a 12-0 vote and projects 4.6% by the end of next year",
+      "stories": 4
+    },
+    {
       "id": "2026-12-09-am",
       "number": 100,
       "editionType": "am",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-11-16T17:03:00-05:00",
       "lead": "Nasdaq falls 2.5% and the S&P 500 drops 1.9% as AI stocks slide into Nvidia's first report without Huang",
       "stories": 4
-    },
-    {
-      "id": "2026-11-15-weekend",
-      "number": 61,
-      "editionType": "weekend",
-      "publishedAt": "2026-11-15T09:34:00-05:00",
-      "lead": "Trump and Xi are expected to meet at APEC in Shenzhen this week, with the trade truce already extended",
-      "stories": 6
     }
   ]
 }
