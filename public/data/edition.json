@@ -1,58 +1,58 @@
 {
   "version": 2,
-  "id": "2026-12-10-pm",
-  "number": 103,
-  "editionType": "pm",
-  "publishedAt": "2026-12-10T16:53:00-05:00",
-  "checkedAt": "2026-12-10T16:53:00-05:00",
-  "nextRunAt": "2026-12-11T06:52:00-05:00",
-  "lead": "november-cpi-falls-0-1-percent-annual-3-7-core-2-9-dec-10-2026",
+  "id": "2026-12-11-am",
+  "number": 104,
+  "editionType": "am",
+  "publishedAt": "2026-12-11T06:53:00-05:00",
+  "checkedAt": "2026-12-11T06:53:00-05:00",
+  "nextRunAt": "2026-12-11T16:52:00-05:00",
+  "lead": "stocks-plunge-dow-falls-1587-sp-7046-cpi-fed-ai-funding-dec-10-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**CPI:** November prices fell 0.1% on cheaper gasoline; annual inflation 3.7%, core 2.9% (core +0.2% on the month).",
-      "**Energy:** energy prices fell 4.6% and gasoline 8.6% in November, per CNBC.",
-      "**Markets:** I could not verify Thursday's close or the reaction to CPI.",
-      "**Next:** Russell index changes after the close Friday."
+      "**Close:** Dow -1,587 points (-3.13%) to 49,148.59, S&P 500 -2.91% to 7,046.57, Nasdaq -3.03%.",
+      "**Why:** sticky CPI (3.7%), the Fed's signal of more hikes and AI-financing worries; all 11 sectors fell.",
+      "**Broadcom:** one report says it beat and guided to about $38.7B; shares barely moved after hours.",
+      "**Today:** Anthropic's reported Russell fast entry after the close."
     ],
-    "mood": "The wind dropped a little with gasoline, but the undercurrent is still there."
+    "mood": "The storm hit all the ships at once; the question is whether the crew finds the shore."
   },
   "tape": {
-    "asOf": "Wed close",
+    "asOf": "Thu close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "7,258.07",
-        "change": "+0.01%",
-        "direction": "flat"
+        "value": "7,046.57",
+        "change": "-2.91%",
+        "direction": "down"
       },
       {
         "label": "Nasdaq",
-        "value": "24,063",
-        "change": "+0.16%",
-        "direction": "up"
+        "value": "23,334.34",
+        "change": "-3.03%",
+        "direction": "down"
       },
       {
         "label": "Dow",
-        "value": "50,735",
-        "change": "-0.01%",
-        "direction": "flat"
+        "value": "49,148.59",
+        "change": "-3.13%",
+        "direction": "down"
       }
     ]
   },
   "storylines": [
     {
-      "id": "fed-december",
-      "title": "The Fed's December decision",
-      "line": "CPI fell 0.1% with core at 2.9%: no new reason to change the path to 4.6%.",
-      "changed": true,
-      "storyId": "november-cpi-falls-0-1-percent-annual-3-7-core-2-9-dec-10-2026"
-    },
-    {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "No verified update: I could not find Thursday's close.",
-      "changed": false
+      "line": "Thursday's plunge: the S&P 500 -2.91% to 7,046.57; all 11 sectors fell.",
+      "changed": true,
+      "storyId": "stocks-plunge-dow-falls-1587-sp-7046-cpi-fed-ai-funding-dec-10-2026"
+    },
+    {
+      "id": "fed-december",
+      "title": "The Fed's December decision",
+      "line": "CPI in line at 3.7%; the market sold off on the Fed's signal of more hikes.",
+      "changed": true
     },
     {
       "id": "nvidia-rating",
@@ -61,41 +61,87 @@
       "changed": false
     },
     {
-      "id": "opec-2027",
-      "title": "OPEC+ and oil",
-      "line": "Gasoline fell 8.6% in November CPI; the OPEC+ baseline decision is still pushed to June.",
-      "changed": true
-    },
-    {
       "id": "tesla-spacex",
       "title": "Tesla and SpaceX",
       "line": "No change: the end of talks is unconfirmed.",
       "changed": false
+    },
+    {
+      "id": "opec-2027",
+      "title": "OPEC+ and oil",
+      "line": "No change: the baseline decision is pushed to June.",
+      "changed": false
     }
   ],
   "feature": {
-    "kind": "sector-spotlight",
-    "date": "2026-12-10",
-    "title": "Industrials spotlight: factories are growing while the Fed hikes",
+    "kind": "week-in-review",
+    "date": "2026-12-11",
+    "title": "The week in review: a Fed hike, a flat day and a 3% plunge",
     "body": [
-      "Industrials have a split personality this month. The data says activity is strong: the ISM manufacturing index was 55.5 in October, a point above September, and factories were reported to have expanded for a tenth straight month. Reports also have manufacturing adding about 13,000 jobs in November, even as total payrolls fell.",
-      "The Fed is the headwind. Industrial companies finance equipment, plants and inventories, and a policy rate of 4% to 4.25% with two more hikes projected raises the cost of that borrowing.",
-      "A second theme is permitting. The Senate advanced a bipartisan permitting bill 73-25 on Nov. 9, but I found no confirmation of a final vote. If it passes, it would speed approvals for energy and infrastructure projects, which is the pipeline many industrial firms depend on.",
-      "The desk question for the sector: do orders hold up when financing costs rise? Watch the next ISM reading, capital-spending plans in earnings calls and any news on the permitting bill, rather than the day-to-day moves."
+      "The week began with a drop and a bounce: on Monday the S&P 500 fell about 1% to 7,222.54, then rose 0.48% on Tuesday to 7,257.08 as software led and chips fell.",
+      "Wednesday brought the Fed. It raised rates a quarter point to 4% to 4.25% in a 12-0 vote and projected 4.6% by the end of next year, which implies at least two more hikes. Stocks ended flat after a swing: the Dow dropped as much as 0.9% and recovered.",
+      "Thursday was the break. November CPI came in as expected, with prices down 0.1% on the month and 3.7% over the year, but the Dow fell 1,587 points and the S&P 500 fell 2.91% on worries about inflation, more hikes and AI financing. Through Thursday, the S&P 500 is about 3.4% below last Friday's close.",
+      "Nvidia's governance story ran in the background: it filed a late-filing notice citing material weaknesses and its 10-Q was due Wednesday, though I could not confirm it was filed. Quiz below."
+    ],
+    "quiz": [
+      {
+        "q": "What target range did the Fed set on Wednesday?",
+        "options": [
+          "3.75% to 4.00%",
+          "4.00% to 4.25%",
+          "4.25% to 4.50%"
+        ],
+        "answer": 1,
+        "explain": "It raised rates a quarter point to 4% to 4.25% in a 12-0 vote."
+      },
+      {
+        "q": "What was the annual CPI inflation rate for November?",
+        "options": [
+          "2.9%",
+          "3.7%",
+          "4.1%"
+        ],
+        "answer": 1,
+        "explain": "Headline CPI rose 3.7% year over year; core was 2.9%."
+      },
+      {
+        "q": "How many points did the Dow fall on Thursday?",
+        "options": [
+          "About 322",
+          "About 1,587",
+          "About 396"
+        ],
+        "answer": 1,
+        "explain": "The Dow fell 1,586.58 points, or 3.13%, to 49,148.59."
+      },
+      {
+        "q": "What does it mean that a Fed hike was 'priced in'?",
+        "options": [
+          "The Fed had already announced it",
+          "Markets had already moved to reflect it, so the news was in the projections",
+          "The hike would be reversed"
+        ],
+        "answer": 1,
+        "explain": "A priced event carries little surprise; the dot plot and guidance carry the news."
+      },
+      {
+        "q": "Why does the Fed watch core CPI more than headline CPI?",
+        "options": [
+          "It excludes volatile food and energy to show the underlying trend",
+          "It includes more items",
+          "It is published earlier"
+        ],
+        "answer": 0,
+        "explain": "Core CPI strips out food and energy, which swing with weather and geopolitics."
+      }
     ]
   },
   "numberOfDay": {
-    "value": "-8.6%",
-    "label": "The November fall in gasoline prices in the CPI, per CNBC",
-    "why": "Cheaper gas pulled headline CPI down 0.1% while core still rose 0.2%."
+    "value": "1,587",
+    "label": "Points the Dow fell on Thursday, its worst day since Nov. 5",
+    "why": "A 3.13% drop that came a day after the Fed's hike."
   },
   "calendar": [
-    {
-      "date": "2026-12-10",
-      "time": "8:30 AM ET",
-      "label": "November CPI",
-      "why": "Consensus near 3.7% headline and 2.9% core, per previews."
-    },
     {
       "date": "2026-12-11",
       "time": "4:00 PM ET",
@@ -110,90 +156,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "nvidia-material-weaknesses-late-10-q-due-wednesday-dec-7-2026",
-      "beat": "markets",
-      "headline": "Nvidia's 10-Q is due today; reports say no restatement is expected, and the shares are down about 1% premarket",
-      "dek": "The filing already says past controls conclusions no longer stand. A second delay would raise the stakes.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-07T06:54:00-05:00",
-      "updatedAt": "2026-12-09T06:53:00-05:00",
-      "updateNote": "Added the Dec. 9 deadline and what reports say about restatement.",
-      "readMinutes": 3,
-      "tldr": [
-        "Nvidia's extended deadline for its 10-Q is today, Dec. 9; I found no report that it has been filed or delayed again.",
-        "Reports say the weaknesses did not cause a misstatement of previously issued financials; the notice also withdrew reliance on controls conclusions from its April and July quarterly reports."
-      ],
-      "whatHappened": [
-        "Nvidia's extended deadline for its quarterly report is today. In its Dec. 4 late-filing notice, the company said it identified [[material weakness]] issues tied to the board's investigation of CEO Jensen Huang, and reports say it also said the weaknesses did not result in a misstatement of previously issued financial statements. Coverage notes this is Nvidia's first late quarterly report since 2006 (one source), that disclosure-controls conclusions in its April and July quarterly reports no longer stand, and that the SEC is already examining its accounting.",
-        "Semafor, as relayed by another outlet, reports disagreements over the language of the filing delayed it; I could not verify that. Nvidia fell about 1% premarket. I found nothing indicating a second delay or a restatement."
-      ],
-      "background": [
-        "A [[material weakness]] is an accounting term for a flaw in a company's controls that creates a reasonable possibility that a serious misstatement would not be caught in time. It does not mean the numbers are wrong, but it does mean investors cannot rely on the process that produces them.",
-        "The 10-Q is the quarterly report that public companies file with the SEC. Missing the deadline is rare for a company of Nvidia's size. A five-day extension is the standard grace period, and missing it again would raise the stakes."
-      ],
-      "whyItMatters": [
-        "Nvidia is the market's largest and most closely tracked stock. A company whose governance has been questioned for weeks now says its controls were weak. That raises the risk of new disclosures, legal exposure and a loss of confidence in the AI group it leads."
-      ],
-      "views": [
-        {
-          "camp": "Contained",
-          "thesis": "The weaknesses are about governance, not the numbers.",
-          "argument": "Nvidia says no errors were found in published results and the 10-Q is due within days."
-        },
-        {
-          "camp": "Credibility problem",
-          "thesis": "A material weakness plus a probe is a serious signal.",
-          "argument": "The company withdrew reliance on its annual-report conclusion, and the root cause is the CEO investigation."
-        }
-      ],
-      "interview": {
-        "question": "Nvidia says it has material weaknesses in internal controls and missed its 10-Q deadline. How do you think about the stock?",
-        "answer": "My view is that this raises risk without proving the numbers are wrong. The reason is that Nvidia says published financials are not affected, but the control failure and the investigation leave room for further disclosures. I'd change my mind if the 10-Q arrives on time and shows no restatement.",
-        "followUp": {
-          "question": "What would worry you most on Wednesday?",
-          "answer": "A second delay, a restatement, or new risk factors that point to wider legal exposure."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "material weakness",
-          "definition": "A flaw in a company's financial reporting controls that creates a real chance a serious misstatement would go undetected.",
-          "example": "Nvidia disclosed material weaknesses tied to tone at the top and hotline reports."
-        },
-        {
-          "term": "10-Q",
-          "definition": "The quarterly financial report public companies must file with the SEC.",
-          "example": "Nvidia's 10-Q is now due Dec. 9."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Wed Dec 9",
-          "what": "Nvidia's 10-Q deadline, same day as the Fed decision."
-        },
-        {
-          "when": "Mon open",
-          "what": "Whether Nvidia stabilizes after Friday's drop."
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Next Web: Nvidia misses 10-Q deadline after finding material weaknesses",
-          "url": "https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation"
-        },
-        {
-          "name": "24/7 Wall St.: Nvidia delays its 10-Q; past sign-offs should no longer be relied upon",
-          "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
-        },
-        {
-          "name": "Axios: Nvidia acknowledges material weaknesses in internal control",
-          "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
-        }
-      ]
-    },
     {
       "id": "fed-hikes-quarter-point-4-to-4-25-signals-more-dec-9-2026",
       "beat": "fed-macro",
@@ -501,6 +463,140 @@
         {
           "name": "Yahoo Finance: November CPI report, gas got cheaper but trend looks worrying",
           "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-inflation-trend-still-looks-worrying-141115511.html"
+        }
+      ]
+    },
+    {
+      "id": "stocks-plunge-dow-falls-1587-sp-7046-cpi-fed-ai-funding-dec-10-2026",
+      "beat": "markets",
+      "headline": "Stocks plunge: Dow falls 1,587 points and S&P 500 drops 2.91% on sticky inflation, the Fed and AI funding fears",
+      "dek": "All 11 S&P 500 sectors fell on Thursday, the day after the Fed's hike. The Dow had its worst day since Nov. 5.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-11T06:53:00-05:00",
+      "updatedAt": "2026-12-11T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Closes per several recaps: Dow **49,148.59 (-3.13%, -1,586.58)**, S&P 500 **7,046.57 (-2.91%)**, Nasdaq **23,334.34 (-3.03%)**; the Russell 2000 fell about 3%.",
+        "Commentary blamed in-line but sticky CPI, a Fed that signaled more hikes and fresh worries about AI financing; all 11 S&P sectors declined.",
+        "I could not verify yields, oil, Friday's premarket or whether Nvidia filed its 10-Q."
+      ],
+      "whatHappened": [
+        "U.S. stocks fell sharply on Thursday after the November CPI showed inflation at 3.7%, in line with forecasts but giving traders no reason to expect the Fed to stop after Wednesday's hike. The Dow Jones Industrial Average lost 1,586.58 points, or 3.13%, to 49,148.59, its worst day since Nov. 5, the S&P 500 fell 2.91% to 7,046.57 and the Nasdaq Composite fell 3.03% to 23,334.34, according to several market recaps that agree with each other and fit Wednesday's closes. The Russell 2000 slid about 3%, and all 11 S&P 500 sectors declined.",
+        "Commentary tied the drop to a combination of sticky inflation, the Fed's signal of more hikes and fresh worries about how AI buildouts are financed. One recap has the Nasdaq-100 down 3.25%. For the week through Thursday, the S&P 500 is down about 3.4% from last Friday's close of 7,297.07. I did not find reporting on Treasury yields, oil or after-hours moves."
+      ],
+      "background": [
+        "A drop of about 3% on all three indexes, with every sector falling, is a broad risk-off day, not a rotation. When the Fed signals more hikes and growth stocks fall at the same time, there is nowhere to hide inside equities.",
+        "The AI-funding worry is the second pillar. The AI boom has been financed by large borrowing, and higher rates raise the cost of that debt, so rate news and AI news can hit the same stocks at once."
+      ],
+      "whyItMatters": [
+        "The market has gone from a flat reaction to the Fed to a hard sell-off one day later. The next tests are Friday's open, how far chips and software extend their losses, and the Fed's next meeting."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Dow",
+          "move": "-3.13%",
+          "direction": "down"
+        },
+        {
+          "asset": "S&P 500",
+          "move": "-2.91%",
+          "direction": "down"
+        },
+        {
+          "asset": "Nasdaq",
+          "move": "-3.03%",
+          "direction": "down"
+        }
+      ],
+      "views": [
+        {
+          "camp": "A forced repricing",
+          "thesis": "Markets are catching up to the Fed's path.",
+          "argument": "With rates headed to 4.6% and AI funding costs rising, valuations need to adjust."
+        },
+        {
+          "camp": "An overshoot",
+          "thesis": "A 3% day on in-line CPI looks like capitulation.",
+          "argument": "The data matched forecasts, so the move may reflect positioning and thin liquidity, and the dip can be bought."
+        }
+      ],
+      "interview": {
+        "question": "CPI was in line, but the Dow fell 1,587 points. Why?",
+        "answer": "My view is that the data was the trigger, not the cause. The reason is that the Fed had just signaled more hikes, and an in-line print gave no relief while AI financing worries added pressure. I'd change my mind if the market recovers quickly on rising volume, which would show it was positioning.",
+        "followUp": {
+          "question": "How would you read the breadth?",
+          "answer": "All 11 sectors fell, so this is a broad de-risking, not a story about a single group."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "risk-off",
+          "definition": "A market mood in which investors sell riskier assets such as stocks and move to safer ones.",
+          "example": "All 11 S&P 500 sectors fell on Thursday."
+        },
+        {
+          "term": "breadth",
+          "definition": "How many stocks or sectors take part in a market move.",
+          "example": "A decline in every sector is as broad as it gets."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Fri open",
+          "what": "Whether the sell-off continues or stabilizes."
+        },
+        {
+          "when": "Fri Dec 11, 4:00 PM ET",
+          "what": "Anthropic's reported Russell fast entry."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Vista Partners: Stock market today, Dec. 10, 2026, Dow falls 1,587 points",
+          "url": "https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/"
+        },
+        {
+          "name": "GSM Global News: U.S. stocks plunge at the close, Dow falls 1,587 points",
+          "url": "https://gsmglobalnews.com/article/d20261210-mktclose1.html"
+        },
+        {
+          "name": "Edge Consultancy: US market wrap 10 December, Nasdaq 100 sinks 3.25%",
+          "url": "https://edgeconsultancykw.com/us-market-wrap-10-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "broadcom-beats-guides-38-7-billion-first-quarter-dec-9-2026",
+      "beat": "markets",
+      "headline": "Broadcom beats and guides first-quarter revenue to about $38.7 billion, per one report",
+      "dek": "AI chip revenue rose 245% from a year earlier, the report says. Broadcom shares rose less than 1% after hours; I could not confirm Thursday's move.",
+      "importance": 3,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-11T06:53:00-05:00",
+      "updatedAt": "2026-12-11T06:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "One report says Broadcom's fiscal fourth-quarter revenue was about $35.4 billion, up 97%, with AI chip revenue of $22.3 billion.",
+        "It guided first-quarter revenue to about $38.7 billion versus roughly $37.2 billion expected; shares were up about 0.4% after hours."
+      ],
+      "whatHappened": [
+        "Broadcom reported fiscal fourth-quarter results after the close on Dec. 9. According to StockAnalysis, which cites the company release, revenue was about $35.44 billion, up 97% from a year earlier and above the roughly $34.9 billion consensus, with adjusted earnings of $3.91 a share versus about $3.81 expected. AI chip revenue rose 245% to about $22.3 billion.",
+        "The company guided fiscal first-quarter revenue to about $38.7 billion, above the roughly $37.2 billion analysts expected. Shares were up about 0.4% in after-hours trading. A second set of figures I found matched last year's report, so I excluded it. I did not find Broadcom's own release or Thursday's share move, so treat the details as unconfirmed."
+      ],
+      "whyItMatters": [
+        "Strong AI revenue supports the case for AI demand, but the stock market fell hard on Thursday on financing worries, so good results alone did not protect the group."
+      ],
+      "sources": [
+        {
+          "name": "StockAnalysis: Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
+        },
+        {
+          "name": "Fool: What to watch when Broadcom reports on Dec. 9",
+          "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
         }
       ]
     }

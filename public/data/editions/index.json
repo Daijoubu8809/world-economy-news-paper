@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-11-am",
+      "number": 104,
+      "editionType": "am",
+      "publishedAt": "2026-12-11T06:53:00-05:00",
+      "lead": "Stocks plunge: Dow falls 1,587 points and S&P 500 drops 2.91% on sticky inflation, the Fed and AI funding fears",
+      "stories": 6
+    },
+    {
       "id": "2026-12-10-pm",
       "number": 103,
       "editionType": "pm",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-11-18T06:54:00-05:00",
       "lead": "Futures jump as Nvidia's blowout quarter pulls AI and chip stocks higher after hours",
       "stories": 6
-    },
-    {
-      "id": "2026-11-17-pm",
-      "number": 64,
-      "editionType": "pm",
-      "publishedAt": "2026-11-17T16:54:00-05:00",
-      "lead": "Nvidia revenue jumps 103% to $115.8 billion and it guides to $130 billion in its first report since Huang left",
-      "stories": 4
     }
   ]
 }
