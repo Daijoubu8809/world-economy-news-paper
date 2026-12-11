@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-11-pm",
+      "number": 105,
+      "editionType": "pm",
+      "publishedAt": "2026-12-11T16:53:00-05:00",
+      "lead": "Nasdaq rebounds 1.09% as oil plunges, but all three indexes end the week with losses; S&P 500 closes at 7,066.17",
+      "stories": 6
+    },
+    {
       "id": "2026-12-11-am",
       "number": 104,
       "editionType": "am",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-11-18T16:54:00-05:00",
       "lead": "Wall Street ends mixed as Nvidia gives up its post-earnings gain and the Fed minutes sound hawkish",
       "stories": 7
-    },
-    {
-      "id": "2026-11-18-am",
-      "number": 65,
-      "editionType": "am",
-      "publishedAt": "2026-11-18T06:54:00-05:00",
-      "lead": "Futures jump as Nvidia's blowout quarter pulls AI and chip stocks higher after hours",
-      "stories": 6
     }
   ]
 }

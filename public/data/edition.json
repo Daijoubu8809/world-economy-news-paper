@@ -1,41 +1,41 @@
 {
   "version": 2,
-  "id": "2026-12-11-am",
-  "number": 104,
-  "editionType": "am",
-  "publishedAt": "2026-12-11T06:53:00-05:00",
-  "checkedAt": "2026-12-11T06:53:00-05:00",
-  "nextRunAt": "2026-12-11T16:52:00-05:00",
-  "lead": "stocks-plunge-dow-falls-1587-sp-7046-cpi-fed-ai-funding-dec-10-2026",
+  "id": "2026-12-11-pm",
+  "number": 105,
+  "editionType": "pm",
+  "publishedAt": "2026-12-11T16:53:00-05:00",
+  "checkedAt": "2026-12-11T16:53:00-05:00",
+  "nextRunAt": "2026-12-12T11:52:00-05:00",
+  "lead": "nasdaq-rebounds-1-09-oil-plunges-weekly-losses-sp-7066-dec-11-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** Dow -1,587 points (-3.13%) to 49,148.59, S&P 500 -2.91% to 7,046.57, Nasdaq -3.03%.",
-      "**Why:** sticky CPI (3.7%), the Fed's signal of more hikes and AI-financing worries; all 11 sectors fell.",
-      "**Broadcom:** one report says it beat and guided to about $38.7B; shares barely moved after hours.",
-      "**Today:** Anthropic's reported Russell fast entry after the close."
+      "**Close:** Nasdaq +1.09% to 23,587.96, S&P 500 +0.28% to 7,066.17, Dow -0.31% to 48,993.88.",
+      "**Oil:** reported down about 7% on the day; no price level confirmed.",
+      "**Week:** S&P 500 about -3.2%, Dow about -3.5%, Nasdaq about -2.5%.",
+      "**Unverified:** Nvidia's 10-Q status and Anthropic's Russell inclusion."
     ],
-    "mood": "The storm hit all the ships at once; the question is whether the crew finds the shore."
+    "mood": "After the storm, a thin break in the clouds: the week still ends in the red."
   },
   "tape": {
-    "asOf": "Thu close",
+    "asOf": "Fri close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "7,046.57",
-        "change": "-2.91%",
-        "direction": "down"
+        "value": "7,066.17",
+        "change": "+0.28%",
+        "direction": "up"
       },
       {
         "label": "Nasdaq",
-        "value": "23,334.34",
-        "change": "-3.03%",
-        "direction": "down"
+        "value": "23,587.96",
+        "change": "+1.09%",
+        "direction": "up"
       },
       {
         "label": "Dow",
-        "value": "49,148.59",
-        "change": "-3.13%",
+        "value": "48,993.88",
+        "change": "-0.31%",
         "direction": "down"
       }
     ]
@@ -44,15 +44,21 @@
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Thursday's plunge: the S&P 500 -2.91% to 7,046.57; all 11 sectors fell.",
+      "line": "Friday's partial rebound: the S&P 500 at 7,066.17, down about 3.2% on the week.",
       "changed": true,
-      "storyId": "stocks-plunge-dow-falls-1587-sp-7046-cpi-fed-ai-funding-dec-10-2026"
+      "storyId": "nasdaq-rebounds-1-09-oil-plunges-weekly-losses-sp-7066-dec-11-2026"
+    },
+    {
+      "id": "opec-2027",
+      "title": "OPEC+ and oil",
+      "line": "One headline says oil plunged 7.17% Friday; I could not confirm a price.",
+      "changed": true
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "CPI in line at 3.7%; the market sold off on the Fed's signal of more hikes.",
-      "changed": true
+      "line": "No change: hiked to 4%-4.25%; CPI in line at 3.7%.",
+      "changed": false
     },
     {
       "id": "nvidia-rating",
@@ -64,12 +70,6 @@
       "id": "tesla-spacex",
       "title": "Tesla and SpaceX",
       "line": "No change: the end of talks is unconfirmed.",
-      "changed": false
-    },
-    {
-      "id": "opec-2027",
-      "title": "OPEC+ and oil",
-      "line": "No change: the baseline decision is pushed to June.",
       "changed": false
     }
   ],
@@ -137,9 +137,9 @@
     ]
   },
   "numberOfDay": {
-    "value": "1,587",
-    "label": "Points the Dow fell on Thursday, its worst day since Nov. 5",
-    "why": "A 3.13% drop that came a day after the Fed's hike."
+    "value": "-3.2%",
+    "label": "The S&P 500's change this week, from 7,297.07 to 7,066.17",
+    "why": "A Fed hike, a 3% drop and a partial rebound left the week in the red."
   },
   "calendar": [
     {
@@ -156,94 +156,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "fed-hikes-quarter-point-4-to-4-25-signals-more-dec-9-2026",
-      "beat": "fed-macro",
-      "headline": "Fed raises rates a quarter point to 4%-4.25% in a 12-0 vote and projects 4.6% by the end of next year",
-      "dek": "The median projection implies at least two more hikes. Warsh said he did not submit his own projection and rejected the idea that politics drove the move.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-09T16:53:00-05:00",
-      "updatedAt": "2026-12-09T16:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "The Fed voted **12-0** to raise the federal funds rate by **25 basis points** to a target range of **4% to 4.25%**, per coverage of the decision.",
-        "The committee's median projection has the rate at about **4.6%** at the end of next year, which would require at least two more quarter-point hikes.",
-        "Warsh said he submitted no dot plot projection of his own; I could not find how stocks, yields or the dollar reacted."
-      ],
-      "whatHappened": [
-        "The Federal Reserve raised its benchmark interest rate by a quarter point on Wednesday, to a target range of 4% to 4.25%, in a unanimous 12-0 vote, according to coverage from AP, Fox Business and CNBC. It is the Fed's second hike this year. The committee's median projection has the [[federal funds rate]] at 4.6% at the end of next year, which implies at least two more quarter-point increases.",
-        "At his press conference, Chair Kevin Warsh said he did not submit his own projection for the [[dot plot]] and will \"dutifully report\" the projections of his colleagues until the committee settles on a different practice, which he expects in the new year. He rejected the idea that the decision was driven by President Trump's push to cut rates, and said the Fed has to be confident that underlying inflation is moving to its 2% objective \"clearly and at sufficient speed,\" per AP. I found no reporting on market moves after 2:00 PM ET, so I am not giving closes."
-      ],
-      "background": [
-        "The Fed raises rates to make borrowing more expensive and cool inflation. The dot plot shows each official's forecast, and the median is the number markets watch for the path ahead.",
-        "A hike was about 95% priced, so the news is in the projections. A median of 4.6% means officials expect a further two increases next year, which matches what markets had been pricing."
-      ],
-      "whyItMatters": [
-        "The Fed chose inflation over the weak November jobs report and signaled more to come. That keeps pressure on growth stocks and long-term bonds. Thursday's CPI will test whether the Fed's case holds."
-      ],
-      "views": [
-        {
-          "camp": "Staying the course",
-          "thesis": "Two more hikes are needed for inflation.",
-          "argument": "The unanimous vote and a path to 4.6% show a committee united on tightening despite weaker payrolls."
-        },
-        {
-          "camp": "Overtightening risk",
-          "thesis": "The Fed is hiking into a weakening labor market.",
-          "argument": "With payrolls falling and revisions negative, a further 50 basis points of hikes risks a slowdown."
-        }
-      ],
-      "interview": {
-        "question": "The Fed hiked and projects 4.6% next year. Is that hawkish or in line?",
-        "answer": "My view is that it is in line with pricing, so the reaction depends on the press conference. The reason is that markets already expected about two more hikes, and Warsh did not add a new hawkish signal. I'd change my mind if CPI on Thursday is hot, which would push the market toward more than two hikes.",
-        "followUp": {
-          "question": "Why does it matter that Warsh submitted no dot?",
-          "answer": "It means the median reflects the other officials only, and the chair's own view is unknown, which leaves markets guessing about how he leans."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "federal funds rate",
-          "definition": "The interest rate banks charge each other for overnight loans, the Fed's main policy rate.",
-          "example": "The target range is now 4% to 4.25%."
-        },
-        {
-          "term": "dot plot",
-          "definition": "The Fed's chart of officials' individual forecasts for interest rates.",
-          "example": "The median points to 4.6% at the end of next year."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Thu 8:30 AM ET",
-          "what": "November CPI."
-        },
-        {
-          "when": "Thu",
-          "what": "Market reaction to the Fed and Nvidia's 10-Q, if filed."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Federal Reserve: Transcript of Chairman Warsh's press conference opening statement, Dec. 9",
-          "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
-        },
-        {
-          "name": "CNBC: Fed interest rate decision December 2026, live updates",
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
-        },
-        {
-          "name": "Fox Business: December FOMC, Fed hikes interest rates amid stubborn inflation",
-          "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026"
-        },
-        {
-          "name": "AP via Shaw Local: Fed lifts key rate, signals more hikes to come",
-          "url": "https://www.shawlocal.com/news/2026/12/09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure/"
-        }
-      ]
-    },
     {
       "id": "stocks-flat-after-fed-hike-micron-jumps-software-falls-dec-9-2026",
       "beat": "markets",
@@ -597,6 +509,107 @@
         {
           "name": "Fool: What to watch when Broadcom reports on Dec. 9",
           "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+        }
+      ]
+    },
+    {
+      "id": "nasdaq-rebounds-1-09-oil-plunges-weekly-losses-sp-7066-dec-11-2026",
+      "beat": "markets",
+      "headline": "Nasdaq rebounds 1.09% as oil plunges, but all three indexes end the week with losses; S&P 500 closes at 7,066.17",
+      "dek": "The Dow slipped 0.31% and the S&P 500 gained 0.28% after Thursday's rout. The S&P 500 is down about 3.2% on the week.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-11T16:53:00-05:00",
+      "updatedAt": "2026-12-11T16:53:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "Closes per CNBC: Nasdaq **23,587.96 (+1.09%)**, S&P 500 **7,066.17 (+0.28%)**, Dow **48,993.88 (-0.31%)**; Yahoo Finance calls them weekly losses.",
+        "Reports say oil plunged about 7% on the day, which helped offset AI jitters; I could not confirm a price level.",
+        "Week: S&P 500 about **-3.2%**, Dow about **-3.5%**, Nasdaq about **-2.5%** from last Friday's closes."
+      ],
+      "whatHappened": [
+        "U.S. stocks bounced unevenly on Friday after Thursday's sell-off. The Nasdaq Composite rose 1.09% to 23,587.96 and the S&P 500 gained 0.28% to 7,066.17, while the Dow fell 154.71 points, or 0.31%, to 48,993.88, according to CNBC. The figures fit Thursday's closes, and Yahoo Finance's live coverage describes weekly losses for all three indexes. One headline says oil plunged 7.17% on the day, and Yahoo Finance says falling oil prices offset AI jitters; I did not find a price level.",
+        "Against last Friday's closes of 7,297.07, 24,186.78 and 50,760.79, the S&P 500 is down about 3.2% on the week, the Nasdaq about 2.5% and the Dow about 3.5%. I did not find a report that Nvidia filed its 10-Q, results for Anthropic's Russell fast entry or after-hours earnings moves."
+      ],
+      "background": [
+        "Falling oil helps the inflation and rate outlook, which is why stocks, especially growth names, can bounce when crude drops. It is one of the few offsets to the Fed's hawkish signal.",
+        "A split close, with the Nasdaq up and the Dow down, shows tech recovering first. After a 3% drop, a partial rebound is common and says little about whether the low is in."
+      ],
+      "whyItMatters": [
+        "The market stabilized, but it is still down for the week and the rate path to 4.6% is unchanged. Oil is now the swing factor: a lasting fall would ease inflation pressure and support stocks, while a rebound would do the opposite."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Nasdaq",
+          "move": "+1.09%",
+          "direction": "up"
+        },
+        {
+          "asset": "S&P 500",
+          "move": "+0.28%",
+          "direction": "up"
+        },
+        {
+          "asset": "Dow",
+          "move": "-0.31%",
+          "direction": "down"
+        }
+      ],
+      "views": [
+        {
+          "camp": "The low is in",
+          "thesis": "Falling oil and a tech bounce show stabilization.",
+          "argument": "With oil down about 7% and the Nasdaq up 1%, the inflation worry eased."
+        },
+        {
+          "camp": "A dead-cat bounce",
+          "thesis": "One day does not undo a 3% plunge.",
+          "argument": "The Dow fell and the Fed's path is higher, so the rebound lacks breadth."
+        }
+      ],
+      "interview": {
+        "question": "Oil is down 7% and the Nasdaq is up 1%, but the week is negative. What is your read?",
+        "answer": "My view is that this is a relief bounce, not a regime change. The reason is that lower oil eases inflation pressure, but the Fed path to 4.6% is unchanged and the Dow did not join. I'd change my mind if oil stays lower and CPI cools, which would let rate expectations fall.",
+        "followUp": {
+          "question": "Why does oil matter so much for stocks now?",
+          "answer": "Because it feeds headline inflation and the Fed's reaction, so a drop lowers the odds of further hikes."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "relief bounce",
+          "definition": "A short recovery after a sharp fall, driven by easing worries.",
+          "example": "The Nasdaq's 1.09% gain after Thursday's drop."
+        },
+        {
+          "term": "breadth",
+          "definition": "How many stocks or sectors take part in a market move.",
+          "example": "The Dow fell while the Nasdaq rose, so breadth was mixed."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Mon Dec 14",
+          "what": "Whether the bounce holds; G20 summit starts in Miami."
+        },
+        {
+          "when": "Weekend",
+          "what": "Nvidia's 10-Q status and oil headlines."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+        },
+        {
+          "name": "Around Prague: Dow and S&P 500 flat, Nasdaq edges up after Thursday's rout, oil plunges 7.17%",
+          "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-and-s-p-500-flat-nasdaq-edges-up-after-thursday-s-rout"
         }
       ]
     }
