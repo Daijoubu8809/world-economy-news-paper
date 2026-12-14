@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-13-weekend",
-  "number": 107,
-  "editionType": "weekend",
-  "publishedAt": "2026-12-13T11:53:00-05:00",
-  "checkedAt": "2026-12-13T11:53:00-05:00",
-  "nextRunAt": "2026-12-14T06:52:00-05:00",
-  "lead": "week-ahead-oracle-micron-lutnick-anthropic-lockup-dec-13-2026",
+  "id": "2026-12-14-am",
+  "number": 108,
+  "editionType": "am",
+  "publishedAt": "2026-12-14T06:53:00-05:00",
+  "checkedAt": "2026-12-14T06:53:00-05:00",
+  "nextRunAt": "2026-12-14T16:52:00-05:00",
+  "lead": "futures-edge-up-oil-rebounds-gulf-attacks-oracle-earnings-dec-14-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Oracle:** reports Monday after the close; **Micron** reports Thursday evening.",
-      "**Lutnick:** scheduled to testify on export controls Thursday.",
-      "**Anthropic:** up to 303 million shares eligible for sale Tuesday; Russell addition effective Monday's open, if completed.",
-      "**Oil:** one wrap says Brent fell about 7.5% last week to roughly $85; unverified."
+      "**Futures:** Dow +0.3%, S&P 500 +0.2%, Nasdaq -0.1% at 5:30 AM ET, per Reuters.",
+      "**Oil:** Brent up roughly 0.7% to 1.3% near $85.5 after attacks in the Gulf.",
+      "**Oracle:** reports after the close; shares up about 3% premarket.",
+      "**This week:** Anthropic's lock-up Tuesday, Lutnick and Micron Thursday, triple witching Friday."
     ],
-    "mood": "A week of tests for the AI fleet: each port brings its own weather."
+    "mood": "The sea is still choppy: oil is the wind to watch before Oracle drops anchor."
   },
   "tape": {
     "asOf": "Fri close",
@@ -42,52 +42,47 @@
   },
   "storylines": [
     {
+      "id": "opec-2027",
+      "title": "OPEC+ and oil",
+      "line": "Oil rebounded Monday on Gulf attacks; Brent near $85.5 after last week's drop.",
+      "changed": true,
+      "storyId": "futures-edge-up-oil-rebounds-gulf-attacks-oracle-earnings-dec-14-2026"
+    },
+    {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "The S&P 500 starts the week roughly 10% below its October record.",
-      "changed": true,
-      "storyId": "week-ahead-oracle-micron-lutnick-anthropic-lockup-dec-13-2026"
+      "line": "Futures are flat to slightly up ahead of Oracle after last week's 3.2% S&P 500 loss.",
+      "changed": true
     },
     {
       "id": "anthropic-ipo",
       "title": "Anthropic's IPO",
-      "line": "A partial lock-up release opens Tuesday; the Russell addition is effective Monday if completed.",
-      "changed": true
+      "line": "No change: lock-up release Tuesday; Russell addition effective Monday if completed.",
+      "changed": false
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: probes disclosed in the 10-Q; Lutnick testifies on export controls Thursday.",
+      "line": "No change: probes disclosed in the 10-Q; Lutnick testifies Thursday.",
       "changed": false
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "Futures still lean to another hike at the next meeting, per one wrap.",
+      "line": "No change: hiked to 4%-4.25%.",
       "changed": false
-    },
-    {
-      "id": "opec-2027",
-      "title": "OPEC+ and oil",
-      "line": "One secondary wrap says Brent fell about 7.5% last week to roughly $85.",
-      "changed": true
     }
   ],
   "feature": {
-    "kind": "long-read",
-    "date": "2026-12-13",
-    "title": "Lock-ups: why IPO share restrictions move prices",
+    "kind": "week-ahead",
+    "date": "2026-12-14",
+    "title": "The week ahead: Oracle, a lock-up, Lutnick and triple witching",
     "body": [
-      "When a company goes public, most shares do not trade right away. Employees, founders and early investors usually sign a lock-up, an agreement not to sell for a set period after the IPO, often months.",
-      "The reason is simple supply and demand. If everyone who had held the stock for years could sell on day one, the price could collapse. The lock-up lets the market absorb new shares gradually.",
-      "The risk shows up when the restriction ends. A holder who can sell may sell, and the market tries to guess how much in advance. That is why stocks sometimes fall into a lock-up expiration and rebound after it passes, if the selling is less than feared.",
-      "This week, a preview says up to 303 million Anthropic shares become eligible for sale on Tuesday under a partial release, about a month after its IPO. What matters for a trader is not the headline but the ratio: how large the eligible shares are compared with the float that already trades, and how many holders actually need cash."
+      "Four things shape this week. Oracle reports after the close on Monday, the first read on AI infrastructure demand since the sell-off. Micron follows on Thursday evening as a test of the AI memory boom.",
+      "On Tuesday, up to 303 million Anthropic shares become eligible for sale under a partial lock-up release, a supply test for a stock that joins the Russell indexes effective Monday's open if the addition went ahead.",
+      "Washington returns on Thursday: Commerce Secretary Lutnick is scheduled to testify on export controls, which bears directly on Nvidia and its China sales.",
+      "Friday is triple witching, the quarterly expiration of stock options, index options and futures on the third Friday of the month, which can bring heavy volume and sharp moves. Reuters previews also mention central bank decisions this week and flash PMIs, though I could not confirm which banks or the dates."
     ]
-  },
-  "numberOfDay": {
-    "value": "303 million",
-    "label": "Anthropic shares that become eligible for sale Tuesday under a partial lock-up release, per Investing.com",
-    "why": "Added supply of a large new AI stock a month after its IPO."
   },
   "calendar": [
     {
@@ -112,13 +107,19 @@
       "date": "2026-12-15",
       "time": "All day",
       "label": "Anthropic partial lock-up release",
-      "why": "Up to 303 million shares eligible for sale, per Investing.com."
+      "why": "Up to 303 million shares eligible, per Investing.com."
     },
     {
       "date": "2026-12-17",
       "time": "All day",
       "label": "Lutnick testifies on export controls; Micron earnings after the close",
       "why": "Per week-ahead previews."
+    },
+    {
+      "date": "2026-12-18",
+      "time": "All day",
+      "label": "Triple witching: quarterly options and futures expiration",
+      "why": "The third Friday of December."
     },
     {
       "date": "2026-12-21",
@@ -128,107 +129,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "nasdaq-rebounds-1-09-oil-plunges-weekly-losses-sp-7066-dec-11-2026",
-      "beat": "markets",
-      "headline": "Nasdaq rebounds 1.09% as oil plunges, but all three indexes end the week with losses; S&P 500 closes at 7,066.17",
-      "dek": "The Dow slipped 0.31% and the S&P 500 gained 0.28% after Thursday's rout. The S&P 500 is down about 3.2% on the week.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-11T16:53:00-05:00",
-      "updatedAt": "2026-12-11T16:53:00-05:00",
-      "readMinutes": 2,
-      "tldr": [
-        "Closes per CNBC: Nasdaq **23,587.96 (+1.09%)**, S&P 500 **7,066.17 (+0.28%)**, Dow **48,993.88 (-0.31%)**; Yahoo Finance calls them weekly losses.",
-        "Reports say oil plunged about 7% on the day, which helped offset AI jitters; I could not confirm a price level.",
-        "Week: S&P 500 about **-3.2%**, Dow about **-3.5%**, Nasdaq about **-2.5%** from last Friday's closes."
-      ],
-      "whatHappened": [
-        "U.S. stocks bounced unevenly on Friday after Thursday's sell-off. The Nasdaq Composite rose 1.09% to 23,587.96 and the S&P 500 gained 0.28% to 7,066.17, while the Dow fell 154.71 points, or 0.31%, to 48,993.88, according to CNBC. The figures fit Thursday's closes, and Yahoo Finance's live coverage describes weekly losses for all three indexes. One headline says oil plunged 7.17% on the day, and Yahoo Finance says falling oil prices offset AI jitters; I did not find a price level.",
-        "Against last Friday's closes of 7,297.07, 24,186.78 and 50,760.79, the S&P 500 is down about 3.2% on the week, the Nasdaq about 2.5% and the Dow about 3.5%. I did not find a report that Nvidia filed its 10-Q, results for Anthropic's Russell fast entry or after-hours earnings moves."
-      ],
-      "background": [
-        "Falling oil helps the inflation and rate outlook, which is why stocks, especially growth names, can bounce when crude drops. It is one of the few offsets to the Fed's hawkish signal.",
-        "A split close, with the Nasdaq up and the Dow down, shows tech recovering first. After a 3% drop, a partial rebound is common and says little about whether the low is in."
-      ],
-      "whyItMatters": [
-        "The market stabilized, but it is still down for the week and the rate path to 4.6% is unchanged. Oil is now the swing factor: a lasting fall would ease inflation pressure and support stocks, while a rebound would do the opposite."
-      ],
-      "marketReaction": [
-        {
-          "asset": "Nasdaq",
-          "move": "+1.09%",
-          "direction": "up"
-        },
-        {
-          "asset": "S&P 500",
-          "move": "+0.28%",
-          "direction": "up"
-        },
-        {
-          "asset": "Dow",
-          "move": "-0.31%",
-          "direction": "down"
-        }
-      ],
-      "views": [
-        {
-          "camp": "The low is in",
-          "thesis": "Falling oil and a tech bounce show stabilization.",
-          "argument": "With oil down about 7% and the Nasdaq up 1%, the inflation worry eased."
-        },
-        {
-          "camp": "A dead-cat bounce",
-          "thesis": "One day does not undo a 3% plunge.",
-          "argument": "The Dow fell and the Fed's path is higher, so the rebound lacks breadth."
-        }
-      ],
-      "interview": {
-        "question": "Oil is down 7% and the Nasdaq is up 1%, but the week is negative. What is your read?",
-        "answer": "My view is that this is a relief bounce, not a regime change. The reason is that lower oil eases inflation pressure, but the Fed path to 4.6% is unchanged and the Dow did not join. I'd change my mind if oil stays lower and CPI cools, which would let rate expectations fall.",
-        "followUp": {
-          "question": "Why does oil matter so much for stocks now?",
-          "answer": "Because it feeds headline inflation and the Fed's reaction, so a drop lowers the odds of further hikes."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "relief bounce",
-          "definition": "A short recovery after a sharp fall, driven by easing worries.",
-          "example": "The Nasdaq's 1.09% gain after Thursday's drop."
-        },
-        {
-          "term": "breadth",
-          "definition": "How many stocks or sectors take part in a market move.",
-          "example": "The Dow fell while the Nasdaq rose, so breadth was mixed."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Dec 14",
-          "what": "Whether the bounce holds; G20 summit starts in Miami."
-        },
-        {
-          "when": "Weekend",
-          "what": "Nvidia's 10-Q status and oil headlines."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
-          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
-        },
-        {
-          "name": "Around Prague: Dow and S&P 500 flat, Nasdaq edges up after Thursday's rout, oil plunges 7.17%",
-          "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-and-s-p-500-flat-nasdaq-edges-up-after-thursday-s-rout"
-        }
-      ]
-    },
     {
       "id": "nvidia-10-q-discloses-sec-doj-commerce-probes-grand-jury-dec-12-2026",
       "beat": "markets",
@@ -431,6 +331,90 @@
         {
           "name": "FTSE Russell: Index notice on Anthropic fast entry",
           "url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622497"
+        }
+      ]
+    },
+    {
+      "id": "futures-edge-up-oil-rebounds-gulf-attacks-oracle-earnings-dec-14-2026",
+      "beat": "energy",
+      "headline": "Oil rebounds on Gulf attacks as US futures edge up ahead of Oracle's earnings; Trump hints at renewed Iran offensive",
+      "dek": "Brent was up roughly 0.7% to 1.3% near $85.5 in early trading after last week's fall. The Trump comment comes from one outlet's headline.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-14T06:53:00-05:00",
+      "updatedAt": "2026-12-14T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Per Reuters, Dow futures were up about **0.3%** and S&P 500 futures **0.2%** while Nasdaq futures slipped about 0.1% at 5:30 AM ET.",
+        "Brent rose in early trading, up 0.7% per Reuters and about 1.3% to roughly $85.55 per another source, after attacks in the Gulf.",
+        "Oracle reports after the close, expected at about $1.89 per share on roughly $21.3 billion in revenue; I could not confirm what Trump said on Iran."
+      ],
+      "whatHappened": [
+        "U.S. [[futures]] pointed to a flat to slightly higher open on Monday as chip and AI stocks steadied after last week's sell-off, in which the Dow fell 3.5%, the S&P 500 3.2% and the Nasdaq 2.5%. Reuters had Dow E-minis up 0.29%, S&P 500 E-minis up 0.19% and Nasdaq-100 E-minis down 0.08% at 5:30 AM ET. Oracle was up about 3% premarket per Benzinga ahead of its results after the close. Asian markets were mixed: South Korea's main index rose 1.9% and MSCI's Asia-Pacific ex-Japan index firmed 0.5%, per Reuters, while another item had a deeper drop, so I treat the Asia picture as unclear. European futures were up about 0.1%.",
+        "Oil rebounded after attacks in the Gulf, according to XTB's morning wrap, with Brent up about 0.7% in one report and about 1.3% to $85.55 in another. A Benzinga headline says Trump hinted at a renewed U.S. offensive against Iran; I did not find the underlying statement. Brent fell about 7.5% last week, per a secondary wrap, so Monday's move is a partial rebound. I could not verify yields, the dollar or after-hours moves."
+      ],
+      "background": [
+        "Gulf attacks matter because a large share of the world's oil moves through the region. Even a threat can lift prices, since traders add a premium for possible supply disruption.",
+        "Oil feeds inflation and rates, which is why a rebound after last week's plunge matters for stocks: it removes one of the offsets that helped Friday's bounce."
+      ],
+      "whyItMatters": [
+        "Last week's relief in oil helped equities. A reversal would put the Fed's inflation concern back in front of the market just as Oracle and Micron test the AI trade."
+      ],
+      "views": [
+        {
+          "camp": "A bounce, not a trend",
+          "thesis": "Oil is only recovering part of last week's drop.",
+          "argument": "Brent near $85 is well below recent levels, so the rebound alone is small."
+        },
+        {
+          "camp": "Risk premium returns",
+          "thesis": "Attacks and Iran rhetoric can push oil much higher.",
+          "argument": "Previous Gulf flare-ups pushed Brent above $100, and a renewed offensive would add to that."
+        }
+      ],
+      "interview": {
+        "question": "Oil is up on Gulf attacks, stocks are flat and Oracle reports tonight. How do you position?",
+        "answer": "My view is that I would keep size small and treat oil as the swing factor. The reason is that a sustained rise would revive hike fears while the market is still fragile after last week. I'd change my mind if Brent falls back below the recent range and Oracle confirms AI demand.",
+        "followUp": {
+          "question": "Why watch Oracle in this context?",
+          "answer": "Because it is the first test of AI infrastructure spending after the sell-off, and a weak report would hit the group again."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "futures",
+          "definition": "Contracts on an index that trade nearly around the clock and show where stocks are expected to open.",
+          "example": "S&P futures up 0.2% at 5:30 AM point to a slightly higher open."
+        },
+        {
+          "term": "risk premium",
+          "definition": "The extra price traders add to an asset for the chance of a shock.",
+          "example": "A Gulf attack adds a premium to oil prices."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Mon after close",
+          "what": "Oracle earnings."
+        },
+        {
+          "when": "Tue",
+          "what": "Anthropic's partial lock-up release; flash PMIs this week."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Investing.com: Asia stocks bounce, eyes on central banks and Nvidia",
+          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159"
+        },
+        {
+          "name": "XTB: Morning wrap, oil rebounds after attacks in the Gulf",
+          "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-oil-rebounds-after-attacks-in-the-gulf-stocks-recover-ahead-of-oracle-s-earnings"
+        },
+        {
+          "name": "Benzinga: Dow and S&P futures rise as Trump hints at renewed US offensive against Iran",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
         }
       ]
     }

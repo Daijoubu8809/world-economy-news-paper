@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-14-am",
+      "number": 108,
+      "editionType": "am",
+      "publishedAt": "2026-12-14T06:53:00-05:00",
+      "lead": "Oil rebounds on Gulf attacks as US futures edge up ahead of Oracle's earnings; Trump hints at renewed Iran offensive",
+      "stories": 4
+    },
+    {
       "id": "2026-12-13-weekend",
       "number": 107,
       "editionType": "weekend",
@@ -310,14 +318,6 @@
       "editionType": "am",
       "publishedAt": "2026-11-20T06:54:00-05:00",
       "lead": "Stocks sink 2% on AI worries: the S&P 500 posts a sixth straight loss and the Dow falls 1,101 points",
-      "stories": 5
-    },
-    {
-      "id": "2026-11-19-pm",
-      "number": 68,
-      "editionType": "pm",
-      "publishedAt": "2026-11-19T16:54:00-05:00",
-      "lead": "Anthropic opens 34% above its IPO price, then fades to close up 17% at $97.17 in a record debut",
       "stories": 5
     }
   ]
