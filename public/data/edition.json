@@ -1,76 +1,75 @@
 {
   "version": 2,
-  "id": "2026-12-15-am",
-  "number": 110,
-  "editionType": "am",
-  "publishedAt": "2026-12-15T06:53:00-05:00",
-  "checkedAt": "2026-12-15T06:53:00-05:00",
-  "nextRunAt": "2026-12-15T16:52:00-05:00",
-  "lead": "oracle-beats-rpo-misses-free-cash-flow-negative-24-billion-dec-14-2026",
+  "id": "2026-12-15-pm",
+  "number": 111,
+  "editionType": "pm",
+  "publishedAt": "2026-12-15T16:53:00-05:00",
+  "checkedAt": "2026-12-15T16:53:00-05:00",
+  "nextRunAt": "2026-12-16T06:52:00-05:00",
+  "lead": "dow-erases-2026-gains-drops-786-sp-6893-oracle-jumps-dec-15-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Oracle:** EPS $2.04 and revenue $22.09B beat; RPO $638B missed; free cash flow -$24.4B; shares rose after hours.",
-      "**Cloud:** Oracle's cloud infrastructure revenue rose 146% to $10.0B.",
-      "**Anthropic:** up to 303 million shares can be sold from 6 AM ET today.",
-      "**Unverified:** Tuesday's futures, Asia and Europe."
+      "**Close:** Dow -1.62% to 47,713.51, S&P 500 -1.30% to 6,893.46, Nasdaq -0.87% to 23,106.43.",
+      "**Year to date:** the Dow and Nasdaq are now negative for 2026; the S&P 500 is up about 0.7%.",
+      "**Oracle:** rose about 9.9% but could not lift the market; all 11 sectors fell.",
+      "**Thursday:** Lutnick on export controls and Micron's earnings."
     ],
-    "mood": "Oracle brought in a big catch, but the hold is empty of cash: the crew is watching the fuel gauge."
+    "mood": "Even a big catch could not keep the ship level: the swell is the Fed."
   },
   "tape": {
-    "asOf": "Mon close",
+    "asOf": "Tue close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "6,984.58",
-        "change": "-1.15%",
+        "value": "6,893.46",
+        "change": "-1.30%",
         "direction": "down"
       },
       {
         "label": "Nasdaq",
-        "value": "23,308.75",
-        "change": "-1.18%",
+        "value": "23,106.43",
+        "change": "-0.87%",
         "direction": "down"
       },
       {
         "label": "Dow",
-        "value": "48,499.55",
-        "change": "-1.01%",
+        "value": "47,713.51",
+        "change": "-1.62%",
         "direction": "down"
       }
     ]
   },
   "storylines": [
     {
+      "id": "market-selloff",
+      "title": "The market selloff and rebound",
+      "line": "Tuesday's early rally faded: the Dow fell 786 points and is negative for 2026.",
+      "changed": true,
+      "storyId": "dow-erases-2026-gains-drops-786-sp-6893-oracle-jumps-dec-15-2026"
+    },
+    {
+      "id": "fed-december",
+      "title": "The Fed's December decision",
+      "line": "Fed-hike fears and hot PPI expectations were cited; I could not verify the data.",
+      "changed": true
+    },
+    {
       "id": "ai-funding",
       "title": "AI spending and funding",
-      "line": "Oracle: cloud +146% but backlog fell short and free cash flow was -$24.4B.",
-      "changed": true,
-      "storyId": "oracle-beats-rpo-misses-free-cash-flow-negative-24-billion-dec-14-2026"
+      "line": "Oracle rose about 9.9% on results, but the market fell anyway.",
+      "changed": true
     },
     {
       "id": "anthropic-ipo",
       "title": "Anthropic's IPO",
-      "line": "The first lock-up step opens at 6 AM ET: up to 303 million shares.",
-      "changed": true,
-      "storyId": "anthropic-first-lock-up-step-opens-303-million-shares-dec-15-2026"
-    },
-    {
-      "id": "market-selloff",
-      "title": "The market selloff and rebound",
-      "line": "No change: the S&P 500 closed Monday at 6,984.58; Oracle reports set up Tuesday.",
+      "line": "The lock-up step opened; I found no report on how shares traded.",
       "changed": false
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: probes disclosed in the 10-Q; Lutnick testifies Thursday.",
-      "changed": false
-    },
-    {
-      "id": "opec-2027",
-      "title": "OPEC+ and oil",
-      "line": "No change: oil rebounded Monday on Gulf attacks.",
+      "line": "No change: Nvidia fell Tuesday; Lutnick testifies Thursday.",
       "changed": false
     }
   ],
@@ -86,9 +85,9 @@
     ]
   },
   "numberOfDay": {
-    "value": "-$24.4 billion",
-    "label": "Oracle's free cash flow in the quarter, on about $31 billion of capex",
-    "why": "It shows how much cash the AI buildout is burning."
+    "value": "-0.7%",
+    "label": "The Dow's change year to date after Tuesday's close of 47,713.51 versus 48,063.29 at the end of 2025",
+    "why": "The Dow erased its 2026 gain; the Nasdaq also turned negative."
   },
   "calendar": [
     {
@@ -117,94 +116,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "week-ahead-oracle-micron-lutnick-anthropic-lockup-dec-13-2026",
-      "beat": "markets",
-      "headline": "Week ahead: Oracle and Micron report, Lutnick testifies on export controls and Anthropic's first lock-up release opens",
-      "dek": "Stocks start the week after a 3.2% S&P 500 loss. Disclosure: this paper is written by Claude, which Anthropic makes.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-13T11:53:00-05:00",
-      "updatedAt": "2026-12-13T11:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Per Investing.com's week-ahead, **Oracle** reports Monday after the close and **Micron** on Thursday evening; both test the AI-spending story.",
-        "Commerce Secretary Howard Lutnick is scheduled to testify on export controls Thursday, and up to **303 million** Anthropic shares become eligible for sale Tuesday under a partial lock-up release.",
-        "One weekly wrap says Brent fell about 7.5% on the week to roughly $85; I could not verify that."
-      ],
-      "whatHappened": [
-        "Week-ahead coverage lists a busy calendar after last week's 3.2% S&P 500 decline, which left it roughly 10% below its October record, per one weekly wrap. Oracle reports Monday after the close, giving the first reset on AI infrastructure demand, and Micron reports Thursday evening as the clearest test of the AI memory boom. Industrial production and flash December PMIs for the U.S. and other major economies also arrive, though I could not confirm the dates.",
-        "On the political side, Commerce Secretary Howard Lutnick is scheduled to testify on export controls Thursday, following Jensen Huang's hearings. The same preview says up to 303 million Anthropic shares become eligible for sale on Tuesday under a partial IPO lock-up release, and FTSE Russell's notice had Anthropic joining the Russell indexes effective Monday's open. Futures still lean toward another Fed increase at the next meeting, per the wrap. One secondary wrap says Brent fell about 7.5% on the week to roughly $85 and WTI to about $77; I treat those as unverified. This paper is written by Claude, which Anthropic makes."
-      ],
-      "background": [
-        "A [[lock-up]] is an agreement that stops insiders and early investors from selling after an IPO. When part of it ends, more shares can trade, which can pressure the price if holders sell.",
-        "Earnings from Oracle and Micron matter beyond their own stocks because both show whether companies are still spending on AI chips and data centers, the trade that drove the rebound and the sell-off."
-      ],
-      "whyItMatters": [
-        "After a 3% weekly drop, the week's catalysts are about AI demand, supply of new shares and Washington's export rules. Each can move the AI group, and thus the Nasdaq, more than any macro data this week."
-      ],
-      "views": [
-        {
-          "camp": "Buy the reset",
-          "thesis": "A 10% drawdown from the record sets up a better entry.",
-          "argument": "If Oracle and Micron confirm AI demand, the group can recover quickly."
-        },
-        {
-          "camp": "More supply, more risk",
-          "thesis": "Lock-ups, probes and export rules pile onto high valuations.",
-          "argument": "Anthropic's share supply, Lutnick's testimony and the Fed's path are all headwinds this week."
-        }
-      ],
-      "interview": {
-        "question": "Oracle and Micron report this week, with an Anthropic lock-up release in between. How do you frame the AI trade?",
-        "answer": "My view is that it hinges on demand confirmation. The reason is that both reports speak to AI spending, while the lock-up adds supply of a major new AI stock. I'd change my mind if Micron guides below expectations, which would signal the cycle is slowing.",
-        "followUp": {
-          "question": "Why would a lock-up release matter to the Nasdaq?",
-          "answer": "Because a large new holder base can sell, and a heavily weighted AI stock under pressure drags index funds that hold it."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "lock-up",
-          "definition": "An agreement that bars insiders and early investors from selling shares for a period after an IPO.",
-          "example": "Part of Anthropic's lock-up ends Tuesday."
-        },
-        {
-          "term": "drawdown",
-          "definition": "A decline from a peak to a later low.",
-          "example": "The S&P 500 is roughly 10% below its October record."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon after close",
-          "what": "Oracle earnings."
-        },
-        {
-          "when": "Tue",
-          "what": "Anthropic partial lock-up release; flash PMIs this week."
-        },
-        {
-          "when": "Thu",
-          "what": "Lutnick testimony; Micron earnings after the close."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Investing.com: Stocks to watch in the week ahead, Dec. 14-18, 2026",
-          "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-1418-2026-5083158"
-        },
-        {
-          "name": "Yahoo Finance: Investing.com stocks to watch in the week ahead",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html"
-        },
-        {
-          "name": "FTSE Russell: Index notice on Anthropic fast entry",
-          "url": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622497"
-        }
-      ]
-    },
     {
       "id": "futures-edge-up-oil-rebounds-gulf-attacks-oracle-earnings-dec-14-2026",
       "beat": "energy",
@@ -508,6 +419,111 @@
         {
           "name": "FourWeekMBA: Up to 303M Anthropic shares unlock Dec. 15",
           "url": "https://fourweekmba.com/ai-up-to-303m-anthropic-shares-unlock-15-dec-worth-26-9b/"
+        }
+      ]
+    },
+    {
+      "id": "dow-erases-2026-gains-drops-786-sp-6893-oracle-jumps-dec-15-2026",
+      "beat": "markets",
+      "headline": "Dow falls 786 points and erases its 2026 gains as the S&P 500 drops 1.30% to 6,893.46, even with Oracle up nearly 10%",
+      "dek": "An early Oracle-led rally faded and all 11 S&P sectors fell. Commentary cited Fed-hike fears and hot producer-price expectations.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-15T16:53:00-05:00",
+      "updatedAt": "2026-12-15T16:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Closes per several recaps: Dow **47,713.51 (-1.62%, -786.04)**, S&P 500 **6,893.46 (-1.30%)**, Nasdaq **23,106.43 (-0.87%)**.",
+        "The Dow is now below its 2025 close of 48,063.29, so it is negative for 2026; the Nasdaq is also negative for the year, while the S&P 500 is up only about 0.7%.",
+        "Oracle rose about 9.9% to roughly $108; I could not verify the producer-price data or yields."
+      ],
+      "whatHappened": [
+        "U.S. stocks fell sharply on Tuesday after an early rally driven by Oracle's results faded. The Dow Jones Industrial Average lost 786.04 points, or 1.62%, to 47,713.51, the S&P 500 fell 1.30% to 6,893.46 and the Nasdaq Composite fell 0.87% to 23,106.43, according to Yahoo Finance's live coverage, Around Prague, The Company Chronicle and Vista Partners, which agree with each other and fit Monday's closes. The Dow's close is below its 2025 year-end level of 48,063.29, so it is down for 2026; the Nasdaq is also negative for the year for the first time since Nov. 25, while the S&P 500 is up only about 48 points, or 0.7%, on the year. All 11 S&P 500 sectors fell.",
+        "Oracle rose about 9.9% to about $108.35, though it was up as much as 11% earlier. Commentary tied the drop to Fed-hike fears and expectations of hot core producer-price inflation, but I could not find the PPI figures or any Treasury yield or oil close. Anthropic's lock-up step also opened at 6 AM ET, and I did not find how its shares traded."
+      ],
+      "background": [
+        "When the best earnings news of the week cannot hold the index up, it suggests that the market is more driven by macro pressure, in this case Fed hikes, than by company results. Oracle's pop was undone by selling elsewhere.",
+        "Falling below the prior year-end level matters psychologically: it turns a year that was positive into a flat or negative one for funds that measure by calendar-year returns, which can prompt more selling."
+      ],
+      "whyItMatters": [
+        "The market has now lost the post-Fed bounce and the early gains from the strongest AI report of the week. The next catalysts are Wednesday's data and Micron and Lutnick on Thursday, with Friday's triple witching adding volatility."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Dow",
+          "move": "-1.62%",
+          "direction": "down"
+        },
+        {
+          "asset": "S&P 500",
+          "move": "-1.30%",
+          "direction": "down"
+        },
+        {
+          "asset": "Nasdaq",
+          "move": "-0.87%",
+          "direction": "down"
+        }
+      ],
+      "views": [
+        {
+          "camp": "Capitulation is near",
+          "thesis": "Everything bad is priced: hikes, AI funding fears and a year-to-date loss.",
+          "argument": "The S&P 500 is down about 6% from last Friday week and sentiment is washed out, so a sharp bounce is possible."
+        },
+        {
+          "camp": "More to fall",
+          "thesis": "The macro backdrop is still worsening.",
+          "argument": "If producer prices are hot and the Fed hikes further, even strong earnings cannot offset higher rates."
+        }
+      ],
+      "interview": {
+        "question": "Oracle rose 10% but the Dow fell 786 points. What does that divergence tell you?",
+        "answer": "My view is that macro is driving the tape, not earnings. The reason is that a big positive report for the AI group could not hold the index, so rates and Fed risk are the dominant factor. I'd change my mind if the market holds up on a day when yields rise, which would show buyers have returned.",
+        "followUp": {
+          "question": "Where would you look for a turn?",
+          "answer": "At whether breadth improves, whether yields stabilize and how Micron reacts on Thursday."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "breadth",
+          "definition": "How many stocks or sectors take part in a market move.",
+          "example": "All 11 sectors falling is broad selling."
+        },
+        {
+          "term": "year-to-date",
+          "definition": "The change in an asset's value from the start of the calendar year to today.",
+          "example": "The Dow is down about 0.7% year to date."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed",
+          "what": "Flash PMIs and Fed-hike pricing."
+        },
+        {
+          "when": "Thu",
+          "what": "Lutnick on export controls; Micron after the close."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance: Dow erases 2026 gains, S&P 500 and Nasdaq sink as Nvidia falls",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html"
+        },
+        {
+          "name": "Around Prague: Dow drops 786 points, S&P 500 slips 1.30% as Oracle rally fades",
+          "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as"
+        },
+        {
+          "name": "The Company Chronicle: Stocks close lower, Dow and Nasdaq now down for 2026",
+          "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+        },
+        {
+          "name": "Vista Partners: Stock market today, Dec. 15, 2026",
+          "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
         }
       ]
     }
