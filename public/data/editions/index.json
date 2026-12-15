@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-15-am",
+      "number": 110,
+      "editionType": "am",
+      "publishedAt": "2026-12-15T06:53:00-05:00",
+      "lead": "Oracle beats on revenue and cloud growth, but backlog falls short and free cash flow is negative $24.4 billion",
+      "stories": 5
+    },
+    {
       "id": "2026-12-14-pm",
       "number": 109,
       "editionType": "pm",
@@ -310,14 +318,6 @@
       "editionType": "weekend",
       "publishedAt": "2026-11-21T11:54:00-05:00",
       "lead": "Wall Street's worst week in over 18 months: S&P 500 falls 8.6%, Nasdaq 10% and turns negative for 2026",
-      "stories": 4
-    },
-    {
-      "id": "2026-11-20-pm",
-      "number": 70,
-      "editionType": "pm",
-      "publishedAt": "2026-11-20T16:54:00-05:00",
-      "lead": "Stocks plunge as the AI rout deepens: S&P 500 and Dow close in correction, Nasdaq falls more than 5%",
       "stories": 4
     }
   ]

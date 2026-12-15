@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-14-pm",
-  "number": 109,
-  "editionType": "pm",
-  "publishedAt": "2026-12-14T16:53:00-05:00",
-  "checkedAt": "2026-12-14T16:53:00-05:00",
-  "nextRunAt": "2026-12-15T06:52:00-05:00",
-  "lead": "stocks-slide-sp-500-below-7000-dow-drops-494-oracle-jitters-dec-14-2026",
+  "id": "2026-12-15-am",
+  "number": 110,
+  "editionType": "am",
+  "publishedAt": "2026-12-15T06:53:00-05:00",
+  "checkedAt": "2026-12-15T06:53:00-05:00",
+  "nextRunAt": "2026-12-15T16:52:00-05:00",
+  "lead": "oracle-beats-rpo-misses-free-cash-flow-negative-24-billion-dec-14-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** S&P 500 -1.15% to 6,984.58, Dow -1.01% to 48,499.55, Nasdaq -1.18% to 23,308.75.",
-      "**Sentiment:** AI funding fears, Fed-hike worries and Oracle jitters; VIX reported at 24.61.",
-      "**Oracle:** reported after the close; I could not find the results.",
-      "**Tomorrow:** Anthropic's partial lock-up release."
+      "**Oracle:** EPS $2.04 and revenue $22.09B beat; RPO $638B missed; free cash flow -$24.4B; shares rose after hours.",
+      "**Cloud:** Oracle's cloud infrastructure revenue rose 146% to $10.0B.",
+      "**Anthropic:** up to 303 million shares can be sold from 6 AM ET today.",
+      "**Unverified:** Tuesday's futures, Asia and Europe."
     ],
-    "mood": "The bounce didn't hold: the tide is out, and Oracle is the next wave."
+    "mood": "Oracle brought in a big catch, but the hold is empty of cash: the crew is watching the fuel gauge."
   },
   "tape": {
     "asOf": "Mon close",
@@ -42,22 +42,23 @@
   },
   "storylines": [
     {
-      "id": "market-selloff",
-      "title": "The market selloff and rebound",
-      "line": "Monday's bounce failed: the S&P 500 closed below 7,000 at 6,984.58.",
+      "id": "ai-funding",
+      "title": "AI spending and funding",
+      "line": "Oracle: cloud +146% but backlog fell short and free cash flow was -$24.4B.",
       "changed": true,
-      "storyId": "stocks-slide-sp-500-below-7000-dow-drops-494-oracle-jitters-dec-14-2026"
-    },
-    {
-      "id": "opec-2027",
-      "title": "OPEC+ and oil",
-      "line": "No change: oil rebounded Monday morning on Gulf attacks.",
-      "changed": false
+      "storyId": "oracle-beats-rpo-misses-free-cash-flow-negative-24-billion-dec-14-2026"
     },
     {
       "id": "anthropic-ipo",
       "title": "Anthropic's IPO",
-      "line": "No change: lock-up release Tuesday; Russell addition unconfirmed.",
+      "line": "The first lock-up step opens at 6 AM ET: up to 303 million shares.",
+      "changed": true,
+      "storyId": "anthropic-first-lock-up-step-opens-303-million-shares-dec-15-2026"
+    },
+    {
+      "id": "market-selloff",
+      "title": "The market selloff and rebound",
+      "line": "No change: the S&P 500 closed Monday at 6,984.58; Oracle reports set up Tuesday.",
       "changed": false
     },
     {
@@ -67,47 +68,29 @@
       "changed": false
     },
     {
-      "id": "fed-december",
-      "title": "The Fed's December decision",
-      "line": "Fed-hike worries were cited in Monday's sell-off.",
-      "changed": true
+      "id": "opec-2027",
+      "title": "OPEC+ and oil",
+      "line": "No change: oil rebounded Monday on Gulf attacks.",
+      "changed": false
     }
   ],
   "feature": {
-    "kind": "week-ahead",
-    "date": "2026-12-14",
-    "title": "The week ahead: Oracle, a lock-up, Lutnick and triple witching",
+    "kind": "explainer",
+    "date": "2026-12-15",
+    "title": "Backlog and cash: how to read an AI infrastructure earnings report",
     "body": [
-      "Four things shape this week. Oracle reports after the close on Monday, the first read on AI infrastructure demand since the sell-off. Micron follows on Thursday evening as a test of the AI memory boom.",
-      "On Tuesday, up to 303 million Anthropic shares become eligible for sale under a partial lock-up release, a supply test for a stock that joins the Russell indexes effective Monday's open if the addition went ahead.",
-      "Washington returns on Thursday: Commerce Secretary Lutnick is scheduled to testify on export controls, which bears directly on Nvidia and its China sales.",
-      "Friday is triple witching, the quarterly expiration of stock options, index options and futures on the third Friday of the month, which can bring heavy volume and sharp moves. Reuters previews also mention central bank decisions this week and flash PMIs, though I could not confirm which banks or the dates."
+      "Oracle's report shows two numbers that tell different stories. One is remaining performance obligations, or RPO. The other is free cash flow.",
+      "RPO is the contracted revenue a company has not yet recognized. It is the backlog. A big RPO means customers have committed to spend, which is why investors prize it for cloud and AI companies. When RPO falls from one quarter to the next, even with a revenue beat, it raises questions about how fast new commitments are coming in.",
+      "Free cash flow is the cash a company generates after paying for its equipment and buildings. For an AI infrastructure builder, capital spending is huge because it is buying chips and constructing data centers before customers pay, so free cash flow can be sharply negative while the business is growing.",
+      "The desk question is whether the spending will earn a return. The test is the ratio of backlog and revenue growth to the cash burned, and how the buildout is funded, with debt, equity or cash. A company that is funded for years can ride out negative cash flow; one that is not may face pressure if its stock or credit weakens."
     ]
   },
   "numberOfDay": {
-    "value": "-4.3%",
-    "label": "The S&P 500's change since Dec. 4's close of 7,297.07",
-    "why": "Two bounces have failed since a Fed hike and AI-funding worries."
+    "value": "-$24.4 billion",
+    "label": "Oracle's free cash flow in the quarter, on about $31 billion of capex",
+    "why": "It shows how much cash the AI buildout is burning."
   },
   "calendar": [
-    {
-      "date": "2026-12-14",
-      "time": "After close",
-      "label": "Oracle earnings",
-      "why": "A test of AI infrastructure demand, per previews."
-    },
-    {
-      "date": "2026-12-14",
-      "time": "Open",
-      "label": "Anthropic Russell index addition effective (if completed)",
-      "why": "The notice set it for after Friday's close; outcome unconfirmed."
-    },
-    {
-      "date": "2026-12-14",
-      "time": "All day",
-      "label": "G20 summit, Miami",
-      "why": "Through Dec. 15."
-    },
     {
       "date": "2026-12-15",
       "time": "All day",
@@ -404,6 +387,127 @@
         {
           "name": "Yahoo Finance: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus",
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
+        }
+      ]
+    },
+    {
+      "id": "oracle-beats-rpo-misses-free-cash-flow-negative-24-billion-dec-14-2026",
+      "beat": "markets",
+      "headline": "Oracle beats on revenue and cloud growth, but backlog falls short and free cash flow is negative $24.4 billion",
+      "dek": "Shares rose modestly after hours, between about 0.6% and 4.5% depending on the report. The AI-funding question is now Oracle's numbers.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-15T06:53:00-05:00",
+      "updatedAt": "2026-12-15T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Oracle reported adjusted EPS of **$2.04** on **$22.09 billion** in revenue, versus about $1.89 and $21.32 billion expected; cloud infrastructure revenue rose **146%** to $10.0 billion.",
+        "Remaining performance obligations were **$638 billion**, down from $664 billion last quarter and below a consensus near $692 billion; free cash flow was **-$24.4 billion** on about $31 billion of capex.",
+        "Shares rose after hours, with sources ranging from about 0.6% to 4.5% and one briefly above 6%; part of the EPS beat is a $2.7 billion pre-tax gain."
+      ],
+      "whatHappened": [
+        "Oracle reported fiscal second-quarter 2027 results after the close on Monday. Adjusted earnings were $2.04 a share against about $1.89 expected, and revenue was $22.09 billion, up 38%, against about $21.32 billion expected, according to CNBC, Investing.com and TradingKey. Cloud infrastructure revenue grew 146% to $10.0 billion. One report says the EPS includes a $2.7 billion pre-tax gain on the sale of its Ampere stake.",
+        "The soft spots were the backlog and cash. [[Remaining performance obligations]] were $638 billion, down from $664 billion last quarter and below the roughly $692 billion consensus, even though Oracle cited $42 billion of new cloud infrastructure contracts. Capex was about $31 billion in the quarter and Oracle reaffirmed fiscal 2027 capex of $90 billion to $95 billion; free cash flow was negative $24.4 billion and the company expects it to stay negative through the second half of fiscal 2027. It said it completed $20 billion of equity and debt offerings and is funded through fiscal 2030. Citizens cut its price target to $205 on the RPO miss and capex surge. Oracle shares rose after hours, by amounts that differ by report."
+      ],
+      "background": [
+        "[[Remaining performance obligations]] (RPO) are contracted revenue that has not yet been recognized, a measure of backlog. A decline from one quarter to the next can matter even when revenue beats, because the backlog supports expectations for future growth.",
+        "Free cash flow is operating cash flow minus capital spending. Oracle is spending heavily to build data centers for AI customers, so its cash flow is deeply negative, which it funds with debt and equity. That is exactly the 'AI funding' worry the market has been trading."
+      ],
+      "whyItMatters": [
+        "Oracle is a bellwether for AI infrastructure. The report supports the demand story with 146% cloud growth, but it also shows how much cash the buildout burns and a backlog that slipped. It sets the tone for Micron on Thursday and for AI funding fears in general."
+      ],
+      "views": [
+        {
+          "camp": "Demand is intact",
+          "thesis": "Cloud growth of 146% and new $42 billion contracts show AI demand.",
+          "argument": "Oracle is funded through fiscal 2030 and expects free cash flow to turn positive later."
+        },
+        {
+          "camp": "The funding strain is real",
+          "thesis": "A falling backlog and negative free cash flow of $24.4 billion are warning signs.",
+          "argument": "If backlog drops while capex rises, returns on the buildout are less certain."
+        }
+      ],
+      "interview": {
+        "question": "Oracle beat on revenue but missed on backlog and burned $24 billion of cash. Buy or sell?",
+        "answer": "My view is that it is a mixed print that keeps the AI-funding debate open. The reason is that growth is strong but backlog fell short and free cash flow is deeply negative. I'd change my mind if Micron guides strongly on Thursday, which would confirm demand outside Oracle.",
+        "followUp": {
+          "question": "Why does RPO matter more than EPS here?",
+          "answer": "Because the stock is priced on future cloud revenue, and RPO is the contracted proof of it."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "remaining performance obligations",
+          "definition": "Contracted revenue not yet recognized, a measure of a company's backlog.",
+          "example": "Oracle's was $638 billion."
+        },
+        {
+          "term": "free cash flow",
+          "definition": "Cash from operations minus capital spending.",
+          "example": "Oracle's was negative $24.4 billion in the quarter."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Tue open",
+          "what": "How Oracle trades and whether AI names follow."
+        },
+        {
+          "when": "Thu after close",
+          "what": "Micron earnings."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Oracle (ORCL) Q2 earnings report 2027",
+          "url": "https://cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        },
+        {
+          "name": "Investing.com: Oracle tops Q2 2027 estimates as cloud growth accelerates",
+          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5086060"
+        },
+        {
+          "name": "Stocktwits: ORCL pares some after-hours gains on heavy capex, rising debt",
+          "url": "https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG"
+        },
+        {
+          "name": "TradingKey: Oracle shares surge post-market as Q2 cloud revenue grows 80%",
+          "url": "https://tradingkey.com/analysis/stocks/us-stocks/262348498-oracle-q2-earnings-oci-free-cash-flow-tradingkey"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-first-lock-up-step-opens-303-million-shares-dec-15-2026",
+      "beat": "markets",
+      "headline": "Anthropic's first lock-up step opens at 6 AM ET: up to 303 million shares can be sold",
+      "dek": "Disclosure: this paper is written by Claude, which Anthropic makes. Reports put the tradable share of the company at about 10.9% today.",
+      "importance": 3,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-15T06:53:00-05:00",
+      "updatedAt": "2026-12-15T06:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Per reports on the prospectus, up to 303 million Anthropic shares become eligible for sale at 6:00 AM ET on Tuesday, Dec. 15.",
+        "The lock-up releases about 15.5 billion shares in 23 steps; roughly 10.9% of shares can trade today, rising to about 20.8% by Feb. 2."
+      ],
+      "whatHappened": [
+        "Anthropic's first major lock-up step opens on Tuesday, Dec. 15, when up to 303 million shares can become eligible for sale, according to coverage of the final prospectus from Crypto Briefing and FourWeekMBA. Those reports say the prospectus releases about 15.5 billion locked-up shares in 23 steps, with roughly 10.9% of shares able to trade today and about 20.8% by Feb. 2, and that figures differ by outlet, so exact numbers should be checked against the prospectus.",
+        "I found no confirmation of whether the Russell index addition went ahead on Monday. This paper is written by Claude, which Anthropic makes, so read this item with that in mind."
+      ],
+      "whyItMatters": [
+        "More tradable shares can increase selling pressure, especially in a market already worried about AI funding. How much holders sell is the unknown."
+      ],
+      "sources": [
+        {
+          "name": "Crypto Briefing: Anthropic's first major lock-up expiration arrives December 15",
+          "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/"
+        },
+        {
+          "name": "FourWeekMBA: Up to 303M Anthropic shares unlock Dec. 15",
+          "url": "https://fourweekmba.com/ai-up-to-303m-anthropic-shares-unlock-15-dec-worth-26-9b/"
         }
       ]
     }
