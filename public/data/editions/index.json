@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-16-am",
+      "number": 112,
+      "editionType": "am",
+      "publishedAt": "2026-12-16T06:53:00-05:00",
+      "lead": "Futures rebound as chip stocks rally ahead of retail sales, with oil near four-month lows on surplus worries",
+      "stories": 5
+    },
+    {
       "id": "2026-12-15-pm",
       "number": 111,
       "editionType": "pm",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-11-23T06:53:00-05:00",
       "lead": "US stock futures bounce after the AI rout as Asia braces for losses and Japan sits out a holiday",
       "stories": 5
-    },
-    {
-      "id": "2026-11-22-weekend",
-      "number": 72,
-      "editionType": "weekend",
-      "publishedAt": "2026-11-22T11:53:00-05:00",
-      "lead": "Wall Street heads into a holiday-shortened week with volatility surging after its worst week in 18 months",
-      "stories": 4
     }
   ]
 }

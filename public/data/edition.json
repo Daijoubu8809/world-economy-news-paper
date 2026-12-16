@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-15-pm",
-  "number": 111,
-  "editionType": "pm",
-  "publishedAt": "2026-12-15T16:53:00-05:00",
-  "checkedAt": "2026-12-15T16:53:00-05:00",
-  "nextRunAt": "2026-12-16T06:52:00-05:00",
-  "lead": "dow-erases-2026-gains-drops-786-sp-6893-oracle-jumps-dec-15-2026",
+  "id": "2026-12-16-am",
+  "number": 112,
+  "editionType": "am",
+  "publishedAt": "2026-12-16T06:53:00-05:00",
+  "checkedAt": "2026-12-16T06:53:00-05:00",
+  "nextRunAt": "2026-12-16T16:52:00-05:00",
+  "lead": "futures-rebound-chips-rally-before-retail-sales-oil-low-dec-16-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** Dow -1.62% to 47,713.51, S&P 500 -1.30% to 6,893.46, Nasdaq -0.87% to 23,106.43.",
-      "**Year to date:** the Dow and Nasdaq are now negative for 2026; the S&P 500 is up about 0.7%.",
-      "**Oracle:** rose about 9.9% but could not lift the market; all 11 sectors fell.",
-      "**Thursday:** Lutnick on export controls and Micron's earnings."
+      "**Futures:** up about 0.4% to 1% before the open; chip stocks lead.",
+      "**PPI:** November producer prices -0.1% on the month, +0.4% excluding food, energy and trade, per one report.",
+      "**Retail sales:** due 8:30 AM ET; consensus near 0.0%, core -0.1%.",
+      "**Oil:** near four-month lows on surplus worries; Brent around $84 in one report."
     ],
-    "mood": "Even a big catch could not keep the ship level: the swell is the Fed."
+    "mood": "A glimmer after two rough days: the fleet checks the horizon before the next squall."
   },
   "tape": {
     "asOf": "Tue close",
@@ -44,58 +44,53 @@
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Tuesday's early rally faded: the Dow fell 786 points and is negative for 2026.",
+      "line": "Futures rebound after Tuesday's drop; the open is the test.",
       "changed": true,
-      "storyId": "dow-erases-2026-gains-drops-786-sp-6893-oracle-jumps-dec-15-2026"
+      "storyId": "futures-rebound-chips-rally-before-retail-sales-oil-low-dec-16-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "Fed-hike fears and hot PPI expectations were cited; I could not verify the data.",
+      "line": "Core PPI +0.4% (one report) keeps hike worries alive; retail sales at 8:30.",
+      "changed": true
+    },
+    {
+      "id": "opec-2027",
+      "title": "OPEC+ and oil",
+      "line": "Oil near four-month lows on surplus worries; Brent around $84 in one report.",
       "changed": true
     },
     {
       "id": "ai-funding",
       "title": "AI spending and funding",
-      "line": "Oracle rose about 9.9% on results, but the market fell anyway.",
-      "changed": true
+      "line": "No change: Oracle's cash burn and Micron on Thursday are the tests.",
+      "changed": false
     },
     {
       "id": "anthropic-ipo",
       "title": "Anthropic's IPO",
-      "line": "The lock-up step opened; I found no report on how shares traded.",
-      "changed": false
+      "line": "Shares were reported lower before the lock-up; Nasdaq-100 entry Dec. 21.",
+      "changed": true
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: Nvidia fell Tuesday; Lutnick testifies Thursday.",
+      "line": "No change: Lutnick testifies Thursday.",
       "changed": false
     }
   ],
   "feature": {
-    "kind": "explainer",
-    "date": "2026-12-15",
-    "title": "Backlog and cash: how to read an AI infrastructure earnings report",
+    "kind": "debate",
+    "date": "2026-12-16",
+    "title": "Debate: buy the chip bounce or wait for Micron?",
     "body": [
-      "Oracle's report shows two numbers that tell different stories. One is remaining performance obligations, or RPO. The other is free cash flow.",
-      "RPO is the contracted revenue a company has not yet recognized. It is the backlog. A big RPO means customers have committed to spend, which is why investors prize it for cloud and AI companies. When RPO falls from one quarter to the next, even with a revenue beat, it raises questions about how fast new commitments are coming in.",
-      "Free cash flow is the cash a company generates after paying for its equipment and buildings. For an AI infrastructure builder, capital spending is huge because it is buying chips and constructing data centers before customers pay, so free cash flow can be sharply negative while the business is growing.",
-      "The desk question is whether the spending will earn a return. The test is the ratio of backlog and revenue growth to the cash burned, and how the buildout is funded, with debt, equity or cash. A company that is funded for years can ride out negative cash flow; one that is not may face pressure if its stock or credit weakens."
+      "Setup: the S&P 500 closed Tuesday at 6,893.46 after two big drops, and chip stocks are rallying in premarket. Micron reports Thursday, so is the bounce a buy or a trap?",
+      "The case to buy: oil is near four-month lows, which eases inflation worries, and Oracle's cloud growth of 146% shows AI demand is real. After a drawdown of several percent, buyers often show up, and a leadership group bouncing first is a good sign.",
+      "The case to wait: the last two bounces faded within hours, core producer prices rose 0.4% on one report, and the Fed has signaled more hikes. Micron's guide is a binary event for the memory trade, so buying before it is a bet on the result.",
+      "How a desk would trade it: size down before a binary event, decide in advance what a good or bad Micron print does to the view, and use the first hour of trading to see whether the bounce has volume. The debate is less about direction than about what evidence would change your mind."
     ]
   },
-  "numberOfDay": {
-    "value": "-0.7%",
-    "label": "The Dow's change year to date after Tuesday's close of 47,713.51 versus 48,063.29 at the end of 2025",
-    "why": "The Dow erased its 2026 gain; the Nasdaq also turned negative."
-  },
   "calendar": [
-    {
-      "date": "2026-12-15",
-      "time": "All day",
-      "label": "Anthropic partial lock-up release",
-      "why": "Up to 303 million shares eligible, per Investing.com."
-    },
     {
       "date": "2026-12-17",
       "time": "All day",
@@ -116,90 +111,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "futures-edge-up-oil-rebounds-gulf-attacks-oracle-earnings-dec-14-2026",
-      "beat": "energy",
-      "headline": "Oil rebounds on Gulf attacks as US futures edge up ahead of Oracle's earnings; Trump hints at renewed Iran offensive",
-      "dek": "Brent was up roughly 0.7% to 1.3% near $85.5 in early trading after last week's fall. The Trump comment comes from one outlet's headline.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-14T06:53:00-05:00",
-      "updatedAt": "2026-12-14T06:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Per Reuters, Dow futures were up about **0.3%** and S&P 500 futures **0.2%** while Nasdaq futures slipped about 0.1% at 5:30 AM ET.",
-        "Brent rose in early trading, up 0.7% per Reuters and about 1.3% to roughly $85.55 per another source, after attacks in the Gulf.",
-        "Oracle reports after the close, expected at about $1.89 per share on roughly $21.3 billion in revenue; I could not confirm what Trump said on Iran."
-      ],
-      "whatHappened": [
-        "U.S. [[futures]] pointed to a flat to slightly higher open on Monday as chip and AI stocks steadied after last week's sell-off, in which the Dow fell 3.5%, the S&P 500 3.2% and the Nasdaq 2.5%. Reuters had Dow E-minis up 0.29%, S&P 500 E-minis up 0.19% and Nasdaq-100 E-minis down 0.08% at 5:30 AM ET. Oracle was up about 3% premarket per Benzinga ahead of its results after the close. Asian markets were mixed: South Korea's main index rose 1.9% and MSCI's Asia-Pacific ex-Japan index firmed 0.5%, per Reuters, while another item had a deeper drop, so I treat the Asia picture as unclear. European futures were up about 0.1%.",
-        "Oil rebounded after attacks in the Gulf, according to XTB's morning wrap, with Brent up about 0.7% in one report and about 1.3% to $85.55 in another. A Benzinga headline says Trump hinted at a renewed U.S. offensive against Iran; I did not find the underlying statement. Brent fell about 7.5% last week, per a secondary wrap, so Monday's move is a partial rebound. I could not verify yields, the dollar or after-hours moves."
-      ],
-      "background": [
-        "Gulf attacks matter because a large share of the world's oil moves through the region. Even a threat can lift prices, since traders add a premium for possible supply disruption.",
-        "Oil feeds inflation and rates, which is why a rebound after last week's plunge matters for stocks: it removes one of the offsets that helped Friday's bounce."
-      ],
-      "whyItMatters": [
-        "Last week's relief in oil helped equities. A reversal would put the Fed's inflation concern back in front of the market just as Oracle and Micron test the AI trade."
-      ],
-      "views": [
-        {
-          "camp": "A bounce, not a trend",
-          "thesis": "Oil is only recovering part of last week's drop.",
-          "argument": "Brent near $85 is well below recent levels, so the rebound alone is small."
-        },
-        {
-          "camp": "Risk premium returns",
-          "thesis": "Attacks and Iran rhetoric can push oil much higher.",
-          "argument": "Previous Gulf flare-ups pushed Brent above $100, and a renewed offensive would add to that."
-        }
-      ],
-      "interview": {
-        "question": "Oil is up on Gulf attacks, stocks are flat and Oracle reports tonight. How do you position?",
-        "answer": "My view is that I would keep size small and treat oil as the swing factor. The reason is that a sustained rise would revive hike fears while the market is still fragile after last week. I'd change my mind if Brent falls back below the recent range and Oracle confirms AI demand.",
-        "followUp": {
-          "question": "Why watch Oracle in this context?",
-          "answer": "Because it is the first test of AI infrastructure spending after the sell-off, and a weak report would hit the group again."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "futures",
-          "definition": "Contracts on an index that trade nearly around the clock and show where stocks are expected to open.",
-          "example": "S&P futures up 0.2% at 5:30 AM point to a slightly higher open."
-        },
-        {
-          "term": "risk premium",
-          "definition": "The extra price traders add to an asset for the chance of a shock.",
-          "example": "A Gulf attack adds a premium to oil prices."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon after close",
-          "what": "Oracle earnings."
-        },
-        {
-          "when": "Tue",
-          "what": "Anthropic's partial lock-up release; flash PMIs this week."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters via Investing.com: Asia stocks bounce, eyes on central banks and Nvidia",
-          "url": "https://www.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159"
-        },
-        {
-          "name": "XTB: Morning wrap, oil rebounds after attacks in the Gulf",
-          "url": "https://www.xtb.com/int/market-analysis/news-and-research/morning-wrap-oil-rebounds-after-attacks-in-the-gulf-stocks-recover-ahead-of-oracle-s-earnings"
-        },
-        {
-          "name": "Benzinga: Dow and S&P futures rise as Trump hints at renewed US offensive against Iran",
-          "url": "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
-        }
-      ]
-    },
     {
       "id": "stocks-slide-sp-500-below-7000-dow-drops-494-oracle-jitters-dec-14-2026",
       "beat": "markets",
@@ -524,6 +435,90 @@
         {
           "name": "Vista Partners: Stock market today, Dec. 15, 2026",
           "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
+        }
+      ]
+    },
+    {
+      "id": "futures-rebound-chips-rally-before-retail-sales-oil-low-dec-16-2026",
+      "beat": "markets",
+      "headline": "Futures rebound as chip stocks rally ahead of retail sales, with oil near four-month lows on surplus worries",
+      "dek": "Gains range from about 0.4% to 1% depending on the report. Producer prices were reported down 0.1% on the month but up 0.4% excluding food, energy and trade.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-16T06:53:00-05:00",
+      "updatedAt": "2026-12-16T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Premarket futures were up: one report had Nasdaq-100 **+1.06%**, S&P 500 **+0.7%** and Dow **+0.29%** at 5:30 AM ET; another had gains of about 0.4%.",
+        "Retail sales were due at 8:30 AM ET, with consensus near 0.0% and core around -0.1%.",
+        "Oil was reported near four-month lows; one source had Brent up 0.85% at $83.88. I could not verify the retail sales result or yields."
+      ],
+      "whatHappened": [
+        "U.S. [[futures]] pointed higher on Wednesday as chip stocks rallied after Tuesday's sell-off, in which the Dow fell 786 points. TipRanks had Nasdaq-100 futures up 1.06%, S&P 500 futures up 0.7% and Dow futures up 0.29% at 5:30 AM ET, while another outlet put the gains at about 0.4% for each, so the figures differ by time. Around Prague's headline says the rebound comes with Trump-Xi talks looming; I could not confirm any details.",
+        "Tuesday's November producer-price report was reported at -0.1% from October, and up 0.4% excluding food, energy and trade services. November retail sales were due at 8:30 AM ET, with consensus near 0.0% for the headline and -0.1% for core, after 0.2% and 0.6% in October. Oil was mixed: one source had Brent up 0.85% at $83.88 and WTI at $76.61, while another said oil fell to four-month lows on global-surplus worries. I found no yields or Asia and Europe closes."
+      ],
+      "background": [
+        "Futures trade almost around the clock, so they show where traders expect stocks to open. A rebound after a sell-off often reflects short covering, which does not necessarily signal a low.",
+        "Producer prices measure what businesses pay for goods and services. A core figure up 0.4% while headline fell shows that energy declines hid firmer underlying costs, the same split seen in consumer prices."
+      ],
+      "whyItMatters": [
+        "The bounce arrives ahead of data that can move rate expectations. A weak retail report would add to growth fears but could cool hike talk, while a strong one would do the reverse. Either way, Thursday's Micron and Lutnick events are next."
+      ],
+      "views": [
+        {
+          "camp": "Relief rally",
+          "thesis": "Oversold stocks bounce as oil falls and chips recover.",
+          "argument": "Oil near four-month lows eases inflation worries, and chips leading is positive for the AI trade."
+        },
+        {
+          "camp": "Another failed bounce",
+          "thesis": "The last two bounces faded within hours.",
+          "argument": "Firm core PPI and Fed-hike risk limit upside, and rallies have been sold."
+        }
+      ],
+      "interview": {
+        "question": "Futures are up about 0.7% after a 1.3% drop, with retail sales at 8:30. How do you trade the open?",
+        "answer": "My view is to wait for the data and the first hour. The reason is that the last two bounces reversed, and retail sales can move rates quickly. I'd change my mind if the bounce holds through the first hour on rising volume.",
+        "followUp": {
+          "question": "What does a weak retail sales number do?",
+          "answer": "It raises growth fears and may lower hike odds, which can lift bonds, but it can also hit cyclical stocks, so the net effect depends on the mix."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "futures",
+          "definition": "Contracts on an index that trade nearly around the clock and show where stocks are expected to open.",
+          "example": "S&P futures up 0.7% at 5:30 AM point to a higher open."
+        },
+        {
+          "term": "short covering",
+          "definition": "Buying back shares that were sold short, which can lift prices quickly after a decline.",
+          "example": "A bounce after a sell-off is often partly short covering."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed 8:30 AM ET",
+          "what": "November retail sales."
+        },
+        {
+          "when": "Thu",
+          "what": "Lutnick on export controls; Micron after the close."
+        }
+      ],
+      "sources": [
+        {
+          "name": "TipRanks: Stock market today, Dec. 16, futures rise as chip stocks rally ahead of retail sales",
+          "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+        },
+        {
+          "name": "Around Prague: Stock futures rebound after Monday's sell-off as PPI data and Trump-Xi talks loom",
+          "url": "https://aroundprague.cz/en/news/us/stock-futures-rebound-after-monday-s-sell-off-as-ppi-data-and-trump-xi-talks"
+        },
+        {
+          "name": "Admiral Markets: US PPI and retail sales preview, Dec. 15-16, 2026",
+          "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-ppi-and-retail-sales-preview-15-16-december-2026"
         }
       ]
     }
