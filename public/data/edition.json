@@ -1,42 +1,42 @@
 {
   "version": 2,
-  "id": "2026-12-16-am",
-  "number": 112,
-  "editionType": "am",
-  "publishedAt": "2026-12-16T06:53:00-05:00",
-  "checkedAt": "2026-12-16T06:53:00-05:00",
-  "nextRunAt": "2026-12-16T16:52:00-05:00",
-  "lead": "futures-rebound-chips-rally-before-retail-sales-oil-low-dec-16-2026",
+  "id": "2026-12-16-pm",
+  "number": 113,
+  "editionType": "pm",
+  "publishedAt": "2026-12-16T16:53:00-05:00",
+  "checkedAt": "2026-12-16T16:53:00-05:00",
+  "nextRunAt": "2026-12-17T06:52:00-05:00",
+  "lead": "stocks-rebound-nasdaq-1-48-chips-lead-dow-snaps-slide-dec-16-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Futures:** up about 0.4% to 1% before the open; chip stocks lead.",
-      "**PPI:** November producer prices -0.1% on the month, +0.4% excluding food, energy and trade, per one report.",
-      "**Retail sales:** due 8:30 AM ET; consensus near 0.0%, core -0.1%.",
-      "**Oil:** near four-month lows on surplus worries; Brent around $84 in one report."
+      "**Close:** Nasdaq +1.48% to 23,448.50, S&P 500 +1.17% to 6,974.08, Dow +0.43% to 47,916.42.",
+      "**Chips:** Nvidia and Micron led; CNBC says the Dow snapped a five-day slide.",
+      "**Retail sales:** barely rose; +0.7% excluding autos and gas, per Bloomberg.",
+      "**Thursday:** Micron earnings and Lutnick's testimony."
     ],
-    "mood": "A glimmer after two rough days: the fleet checks the horizon before the next squall."
+    "mood": "A glimmer of calm: the fleet bobs back up before the next swell."
   },
   "tape": {
-    "asOf": "Tue close",
+    "asOf": "Wed close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "6,893.46",
-        "change": "-1.30%",
-        "direction": "down"
+        "value": "6,974.08",
+        "change": "+1.17%",
+        "direction": "up"
       },
       {
         "label": "Nasdaq",
-        "value": "23,106.43",
-        "change": "-0.87%",
-        "direction": "down"
+        "value": "23,448.50",
+        "change": "+1.48%",
+        "direction": "up"
       },
       {
         "label": "Dow",
-        "value": "47,713.51",
-        "change": "-1.62%",
-        "direction": "down"
+        "value": "47,916.42",
+        "change": "+0.43%",
+        "direction": "up"
       }
     ]
   },
@@ -44,38 +44,32 @@
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Futures rebound after Tuesday's drop; the open is the test.",
+      "line": "Wednesday's rebound: the S&P 500 at 6,974.08; the Dow snapped a five-day slide.",
       "changed": true,
-      "storyId": "futures-rebound-chips-rally-before-retail-sales-oil-low-dec-16-2026"
+      "storyId": "stocks-rebound-nasdaq-1-48-chips-lead-dow-snaps-slide-dec-16-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "Core PPI +0.4% (one report) keeps hike worries alive; retail sales at 8:30.",
-      "changed": true
-    },
-    {
-      "id": "opec-2027",
-      "title": "OPEC+ and oil",
-      "line": "Oil near four-month lows on surplus worries; Brent around $84 in one report.",
+      "line": "Retail sales barely rose; +0.7% excluding autos and gas; the hike path is unchanged.",
       "changed": true
     },
     {
       "id": "ai-funding",
       "title": "AI spending and funding",
-      "line": "No change: Oracle's cash burn and Micron on Thursday are the tests.",
-      "changed": false
+      "line": "Nvidia and Micron led the rebound; Micron reports Thursday.",
+      "changed": true
     },
     {
       "id": "anthropic-ipo",
       "title": "Anthropic's IPO",
-      "line": "Shares were reported lower before the lock-up; Nasdaq-100 entry Dec. 21.",
-      "changed": true
+      "line": "No change: Nasdaq-100 entry Dec. 21; I found no report of Tuesday's trading.",
+      "changed": false
     },
     {
-      "id": "nvidia-rating",
-      "title": "Nvidia's governance questions",
-      "line": "No change: Lutnick testifies Thursday.",
+      "id": "opec-2027",
+      "title": "OPEC+ and oil",
+      "line": "No change: oil near four-month lows on surplus worries.",
       "changed": false
     }
   ],
@@ -89,6 +83,11 @@
       "The case to wait: the last two bounces faded within hours, core producer prices rose 0.4% on one report, and the Fed has signaled more hikes. Micron's guide is a binary event for the memory trade, so buying before it is a bet on the result.",
       "How a desk would trade it: size down before a binary event, decide in advance what a good or bad Micron print does to the view, and use the first hour of trading to see whether the bounce has volume. The debate is less about direction than about what evidence would change your mind."
     ]
+  },
+  "numberOfDay": {
+    "value": "342",
+    "label": "Points the Nasdaq gained on Wednesday, its best day in the recent run",
+    "why": "A 1.48% jump led by chips after two sell-offs."
   },
   "calendar": [
     {
@@ -111,107 +110,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "stocks-slide-sp-500-below-7000-dow-drops-494-oracle-jitters-dec-14-2026",
-      "beat": "markets",
-      "headline": "Stocks slide again: S&P 500 closes below 7,000 at 6,984.58 and the Dow drops 494 points as an early bounce fades",
-      "dek": "AI-funding fears, worries about the Fed's hikes and jitters before Oracle's earnings were blamed. The VIX was reported at 24.61.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-14T16:53:00-05:00",
-      "updatedAt": "2026-12-14T16:53:00-05:00",
-      "readMinutes": 2,
-      "tldr": [
-        "Closes per Around Prague, CNBC and Yahoo Finance coverage: S&P 500 **6,984.58 (-1.15%)**, Dow **48,499.55 (-1.01%, -494.33)**, Nasdaq **23,308.75 (-1.18%)**.",
-        "The Russell 2000 fell 0.97% to 2,620.58 and the VIX was reported at 24.61; an early-session bounce reversed.",
-        "Oracle reported after the close; I could not find its results or the after-hours move."
-      ],
-      "whatHappened": [
-        "U.S. stocks fell on Monday, extending last week's losses and reversing an early bounce. The S&P 500 fell 1.15% to 6,984.58, its first close below 7,000 in the period I have tracked, the Dow dropped 494.33 points, or 1.01%, to 48,499.55 and the Nasdaq Composite fell 1.18% to 23,308.75, according to Around Prague's recap, with CNBC and Yahoo Finance live coverage describing the same decline. The figures fit Friday's closes. The Russell 2000 fell 0.97% to 2,620.58 and the VIX was reported at 24.61.",
-        "Coverage cited AI funding fears, worries about further Fed hikes and nerves ahead of Oracle's results, which were due after the close. Tech and banks were weak, per CNBC's headline. Compared with last Friday's close of 7,297.07, the S&P 500 is down about 4.3% over the past week and a day. I did not find Oracle's results or share move, a yield or oil close, or confirmation that Anthropic's Russell addition went ahead."
-      ],
-      "background": [
-        "A failed bounce is a bearish signal on trading desks: buyers showed up early, then sellers took control into the close. It suggests demand is thinner than the early move implied.",
-        "A VIX in the mid-20s means options traders are paying for protection, but it is still below the levels seen in major sell-offs. It is a measure of nerves, not panic."
-      ],
-      "whyItMatters": [
-        "The market has lost the Friday bounce and is testing lower levels with the AI group's key report, Oracle, pending. Each failed rally makes the next catalyst, Micron and Lutnick's testimony later this week, more important."
-      ],
-      "marketReaction": [
-        {
-          "asset": "S&P 500",
-          "move": "-1.15%",
-          "direction": "down"
-        },
-        {
-          "asset": "Dow",
-          "move": "-1.01%",
-          "direction": "down"
-        },
-        {
-          "asset": "Nasdaq",
-          "move": "-1.18%",
-          "direction": "down"
-        }
-      ],
-      "views": [
-        {
-          "camp": "A grind lower",
-          "thesis": "The pattern of failed bounces points to more downside.",
-          "argument": "AI funding costs and a hawkish Fed are structural headwinds, not one-day events."
-        },
-        {
-          "camp": "Washout setup",
-          "thesis": "A VIX near 25 and a 10% drawdown often marks a low.",
-          "argument": "If Oracle and Micron confirm AI demand, stocks can rally from oversold levels."
-        }
-      ],
-      "interview": {
-        "question": "The S&P 500 broke below 7,000 and reversed an early bounce. What do you do?",
-        "answer": "My view is to wait for confirmation before buying. The reason is that an early bounce that fails shows sellers are in control, and Oracle is a binary event overnight. I'd change my mind if Oracle's results lift the group and the market holds the lows at tomorrow's open.",
-        "followUp": {
-          "question": "Why does Oracle matter this much?",
-          "answer": "Because it reports on AI infrastructure backlog, which shows whether the AI spending that supports the whole group is intact."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "failed bounce",
-          "definition": "An early rally that fades and ends the day lower, signalling weak buying demand.",
-          "example": "Monday's early gains reversed into a 1.15% drop."
-        },
-        {
-          "term": "VIX",
-          "definition": "An index of expected 30-day volatility in the S&P 500, derived from options prices.",
-          "example": "A reading of 24.61 means traders are paying for protection."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon after close",
-          "what": "Oracle's results and guidance."
-        },
-        {
-          "when": "Tue",
-          "what": "Anthropic's partial lock-up release; flash PMIs this week."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Around Prague: Why the stock market fell today, Dow drops 494 points, S&P 500 slides 1.15%",
-          "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-494-points-s-p-500-slides-1-15-as"
-        },
-        {
-          "name": "CNBC: Dow drops nearly 500 points as tech and bank stocks flounder",
-          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
-        }
-      ]
-    },
     {
       "id": "oracle-beats-rpo-misses-free-cash-flow-negative-24-billion-dec-14-2026",
       "beat": "markets",
@@ -439,86 +337,103 @@
       ]
     },
     {
-      "id": "futures-rebound-chips-rally-before-retail-sales-oil-low-dec-16-2026",
+      "id": "stocks-rebound-nasdaq-1-48-chips-lead-dow-snaps-slide-dec-16-2026",
       "beat": "markets",
-      "headline": "Futures rebound as chip stocks rally ahead of retail sales, with oil near four-month lows on surplus worries",
-      "dek": "Gains range from about 0.4% to 1% depending on the report. Producer prices were reported down 0.1% on the month but up 0.4% excluding food, energy and trade.",
+      "headline": "Stocks rebound as Nvidia and Micron lead chips higher: Nasdaq +1.48% to 23,448.50, S&P 500 +1.17%, Dow snaps a slide",
+      "dek": "November retail sales barely budged, with a gain of 0.7% excluding autos and gas. The S&P 500 is still up for 2026, barely.",
       "importance": 4,
       "depth": "full",
       "developing": false,
-      "publishedAt": "2026-12-16T06:53:00-05:00",
-      "updatedAt": "2026-12-16T06:53:00-05:00",
+      "publishedAt": "2026-12-16T16:53:00-05:00",
+      "updatedAt": "2026-12-16T16:53:00-05:00",
       "readMinutes": 3,
       "tldr": [
-        "Premarket futures were up: one report had Nasdaq-100 **+1.06%**, S&P 500 **+0.7%** and Dow **+0.29%** at 5:30 AM ET; another had gains of about 0.4%.",
-        "Retail sales were due at 8:30 AM ET, with consensus near 0.0% and core around -0.1%.",
-        "Oil was reported near four-month lows; one source had Brent up 0.85% at $83.88. I could not verify the retail sales result or yields."
+        "Closes per Kiplinger and others: S&P 500 **6,974.08 (+1.17%)**, Nasdaq **23,448.50 (+1.48%)**, Dow **47,916.42 (+0.43%, +202.91)**.",
+        "Nvidia and Micron led the chip rebound; CNBC says the Dow snapped a five-day slide and the S&P 500 clings to a 2026 gain.",
+        "Retail sales barely rose in November; excluding autos and gas they rose 0.7%, per Bloomberg, versus expectations of flat."
       ],
       "whatHappened": [
-        "U.S. [[futures]] pointed higher on Wednesday as chip stocks rallied after Tuesday's sell-off, in which the Dow fell 786 points. TipRanks had Nasdaq-100 futures up 1.06%, S&P 500 futures up 0.7% and Dow futures up 0.29% at 5:30 AM ET, while another outlet put the gains at about 0.4% for each, so the figures differ by time. Around Prague's headline says the rebound comes with Trump-Xi talks looming; I could not confirm any details.",
-        "Tuesday's November producer-price report was reported at -0.1% from October, and up 0.4% excluding food, energy and trade services. November retail sales were due at 8:30 AM ET, with consensus near 0.0% for the headline and -0.1% for core, after 0.2% and 0.6% in October. Oil was mixed: one source had Brent up 0.85% at $83.88 and WTI at $76.61, while another said oil fell to four-month lows on global-surplus worries. I found no yields or Asia and Europe closes."
+        "U.S. stocks rebounded on Wednesday after Tuesday's sell-off, led by chips. The S&P 500 gained 1.17% to 6,974.08, the Nasdaq Composite rose 1.48% to 23,448.50, up 342 points, and the Dow added 202.91 points, or 0.43%, to 47,916.42, according to Kiplinger's close report, with Yahoo Finance and CNBC live coverage matching. They fit Tuesday's closes. Yahoo's headline says Nvidia and Micron led the chip sector higher, and CNBC says the Dow snapped a five-day slide while the S&P 500 still clings to a gain for 2026.",
+        "The Census Bureau reported that retail sales barely budged in November, and Bloomberg said they rose 0.7% excluding autos and gas, against expectations of flat sales. A mixed result like that shows weak headline spending and firmer underlying demand, which leaves the Fed's hike path unchanged. I did not find yields, oil or Asia and Europe closes, or any after-hours earnings moves."
       ],
       "background": [
-        "Futures trade almost around the clock, so they show where traders expect stocks to open. A rebound after a sell-off often reflects short covering, which does not necessarily signal a low.",
-        "Producer prices measure what businesses pay for goods and services. A core figure up 0.4% while headline fell shows that energy declines hid firmer underlying costs, the same split seen in consumer prices."
+        "A rally led by chips after a sell-off is a sign that the AI group is where buyers return first. The pattern is also what makes the group fragile: when it falls, the Nasdaq falls hardest.",
+        "Retail sales excluding autos and gas strips out two volatile items. A 0.7% gain on that measure suggests that consumer demand held up even though the headline did not move, which is why the report does not clearly argue for or against Fed hikes."
       ],
       "whyItMatters": [
-        "The bounce arrives ahead of data that can move rate expectations. A weak retail report would add to growth fears but could cool hike talk, while a strong one would do the reverse. Either way, Thursday's Micron and Lutnick events are next."
+        "The market has now bounced after two drops, which keeps the question open: is Wednesday a low or a pause? Thursday brings Micron after the close and Lutnick's testimony, both direct reads on the AI and export-control stories."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Nasdaq",
+          "move": "+1.48%",
+          "direction": "up"
+        },
+        {
+          "asset": "S&P 500",
+          "move": "+1.17%",
+          "direction": "up"
+        },
+        {
+          "asset": "Dow",
+          "move": "+0.43%",
+          "direction": "up"
+        }
       ],
       "views": [
         {
-          "camp": "Relief rally",
-          "thesis": "Oversold stocks bounce as oil falls and chips recover.",
-          "argument": "Oil near four-month lows eases inflation worries, and chips leading is positive for the AI trade."
+          "camp": "A tradable low",
+          "thesis": "Chips are leading again and the S&P 500 held a 2026 gain.",
+          "argument": "Nvidia and Micron leading is what a recovery in the AI trade looks like."
         },
         {
-          "camp": "Another failed bounce",
-          "thesis": "The last two bounces faded within hours.",
-          "argument": "Firm core PPI and Fed-hike risk limit upside, and rallies have been sold."
+          "camp": "Another lower high",
+          "thesis": "The pattern of bounce and fade could repeat.",
+          "argument": "Mixed retail data does not change the Fed's path, and Micron and Lutnick are binary risks."
         }
       ],
       "interview": {
-        "question": "Futures are up about 0.7% after a 1.3% drop, with retail sales at 8:30. How do you trade the open?",
-        "answer": "My view is to wait for the data and the first hour. The reason is that the last two bounces reversed, and retail sales can move rates quickly. I'd change my mind if the bounce holds through the first hour on rising volume.",
+        "question": "The Nasdaq rose 1.5% led by Nvidia and Micron, with Micron reporting tomorrow. What do you do?",
+        "answer": "My view is that I would not add ahead of a binary event. The reason is that Micron's guidance can reverse the move in either direction and the bounce only recovers part of the drop. I'd change my mind if Micron guides above expectations and the market holds the gain.",
         "followUp": {
-          "question": "What does a weak retail sales number do?",
-          "answer": "It raises growth fears and may lower hike odds, which can lift bonds, but it can also hit cyclical stocks, so the net effect depends on the mix."
+          "question": "Why watch retail sales excluding autos and gas?",
+          "answer": "Because it shows underlying consumer demand without swings from car prices and fuel."
         }
       },
       "keyTerms": [
         {
-          "term": "futures",
-          "definition": "Contracts on an index that trade nearly around the clock and show where stocks are expected to open.",
-          "example": "S&P futures up 0.7% at 5:30 AM point to a higher open."
+          "term": "retail sales",
+          "definition": "A monthly measure of spending at retailers, closely watched as a gauge of consumer demand.",
+          "example": "November sales barely rose."
         },
         {
-          "term": "short covering",
-          "definition": "Buying back shares that were sold short, which can lift prices quickly after a decline.",
-          "example": "A bounce after a sell-off is often partly short covering."
+          "term": "binary event",
+          "definition": "An event with two sharply different outcomes, such as an earnings report that can send a stock much higher or lower.",
+          "example": "Micron's report on Thursday."
         }
       ],
       "watchNext": [
         {
-          "when": "Wed 8:30 AM ET",
-          "what": "November retail sales."
+          "when": "Thu",
+          "what": "Lutnick on export controls; Micron earnings after the close."
         },
         {
-          "when": "Thu",
-          "what": "Lutnick on export controls; Micron after the close."
+          "when": "Fri",
+          "what": "Triple witching, the quarterly options expiration."
         }
       ],
       "sources": [
         {
-          "name": "TipRanks: Stock market today, Dec. 16, futures rise as chip stocks rally ahead of retail sales",
-          "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+          "name": "Kiplinger: Nasdaq adds 342 points in tech relief rally",
+          "url": "https://kiplinger.com/investing/stocks/nasdaq-adds-342-points-in-tech-stock-relief-rally-stock-market-today"
         },
         {
-          "name": "Around Prague: Stock futures rebound after Monday's sell-off as PPI data and Trump-Xi talks loom",
-          "url": "https://aroundprague.cz/en/news/us/stock-futures-rebound-after-monday-s-sell-off-as-ppi-data-and-trump-xi-talks"
+          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
         },
         {
-          "name": "Admiral Markets: US PPI and retail sales preview, Dec. 15-16, 2026",
-          "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-ppi-and-retail-sales-preview-15-16-december-2026"
+          "name": "CNBC: Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain",
+          "url": "https://cnbc.com/2026/12/15/stock-market-today-live-updates.html"
         }
       ]
     }
