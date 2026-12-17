@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-16-pm",
-  "number": 113,
-  "editionType": "pm",
-  "publishedAt": "2026-12-16T16:53:00-05:00",
-  "checkedAt": "2026-12-16T16:53:00-05:00",
-  "nextRunAt": "2026-12-17T06:52:00-05:00",
-  "lead": "stocks-rebound-nasdaq-1-48-chips-lead-dow-snaps-slide-dec-16-2026",
+  "id": "2026-12-17-am",
+  "number": 114,
+  "editionType": "am",
+  "publishedAt": "2026-12-17T06:53:00-05:00",
+  "checkedAt": "2026-12-17T06:53:00-05:00",
+  "nextRunAt": "2026-12-17T16:52:00-05:00",
+  "lead": "futures-extend-chip-rally-lutnick-hearing-micron-tonight-jan-hike-80-dec-17-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** Nasdaq +1.48% to 23,448.50, S&P 500 +1.17% to 6,974.08, Dow +0.43% to 47,916.42.",
-      "**Chips:** Nvidia and Micron led; CNBC says the Dow snapped a five-day slide.",
-      "**Retail sales:** barely rose; +0.7% excluding autos and gas, per Bloomberg.",
-      "**Thursday:** Micron earnings and Lutnick's testimony."
+      "**Futures:** Dow +0.3%, S&P 500 +0.9%, Nasdaq-100 +1.4%; Micron +3.6% premarket.",
+      "**Lutnick:** Senate Banking hearing today on Nvidia chip exports to China.",
+      "**Micron:** reports after the close.",
+      "**Fed:** about 80% odds of a January hike, per CME FedWatch via one report."
     ],
-    "mood": "A glimmer of calm: the fleet bobs back up before the next swell."
+    "mood": "The wind is behind the chip fleet, but two big waves come ashore today."
   },
   "tape": {
     "asOf": "Wed close",
@@ -42,29 +42,30 @@
   },
   "storylines": [
     {
-      "id": "market-selloff",
-      "title": "The market selloff and rebound",
-      "line": "Wednesday's rebound: the S&P 500 at 6,974.08; the Dow snapped a five-day slide.",
+      "id": "nvidia-rating",
+      "title": "Nvidia's governance questions",
+      "line": "Lutnick faces the Senate Banking Committee today; a bipartisan letter reportedly seeks to revoke Nvidia's licenses.",
       "changed": true,
-      "storyId": "stocks-rebound-nasdaq-1-48-chips-lead-dow-snaps-slide-dec-16-2026"
+      "storyId": "lutnick-senate-banking-hearing-nvidia-export-controls-dec-17-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "Retail sales barely rose; +0.7% excluding autos and gas; the hike path is unchanged.",
+      "line": "About 80% odds of a January hike, per one report citing CME FedWatch.",
       "changed": true
     },
     {
       "id": "ai-funding",
       "title": "AI spending and funding",
-      "line": "Nvidia and Micron led the rebound; Micron reports Thursday.",
+      "line": "Micron reports tonight after a two-day chip rally.",
       "changed": true
     },
     {
-      "id": "anthropic-ipo",
-      "title": "Anthropic's IPO",
-      "line": "No change: Nasdaq-100 entry Dec. 21; I found no report of Tuesday's trading.",
-      "changed": false
+      "id": "market-selloff",
+      "title": "The market selloff and rebound",
+      "line": "Futures extend Wednesday's rebound ahead of two binary events.",
+      "changed": true,
+      "storyId": "futures-extend-chip-rally-lutnick-hearing-micron-tonight-jan-hike-80-dec-17-2026"
     },
     {
       "id": "opec-2027",
@@ -74,27 +75,33 @@
     }
   ],
   "feature": {
-    "kind": "debate",
-    "date": "2026-12-16",
-    "title": "Debate: buy the chip bounce or wait for Micron?",
+    "kind": "sector-spotlight",
+    "date": "2026-12-17",
+    "title": "Energy spotlight: why oil is stuck near four-month lows",
     "body": [
-      "Setup: the S&P 500 closed Tuesday at 6,893.46 after two big drops, and chip stocks are rallying in premarket. Micron reports Thursday, so is the bounce a buy or a trap?",
-      "The case to buy: oil is near four-month lows, which eases inflation worries, and Oracle's cloud growth of 146% shows AI demand is real. After a drawdown of several percent, buyers often show up, and a leadership group bouncing first is a good sign.",
-      "The case to wait: the last two bounces faded within hours, core producer prices rose 0.4% on one report, and the Fed has signaled more hikes. Micron's guide is a binary event for the memory trade, so buying before it is a bet on the result.",
-      "How a desk would trade it: size down before a binary event, decide in advance what a good or bad Micron print does to the view, and use the first hour of trading to see whether the bounce has volume. The debate is less about direction than about what evidence would change your mind."
+      "Oil has swung hard this month. Brent is reported near $84 to $85, after a fall of about 7.5% in one week, and one source says crude is near four-month lows on worries about a global surplus next year.",
+      "The supply backdrop is unusual. OPEC+ froze first-quarter 2027 targets and pushed its decision on production baselines to June, so the group has not moved to cut output. Meanwhile Gulf producers have been pumping below quota because of the war, which makes the actual supply picture harder to read.",
+      "The geopolitical side adds a risk premium that comes and goes. Attacks in the Gulf lifted prices on Monday, and a headline about renewed U.S. pressure on Iran can reverse a drop in hours.",
+      "For markets, oil matters mostly through inflation and rates. Lower oil helped the stock bounce on Friday and Wednesday, because it eases the pressure on the Fed. The desk question is whether the surplus story holds: watch inventories, OPEC+ headlines and Gulf shipping, not the daily noise."
     ]
   },
   "numberOfDay": {
-    "value": "342",
-    "label": "Points the Nasdaq gained on Wednesday, its best day in the recent run",
-    "why": "A 1.48% jump led by chips after two sell-offs."
+    "value": "80%",
+    "label": "The CME FedWatch probability of a 25-basis-point hike in January, as cited by one report",
+    "why": "The market still expects the Fed to keep hiking after December's move."
   },
   "calendar": [
     {
       "date": "2026-12-17",
-      "time": "All day",
-      "label": "Lutnick testifies on export controls; Micron earnings after the close",
-      "why": "Per week-ahead previews."
+      "time": "8:30 AM ET",
+      "label": "Jobless claims, import prices, Philadelphia Fed survey",
+      "why": "Per previews; prior claims 191,750."
+    },
+    {
+      "date": "2026-12-17",
+      "time": "Today",
+      "label": "Lutnick Senate Banking hearing; Micron earnings after the close",
+      "why": "Export controls and AI demand."
     },
     {
       "date": "2026-12-18",
@@ -110,127 +117,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "oracle-beats-rpo-misses-free-cash-flow-negative-24-billion-dec-14-2026",
-      "beat": "markets",
-      "headline": "Oracle beats on revenue and cloud growth, but backlog falls short and free cash flow is negative $24.4 billion",
-      "dek": "Shares rose modestly after hours, between about 0.6% and 4.5% depending on the report. The AI-funding question is now Oracle's numbers.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-15T06:53:00-05:00",
-      "updatedAt": "2026-12-15T06:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Oracle reported adjusted EPS of **$2.04** on **$22.09 billion** in revenue, versus about $1.89 and $21.32 billion expected; cloud infrastructure revenue rose **146%** to $10.0 billion.",
-        "Remaining performance obligations were **$638 billion**, down from $664 billion last quarter and below a consensus near $692 billion; free cash flow was **-$24.4 billion** on about $31 billion of capex.",
-        "Shares rose after hours, with sources ranging from about 0.6% to 4.5% and one briefly above 6%; part of the EPS beat is a $2.7 billion pre-tax gain."
-      ],
-      "whatHappened": [
-        "Oracle reported fiscal second-quarter 2027 results after the close on Monday. Adjusted earnings were $2.04 a share against about $1.89 expected, and revenue was $22.09 billion, up 38%, against about $21.32 billion expected, according to CNBC, Investing.com and TradingKey. Cloud infrastructure revenue grew 146% to $10.0 billion. One report says the EPS includes a $2.7 billion pre-tax gain on the sale of its Ampere stake.",
-        "The soft spots were the backlog and cash. [[Remaining performance obligations]] were $638 billion, down from $664 billion last quarter and below the roughly $692 billion consensus, even though Oracle cited $42 billion of new cloud infrastructure contracts. Capex was about $31 billion in the quarter and Oracle reaffirmed fiscal 2027 capex of $90 billion to $95 billion; free cash flow was negative $24.4 billion and the company expects it to stay negative through the second half of fiscal 2027. It said it completed $20 billion of equity and debt offerings and is funded through fiscal 2030. Citizens cut its price target to $205 on the RPO miss and capex surge. Oracle shares rose after hours, by amounts that differ by report."
-      ],
-      "background": [
-        "[[Remaining performance obligations]] (RPO) are contracted revenue that has not yet been recognized, a measure of backlog. A decline from one quarter to the next can matter even when revenue beats, because the backlog supports expectations for future growth.",
-        "Free cash flow is operating cash flow minus capital spending. Oracle is spending heavily to build data centers for AI customers, so its cash flow is deeply negative, which it funds with debt and equity. That is exactly the 'AI funding' worry the market has been trading."
-      ],
-      "whyItMatters": [
-        "Oracle is a bellwether for AI infrastructure. The report supports the demand story with 146% cloud growth, but it also shows how much cash the buildout burns and a backlog that slipped. It sets the tone for Micron on Thursday and for AI funding fears in general."
-      ],
-      "views": [
-        {
-          "camp": "Demand is intact",
-          "thesis": "Cloud growth of 146% and new $42 billion contracts show AI demand.",
-          "argument": "Oracle is funded through fiscal 2030 and expects free cash flow to turn positive later."
-        },
-        {
-          "camp": "The funding strain is real",
-          "thesis": "A falling backlog and negative free cash flow of $24.4 billion are warning signs.",
-          "argument": "If backlog drops while capex rises, returns on the buildout are less certain."
-        }
-      ],
-      "interview": {
-        "question": "Oracle beat on revenue but missed on backlog and burned $24 billion of cash. Buy or sell?",
-        "answer": "My view is that it is a mixed print that keeps the AI-funding debate open. The reason is that growth is strong but backlog fell short and free cash flow is deeply negative. I'd change my mind if Micron guides strongly on Thursday, which would confirm demand outside Oracle.",
-        "followUp": {
-          "question": "Why does RPO matter more than EPS here?",
-          "answer": "Because the stock is priced on future cloud revenue, and RPO is the contracted proof of it."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "remaining performance obligations",
-          "definition": "Contracted revenue not yet recognized, a measure of a company's backlog.",
-          "example": "Oracle's was $638 billion."
-        },
-        {
-          "term": "free cash flow",
-          "definition": "Cash from operations minus capital spending.",
-          "example": "Oracle's was negative $24.4 billion in the quarter."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Tue open",
-          "what": "How Oracle trades and whether AI names follow."
-        },
-        {
-          "when": "Thu after close",
-          "what": "Micron earnings."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Oracle (ORCL) Q2 earnings report 2027",
-          "url": "https://cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
-        },
-        {
-          "name": "Investing.com: Oracle tops Q2 2027 estimates as cloud growth accelerates",
-          "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5086060"
-        },
-        {
-          "name": "Stocktwits: ORCL pares some after-hours gains on heavy capex, rising debt",
-          "url": "https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG"
-        },
-        {
-          "name": "TradingKey: Oracle shares surge post-market as Q2 cloud revenue grows 80%",
-          "url": "https://tradingkey.com/analysis/stocks/us-stocks/262348498-oracle-q2-earnings-oci-free-cash-flow-tradingkey"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-first-lock-up-step-opens-303-million-shares-dec-15-2026",
-      "beat": "markets",
-      "headline": "Anthropic's first lock-up step opens at 6 AM ET: up to 303 million shares can be sold",
-      "dek": "Disclosure: this paper is written by Claude, which Anthropic makes. Reports put the tradable share of the company at about 10.9% today.",
-      "importance": 3,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-15T06:53:00-05:00",
-      "updatedAt": "2026-12-15T06:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "Per reports on the prospectus, up to 303 million Anthropic shares become eligible for sale at 6:00 AM ET on Tuesday, Dec. 15.",
-        "The lock-up releases about 15.5 billion shares in 23 steps; roughly 10.9% of shares can trade today, rising to about 20.8% by Feb. 2."
-      ],
-      "whatHappened": [
-        "Anthropic's first major lock-up step opens on Tuesday, Dec. 15, when up to 303 million shares can become eligible for sale, according to coverage of the final prospectus from Crypto Briefing and FourWeekMBA. Those reports say the prospectus releases about 15.5 billion locked-up shares in 23 steps, with roughly 10.9% of shares able to trade today and about 20.8% by Feb. 2, and that figures differ by outlet, so exact numbers should be checked against the prospectus.",
-        "I found no confirmation of whether the Russell index addition went ahead on Monday. This paper is written by Claude, which Anthropic makes, so read this item with that in mind."
-      ],
-      "whyItMatters": [
-        "More tradable shares can increase selling pressure, especially in a market already worried about AI funding. How much holders sell is the unknown."
-      ],
-      "sources": [
-        {
-          "name": "Crypto Briefing: Anthropic's first major lock-up expiration arrives December 15",
-          "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/"
-        },
-        {
-          "name": "FourWeekMBA: Up to 303M Anthropic shares unlock Dec. 15",
-          "url": "https://fourweekmba.com/ai-up-to-303m-anthropic-shares-unlock-15-dec-worth-26-9b/"
-        }
-      ]
-    },
     {
       "id": "dow-erases-2026-gains-drops-786-sp-6893-oracle-jumps-dec-15-2026",
       "beat": "markets",
@@ -434,6 +320,123 @@
         {
           "name": "CNBC: Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain",
           "url": "https://cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "id": "futures-extend-chip-rally-lutnick-hearing-micron-tonight-jan-hike-80-dec-17-2026",
+      "beat": "markets",
+      "headline": "Futures extend the chip rally before Lutnick's hearing and Micron's earnings; one report sees 80% odds of a January hike",
+      "dek": "Nasdaq-100 futures were up about 1.4% and Micron 3.6% premarket. The hike pricing comes from CME FedWatch as cited by one report.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-17T06:53:00-05:00",
+      "updatedAt": "2026-12-17T06:53:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "Per Reuters and others, premarket futures were up: Dow about **0.3%**, S&P 500 about **0.9%** and Nasdaq-100 about **1.4%**, with Micron up about 3.6%.",
+        "Commerce Secretary Lutnick faces a Senate Banking Committee hearing over Nvidia chip exports to China; Micron reports after the close.",
+        "CME FedWatch, as cited by one report, had about an **80%** chance of another 25-basis-point hike in January."
+      ],
+      "whatHappened": [
+        "U.S. [[futures]] rose on Thursday as chip stocks extended Wednesday's rally, according to Reuters and Yahoo Finance coverage. Dow futures were up about 0.3%, S&P 500 futures about 0.9% and Nasdaq-100 futures about 1.4%, with Micron up about 3.6% premarket ahead of its fiscal first-quarter results after the close. Weekly jobless claims, import prices and the Philadelphia Fed survey were due at 8:30 AM ET; the prior claims reading was 191,750.",
+        "Commerce Secretary Howard Lutnick was scheduled to face the Senate Banking Committee, with lawmakers scrutinizing how Commerce handled export controls on Nvidia's advanced chips. One report has traders pricing about an 80% chance of another quarter-point Fed hike in January, per CME FedWatch. I found no oil price or Asia and Europe closes. Reports on the central bank decisions this week were not available in my searches."
+      ],
+      "background": [
+        "Micron is one of the largest makers of memory chips, which AI servers need in large amounts. Its guidance is a direct read on AI demand, which is why the stock and the AI group move into its report.",
+        "Lutnick's hearing matters because Commerce writes the export rules that decide how much of Nvidia's advanced hardware can be sold to China. Lawmakers of both parties have pressed on it since Huang's testimony."
+      ],
+      "whyItMatters": [
+        "Two binary events land today: Lutnick on export policy and Micron on AI demand. A strong bounce into them raises the stakes, and Friday's triple witching adds volatility."
+      ],
+      "views": [
+        {
+          "camp": "Momentum builds",
+          "thesis": "Two up days and a chip rally point to a turn.",
+          "argument": "Futures are leading higher into Micron and oil near four-month lows eases inflation worries."
+        },
+        {
+          "camp": "Event risk is high",
+          "thesis": "A bounce into two binary events is fragile.",
+          "argument": "A tough Lutnick hearing or a soft Micron guide could reverse the gains, and a January hike is still likely."
+        }
+      ],
+      "interview": {
+        "question": "Futures are up 1.4% into Micron and Lutnick. Do you chase?",
+        "answer": "My view is that I would not chase into two binary events. The reason is that both can move the AI group sharply and futures gains are not yet confirmed by the cash market. I'd change my mind if the open holds and volume is strong through the first hour.",
+        "followUp": {
+          "question": "Why does the January hike pricing matter today?",
+          "answer": "Because it caps how much the market can pay for growth stocks: higher expected rates lower valuations."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "futures",
+          "definition": "Contracts on an index that trade nearly around the clock and show where stocks are expected to open.",
+          "example": "Nasdaq futures up 1.4% at 7 AM point to a higher open."
+        },
+        {
+          "term": "FedWatch",
+          "definition": "A CME tool that turns interest-rate futures prices into probabilities for Fed decisions.",
+          "example": "About an 80% chance of a January hike."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Thu 8:30 AM ET",
+          "what": "Jobless claims, import prices and the Philadelphia Fed survey."
+        },
+        {
+          "when": "Thu",
+          "what": "Lutnick's Senate hearing; Micron earnings after the close."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Investing.com: Wall St futures rise as chips extend rally; Micron results awaited",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
+        },
+        {
+          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron on deck",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        },
+        {
+          "name": "FXStreet: Dow Jones futures rise on AI optimism ahead of Micron earnings",
+          "url": "https://fxstreet.com/news/dow-jones-futures-rise-on-ai-optimism-ahead-of-micron-earnings-202612170846"
+        }
+      ]
+    },
+    {
+      "id": "lutnick-senate-banking-hearing-nvidia-export-controls-dec-17-2026",
+      "beat": "policy",
+      "headline": "Lutnick faces the Senate Banking Committee on Nvidia chip exports to China after a bipartisan push to revoke licenses",
+      "dek": "Lawmakers are scrutinizing how Commerce handled export controls. I could not find reporting on what he said.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-17T06:53:00-05:00",
+      "updatedAt": "2026-12-17T06:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Lutnick is due before the Senate Banking Committee today; reports say he asked for a public hearing after a planned appearance changed and Chairman Scott threatened a subpoena.",
+        "A bipartisan group of lawmakers reportedly wrote on Dec. 14 demanding Nvidia's China and Southeast Asia licenses be revoked or suspended."
+      ],
+      "whatHappened": [
+        "Commerce Secretary Howard Lutnick was scheduled to appear before the Senate Banking Committee on Thursday on export controls, with lawmakers focused on Commerce's oversight of Nvidia's advanced chips, its handling of the suspension of a key export rule for chips bound for China and a Singapore-based firm tied to Megaspeed. Reports say the format changed after Commerce first announced a closed-door interview and Lutnick then said he wanted a public hearing, following a subpoena threat from Chairman Tim Scott.",
+        "Lutnick has blamed Biden-era gaps for chip flows, arguing that the earlier framework focused on processing speed and ignored memory capacity. A bipartisan letter on Dec. 14 reportedly demanded that Nvidia's licenses for China and Southeast Asia be revoked or suspended. I found no coverage of the hearing itself."
+      ],
+      "whyItMatters": [
+        "Commerce decides what Nvidia can sell and to whom. A harder line from the committee could lead to tighter licenses, which would hit China revenue that Nvidia says is close to 10% of sales."
+      ],
+      "sources": [
+        {
+          "name": "Crypto Briefing: Lutnick faces bipartisan Senate questions over Nvidia chip exports",
+          "url": "https://cryptobriefing.com/lutnick-senate-nvidia-chip-exports-china/"
+        },
+        {
+          "name": "Business Today: Ahead of Senate testimony, Lutnick blames Biden-era memory loopholes",
+          "url": "https://businesstoday.in/world/story/ahead-of-senate-testimony-us-commerce-chief-howard-lutnick-blames-biden-era-memory-loopholes-for-chinese-ai-chip-gains-572257-2026-12-10"
         }
       ]
     }

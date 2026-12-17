@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-17-am",
+      "number": 114,
+      "editionType": "am",
+      "publishedAt": "2026-12-17T06:53:00-05:00",
+      "lead": "Futures extend the chip rally before Lutnick's hearing and Micron's earnings; one report sees 80% odds of a January hike",
+      "stories": 4
+    },
+    {
       "id": "2026-12-16-pm",
       "number": 113,
       "editionType": "pm",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-11-24T06:53:00-05:00",
       "lead": "Asian stocks rally on Huang's Nvidia return while US futures slip as Nvidia gives back part of its jump",
       "stories": 6
-    },
-    {
-      "id": "2026-11-23-pm",
-      "number": 74,
-      "editionType": "pm",
-      "publishedAt": "2026-11-23T16:53:00-05:00",
-      "lead": "Nvidia reinstates Huang as CEO and the stock surges 31%; Nasdaq jumps 6.5% and the Dow gains 1,448 points",
-      "stories": 5
     }
   ]
 }
