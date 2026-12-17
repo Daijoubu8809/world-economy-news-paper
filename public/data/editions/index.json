@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-17-pm",
+      "number": 115,
+      "editionType": "pm",
+      "publishedAt": "2026-12-17T16:53:00-05:00",
+      "lead": "Stocks surge as Nvidia leads a chip rally, with the Nasdaq up about 4% late in the day; final closes unconfirmed",
+      "stories": 3
+    },
+    {
       "id": "2026-12-17-am",
       "number": 114,
       "editionType": "am",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-11-24T16:53:00-05:00",
       "lead": "Dow tops 50,000 as chip stocks tumble and the Nasdaq falls 1.5%, partly reversing Monday's Nvidia-led rally",
       "stories": 5
-    },
-    {
-      "id": "2026-11-24-am",
-      "number": 75,
-      "editionType": "am",
-      "publishedAt": "2026-11-24T06:53:00-05:00",
-      "lead": "Asian stocks rally on Huang's Nvidia return while US futures slip as Nvidia gives back part of its jump",
-      "stories": 6
     }
   ]
 }
