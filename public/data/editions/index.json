@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-18-pm",
+      "number": 117,
+      "editionType": "pm",
+      "publishedAt": "2026-12-18T16:54:00-05:00",
+      "lead": "S&P 500 gains 1.46% to 7,301.33, up 3.3% on the week, as Micron falls on triple-witching Friday despite record results",
+      "stories": 4
+    },
+    {
       "id": "2026-12-18-am",
       "number": 116,
       "editionType": "am",
@@ -310,14 +318,6 @@
       "editionType": "pm",
       "publishedAt": "2026-11-25T16:53:00-05:00",
       "lead": "Stocks stage a violent reversal: the Nasdaq sinks more than 4% at its low, then claws back as the Dow ends higher",
-      "stories": 5
-    },
-    {
-      "id": "2026-11-25-am",
-      "number": 77,
-      "editionType": "am",
-      "publishedAt": "2026-11-25T06:54:00-05:00",
-      "lead": "Dell posts record $54.9 billion revenue and a $132.3 billion AI backlog, and raises its forecast",
       "stories": 5
     }
   ]
