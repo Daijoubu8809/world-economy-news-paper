@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-18-am",
+      "number": 116,
+      "editionType": "am",
+      "publishedAt": "2026-12-18T06:53:00-05:00",
+      "lead": "Nasdaq surges 4.14% and S&P 500 jumps 3.19% in its second-best session of 2026 as Nvidia leads; Dow gains 2.21%",
+      "stories": 3
+    },
+    {
       "id": "2026-12-17-pm",
       "number": 115,
       "editionType": "pm",
@@ -310,14 +318,6 @@
       "editionType": "am",
       "publishedAt": "2026-11-25T06:54:00-05:00",
       "lead": "Dell posts record $54.9 billion revenue and a $132.3 billion AI backlog, and raises its forecast",
-      "stories": 5
-    },
-    {
-      "id": "2026-11-24-pm",
-      "number": 76,
-      "editionType": "pm",
-      "publishedAt": "2026-11-24T16:53:00-05:00",
-      "lead": "Dow tops 50,000 as chip stocks tumble and the Nasdaq falls 1.5%, partly reversing Monday's Nvidia-led rally",
       "stories": 5
     }
   ]

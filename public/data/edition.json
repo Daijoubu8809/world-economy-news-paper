@@ -1,41 +1,41 @@
 {
   "version": 2,
-  "id": "2026-12-17-pm",
-  "number": 115,
-  "editionType": "pm",
-  "publishedAt": "2026-12-17T16:53:00-05:00",
-  "checkedAt": "2026-12-17T16:53:00-05:00",
-  "nextRunAt": "2026-12-18T06:52:00-05:00",
-  "lead": "chip-led-rally-nasdaq-up-about-4-percent-nvidia-leads-micron-reports-dec-17-2026",
+  "id": "2026-12-18-am",
+  "number": 116,
+  "editionType": "am",
+  "publishedAt": "2026-12-18T06:53:00-05:00",
+  "checkedAt": "2026-12-18T06:53:00-05:00",
+  "nextRunAt": "2026-12-18T16:52:00-05:00",
+  "lead": "nasdaq-surges-4-14-sp-500-3-19-second-best-day-of-2026-nvidia-dec-17-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Late-session:** Nasdaq up about 4%, S&P 500 about 3%, Dow about 2%; official closes unconfirmed.",
-      "**Nvidia:** led the rally; the chip index was reported up about 5.9% at one point.",
-      "**Micron:** reported after the close; I found no results.",
-      "**Lutnick:** I found no report of what he said at the Senate hearing."
+      "**Close:** S&P 500 +3.19% to 7,196.60, Nasdaq +4.14% to 24,420.18, Dow +2.21% to 48,973.79.",
+      "**Nvidia:** reported up about 11.75%; all S&P 500 sectors rose.",
+      "**Week:** the S&P 500 is up about 1.9% through Thursday and about 5.1% on the year.",
+      "**Unverified:** Micron's results and Lutnick's testimony."
     ],
-    "mood": "A big wave lifted the fleet in one go, and now the next port is Micron."
+    "mood": "The sea turned in a day: the fleet rides a big swell into a quiet Friday."
   },
   "tape": {
-    "asOf": "Wed close",
+    "asOf": "Thu close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "6,974.08",
-        "change": "+1.17%",
+        "value": "7,196.60",
+        "change": "+3.19%",
         "direction": "up"
       },
       {
         "label": "Nasdaq",
-        "value": "23,448.50",
-        "change": "+1.48%",
+        "value": "24,420.18",
+        "change": "+4.14%",
         "direction": "up"
       },
       {
         "label": "Dow",
-        "value": "47,916.42",
-        "change": "+0.43%",
+        "value": "48,973.79",
+        "change": "+2.21%",
         "direction": "up"
       }
     ]
@@ -44,20 +44,20 @@
     {
       "id": "market-selloff",
       "title": "The market selloff and rebound",
-      "line": "Thursday's chip-led rally: the Nasdaq up about 4% late in the day; closes unconfirmed.",
+      "line": "Thursday's rally confirmed: the S&P 500 +3.19% to 7,196.60, back above 7,000.",
       "changed": true,
-      "storyId": "chip-led-rally-nasdaq-up-about-4-percent-nvidia-leads-micron-reports-dec-17-2026"
+      "storyId": "nasdaq-surges-4-14-sp-500-3-19-second-best-day-of-2026-nvidia-dec-17-2026"
     },
     {
       "id": "ai-funding",
       "title": "AI spending and funding",
-      "line": "Micron reported after the close; I found no results.",
+      "line": "Nvidia led the rally; I found no Micron results.",
       "changed": true
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Lutnick faced the Senate Banking Committee; I found no readout.",
+      "line": "No change: Lutnick testified; I found no readout.",
       "changed": false
     },
     {
@@ -74,29 +74,74 @@
     }
   ],
   "feature": {
-    "kind": "sector-spotlight",
-    "date": "2026-12-17",
-    "title": "Energy spotlight: why oil is stuck near four-month lows",
+    "kind": "week-in-review",
+    "date": "2026-12-18",
+    "title": "The week in review: a failed bounce, Oracle's cash burn and a 3% rally",
     "body": [
-      "Oil has swung hard this month. Brent is reported near $84 to $85, after a fall of about 7.5% in one week, and one source says crude is near four-month lows on worries about a global surplus next year.",
-      "The supply backdrop is unusual. OPEC+ froze first-quarter 2027 targets and pushed its decision on production baselines to June, so the group has not moved to cut output. Meanwhile Gulf producers have been pumping below quota because of the war, which makes the actual supply picture harder to read.",
-      "The geopolitical side adds a risk premium that comes and goes. Attacks in the Gulf lifted prices on Monday, and a headline about renewed U.S. pressure on Iran can reverse a drop in hours.",
-      "For markets, oil matters mostly through inflation and rates. Lower oil helped the stock bounce on Friday and Wednesday, because it eases the pressure on the Fed. The desk question is whether the surplus story holds: watch inventories, OPEC+ headlines and Gulf shipping, not the daily noise."
+      "The week began badly. On Monday the S&P 500 closed below 7,000 at 6,984.58, and on Tuesday the Dow fell 786 points and erased its 2026 gain, even as Oracle rose nearly 10% on results.",
+      "Oracle's report was the main earnings event. Revenue and cloud growth beat, but backlog fell short and free cash flow was negative $24.4 billion, which put AI funding at the center of the debate.",
+      "Then the market turned. Wednesday's chip-led rebound added 1.17% to the S&P 500, and Thursday's 3.19% jump took it to 7,196.60, its second-best day of 2026, with Nvidia leading.",
+      "Quiz below: five questions on the week's news."
+    ],
+    "quiz": [
+      {
+        "q": "What was Oracle's free cash flow in its latest quarter?",
+        "options": [
+          "-$24.4 billion",
+          "+$5 billion",
+          "-$2.4 billion"
+        ],
+        "answer": 0,
+        "explain": "Free cash flow was negative $24.4 billion on about $31 billion of capex."
+      },
+      {
+        "q": "What happened to the Dow on Tuesday, Dec. 15?",
+        "options": [
+          "It rose 200 points",
+          "It fell 786 points and erased its 2026 gain",
+          "It was flat"
+        ],
+        "answer": 1,
+        "explain": "The Dow fell 786.04 points to 47,713.51, below its 2025 close."
+      },
+      {
+        "q": "Where did the S&P 500 close on Thursday, Dec. 17?",
+        "options": [
+          "7,196.60",
+          "6,974.08",
+          "7,066.17"
+        ],
+        "answer": 0,
+        "explain": "It rose 3.19% to 7,196.60."
+      },
+      {
+        "q": "What do remaining performance obligations (RPO) measure?",
+        "options": [
+          "Contracted revenue not yet recognized",
+          "Cash left after capex",
+          "The number of shares outstanding"
+        ],
+        "answer": 0,
+        "explain": "RPO is a company's backlog of contracted revenue."
+      },
+      {
+        "q": "What does an IPO lock-up do?",
+        "options": [
+          "Bars insiders from selling for a period after the IPO",
+          "Fixes the IPO price",
+          "Stops the stock from trading"
+        ],
+        "answer": 0,
+        "explain": "It limits supply; Anthropic's first step opened on Dec. 15."
+      }
     ]
   },
+  "numberOfDay": {
+    "value": "3.19%",
+    "label": "The S&P 500's one-day gain on Thursday, its second best of 2026",
+    "why": "A chip-led surge that took the index back above 7,000."
+  },
   "calendar": [
-    {
-      "date": "2026-12-17",
-      "time": "8:30 AM ET",
-      "label": "Jobless claims, import prices, Philadelphia Fed survey",
-      "why": "Per previews; prior claims 191,750."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "Today",
-      "label": "Lutnick Senate Banking hearing; Micron earnings after the close",
-      "why": "Export controls and AI demand."
-    },
     {
       "date": "2026-12-18",
       "time": "All day",
@@ -246,90 +291,107 @@
       ]
     },
     {
-      "id": "chip-led-rally-nasdaq-up-about-4-percent-nvidia-leads-micron-reports-dec-17-2026",
+      "id": "nasdaq-surges-4-14-sp-500-3-19-second-best-day-of-2026-nvidia-dec-17-2026",
       "beat": "markets",
-      "headline": "Stocks surge as Nvidia leads a chip rally, with the Nasdaq up about 4% late in the day; final closes unconfirmed",
-      "dek": "Late-session figures show the S&P 500 up about 3% and the Dow about 2%. Micron reported after the close, and I found no results.",
+      "headline": "Nasdaq surges 4.14% and S&P 500 jumps 3.19% in its second-best session of 2026 as Nvidia leads; Dow gains 2.21%",
+      "dek": "The final closes confirm Thursday's chip-led rally. Nvidia was reported up more than 11%, and every S&P 500 sector rose.",
       "importance": 5,
       "depth": "full",
       "developing": false,
-      "publishedAt": "2026-12-17T16:53:00-05:00",
-      "updatedAt": "2026-12-17T16:53:00-05:00",
+      "publishedAt": "2026-12-18T06:53:00-05:00",
+      "updatedAt": "2026-12-18T06:53:00-05:00",
       "readMinutes": 3,
       "tldr": [
-        "Yahoo Finance's headline says the Nasdaq soared 4% and the Dow and S&P 500 jumped; MarketDownToday had the S&P 500 at **7,188 (+3.06%)**, Nasdaq **24,390 (+4.02%)** and Dow **48,923 (+2.10%)**, which fit Wednesday's closes.",
-        "Another report had smaller midday gains (Nasdaq +2.97%, S&P 500 +2.23%), so the figures differ by time; I could not confirm official closes.",
-        "Nvidia led, with the chip index reported up about 5.9% at one point; Micron reported after the close and I found no results or Lutnick hearing readout."
+        "Final closes per several recaps: S&P 500 **7,196.60 (+3.19%)**, Nasdaq **24,420.18 (+4.14%)**, Dow **48,973.79 (+2.21%, +1,057.37)**; the Russell 2000 rose 2.34%.",
+        "It was the S&P 500's second-best session of 2026; Nvidia was reported up about 11.75%, and all sectors rose.",
+        "Through Thursday the S&P 500 is up about 1.9% on the week and about 5.1% on the year; I found no Micron results."
       ],
       "whatHappened": [
-        "U.S. stocks rallied sharply on Thursday as Nvidia led the chip group higher, extending Wednesday's rebound. Yahoo Finance's headline says the Nasdaq soared 4% while the Dow and S&P 500 jumped, and MarketDownToday had the S&P 500 at 7,188 (+3.06%), the Nasdaq at 24,390 (+4.02%) and the Dow at 48,923 (+2.10%), levels that match Wednesday's closes plus those percentages. Midday reports were lower, with Around Prague at +2.97% for the Nasdaq and +2.23% for the S&P 500, so the exact closes could differ.",
-        "TradingNews had the Philadelphia chip index up about 5.9% and Nvidia up about 5%. A Yahoo chart story says the rally was an attempt to claw back a large part of December's losses. Micron, up about 2.6% before its report, reported fiscal first-quarter results after the close; I found no results or reaction. Commerce Secretary Lutnick faced a Senate Banking hearing at 9 AM ET, and I found no report of what he said. I did not find yields or oil."
+        "U.S. stocks surged on Thursday as Nvidia led a rally in chip stocks. The S&P 500 gained 222.52 points, or 3.19%, to 7,196.60, its second-best session of 2026, the Nasdaq Composite rose 971.68 points, or 4.14%, to 24,420.18 and the Dow gained 1,057.37 points, or 2.21%, to 48,973.79, according to closing recaps from The Company Chronicle, CEO Economy, Portfolio Terminal and Yahoo Finance's AP-style table, which agree with each other and fit Wednesday's closes. The Russell 2000 rose 2.34% to 2,667.86, and Vista Partners says all S&P 500 sectors rose. Swingfolio's headline has Nvidia up 11.75%.",
+        "That was a bigger rise than my afternoon edition could confirm, which had the Nasdaq up about 4% and the S&P 500 up about 3% on late-session figures; the final numbers are now confirmed. Through Thursday, the S&P 500 is up about 1.9% on the week from last Friday's 7,066.17, the Nasdaq about 3.5% and the Dow about flat, and year to date the S&P 500 and Nasdaq are each up about 5.1% and the Dow about 1.9%, per Alain Guillot's table. Micron reported after the close, but I found no results for December. I did not find yields, oil or what Lutnick said at his Senate hearing."
       ],
       "background": [
-        "A 4% day for the Nasdaq is large. It can come from short covering, when traders who bet against stocks buy them back, and from investors returning to the group that fell the most.",
-        "The rally follows two bounces that faded earlier this month. Whether this one holds depends on Micron's guidance and on whether the Fed's path is repriced."
+        "A 3% day for the S&P 500 is rare. Large up days tend to cluster in volatile markets, often near lows, which is why traders treat them with caution as well as relief.",
+        "Nvidia is the largest weight in the Nasdaq and the S&P 500. When it jumps 11%, it can lift the index by itself, so the breadth of the rally matters: all sectors rising is more convincing than a single stock."
       ],
       "whyItMatters": [
-        "It recovers a large part of the December drop in a single day, but one day does not end a drawdown. Friday's triple witching, Micron's reaction and any news from Lutnick's hearing can shift the picture quickly."
+        "Two sessions have erased most of Tuesday's loss, and the S&P 500 is above 7,000 again. What matters next is whether the rally holds into Friday's triple witching and whether Micron's report supports the AI demand story."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Nasdaq",
+          "move": "+4.14%",
+          "direction": "up"
+        },
+        {
+          "asset": "S&P 500",
+          "move": "+3.19%",
+          "direction": "up"
+        },
+        {
+          "asset": "Dow",
+          "move": "+2.21%",
+          "direction": "up"
+        }
       ],
       "views": [
         {
-          "camp": "The turn is here",
-          "thesis": "A 4% Nasdaq day led by Nvidia often marks a low.",
-          "argument": "Nvidia and chips were the most sold group, and a broad rebound with volume signals buyers are back."
+          "camp": "A durable low",
+          "thesis": "A broad 3% day with every sector up looks like capitulation reversing.",
+          "argument": "Nvidia's rebound plus strength in cyclicals and small caps shows buyers returned everywhere."
         },
         {
-          "camp": "Another bear-market rally",
-          "thesis": "Big up days occur inside downtrends.",
-          "argument": "The Fed's path is higher, Oracle's cash burn is unresolved and Micron can reverse the move."
+          "camp": "A sharp bear-market rally",
+          "thesis": "Big up days happen in downtrends too.",
+          "argument": "The Fed's path is higher and AI funding questions remain, so rallies can fade."
         }
       ],
       "interview": {
-        "question": "The Nasdaq is up about 4% on a day with Micron after the close. Do you chase it?",
-        "answer": "My view is that I would not chase a 4% day into a binary event. The reason is that big up days often follow big down days in a volatile market and Micron's guide can reverse it. I'd change my mind if Micron guides well and the gains hold into Friday's open.",
+        "question": "The S&P 500 rose 3.19% on Thursday. How do you play the next session?",
+        "answer": "My view is that I would stay neutral into triple witching. The reason is that a 3% day driven by one stock and short covering does not settle the trend, and options expiration adds noise. I'd change my mind if Friday holds most of the gain on lower volatility.",
         "followUp": {
-          "question": "What would confirm that a low is in?",
-          "answer": "Higher lows on lower volatility, improving breadth and a calmer reaction to bad news, which we have not yet seen."
+          "question": "What does breadth add to the story?",
+          "answer": "It tells you whether the move is one stock or a market, and Thursday's all-sector gain is a good sign."
         }
       },
       "keyTerms": [
         {
-          "term": "short covering",
-          "definition": "Buying back shares that were sold short, which can lift prices quickly after a decline.",
-          "example": "A sharp one-day rebound in the most sold stocks."
+          "term": "triple witching",
+          "definition": "The quarterly expiration of stock options, index options and index futures, which can bring heavy volume.",
+          "example": "Friday, Dec. 18."
         },
         {
-          "term": "drawdown",
-          "definition": "A decline from a peak to a later low.",
-          "example": "December's fall in the S&P 500 from its November level."
+          "term": "breadth",
+          "definition": "How many stocks or sectors take part in a market move.",
+          "example": "All S&P 500 sectors rose on Thursday."
         }
       ],
       "watchNext": [
         {
-          "when": "Thu after close",
-          "what": "Micron's results and guidance."
+          "when": "Fri",
+          "what": "Triple witching and the reaction to Micron's results."
         },
         {
-          "when": "Fri",
-          "what": "Triple witching; Micron's reaction at the open."
+          "when": "Mon Dec 21",
+          "what": "Anthropic's reported FTSE and Nasdaq-100 additions."
         }
       ],
       "sources": [
         {
-          "name": "Yahoo Finance: Nasdaq soars 4%, Dow and S&P 500 jump as Nvidia leads tech rally",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+          "name": "The Company Chronicle: Stocks close sharply higher, S&P 500 +3.2%, Nasdaq +4.1%",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
         },
         {
-          "name": "MarketDownToday: The market is up today, S&P 500 +3.06%, Nasdaq +4.02%",
-          "url": "https://marketdowntoday.com/"
+          "name": "CEO Economy: S&P 500 jumps 3.19% as Nasdaq surges 4.14%",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-17"
         },
         {
-          "name": "Around Prague: Nasdaq jumps 2.97%, S&P 500 gains 2.23% as Nvidia leads chip rally",
-          "url": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-jumps-2-97-s-p-500-gains-2-23-as-nvidia-leads-chip"
+          "name": "Portfolio Terminal: Stock market close, Dec. 17, 2026, S&P 500 7,196.60",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-17-2026"
         },
         {
-          "name": "TradingNews: Stock market today, SOX +5.9% and MU earnings",
-          "url": "https://www.tradingnews.com/news/stock-market-today-sp-500-spx-nasdaq-ixic-dow-dji-futures-rise-nvda-5-percent-7066-usd-target-before-mu"
+          "name": "Alain Guillot: Stock market recap, Dec. 17, 2026",
+          "url": "https://www.alainguillot.com/stock-market-recap-u-s-and-canada-december-17-2026/"
         }
       ]
     }
