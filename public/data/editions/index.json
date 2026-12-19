@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-19-weekend",
+      "number": 118,
+      "editionType": "weekend",
+      "publishedAt": "2026-12-19T11:53:00-05:00",
+      "lead": "Lutnick defends Nvidia policy in a combative Senate hearing and expects a Megaspeed executive to be indicted soon",
+      "stories": 5
+    },
+    {
       "id": "2026-12-18-pm",
       "number": 117,
       "editionType": "pm",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-11-26T06:53:00-05:00",
       "lead": "October PCE inflation runs hot, with core at 3.3% against 3.2% expected; a December hike is nearly fully priced",
       "stories": 4
-    },
-    {
-      "id": "2026-11-25-pm",
-      "number": 78,
-      "editionType": "pm",
-      "publishedAt": "2026-11-25T16:53:00-05:00",
-      "lead": "Stocks stage a violent reversal: the Nasdaq sinks more than 4% at its low, then claws back as the Dow ends higher",
-      "stories": 5
     }
   ]
 }
