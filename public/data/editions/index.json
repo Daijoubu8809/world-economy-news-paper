@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-20-weekend",
+      "number": 119,
+      "editionType": "weekend",
+      "publishedAt": "2026-12-20T11:53:00-05:00",
+      "lead": "Anthropic jumps 12.8% to a record $155.07 before Monday's Nasdaq-100 entry; index buying seen at $12-19 billion",
+      "stories": 5
+    },
+    {
       "id": "2026-12-19-weekend",
       "number": 118,
       "editionType": "weekend",
@@ -310,14 +318,6 @@
       "editionType": "am",
       "publishedAt": "2026-11-27T06:53:00-05:00",
       "lead": "US futures jump about 2% to 3% after the Thanksgiving break as AI stocks rebound ahead of Friday's early close",
-      "stories": 4
-    },
-    {
-      "id": "2026-11-26-am",
-      "number": 79,
-      "editionType": "am",
-      "publishedAt": "2026-11-26T06:53:00-05:00",
-      "lead": "October PCE inflation runs hot, with core at 3.3% against 3.2% expected; a December hike is nearly fully priced",
       "stories": 4
     }
   ]
