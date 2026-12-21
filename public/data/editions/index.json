@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-21-pm",
+      "number": 121,
+      "editionType": "pm",
+      "publishedAt": "2026-12-21T16:53:00-05:00",
+      "lead": "House approves AI chip export controls, sending the Senate-passed package to Trump",
+      "stories": 5
+    },
+    {
       "id": "2026-12-21-am",
       "number": 120,
       "editionType": "am",
@@ -310,14 +318,6 @@
       "editionType": "weekend",
       "publishedAt": "2026-11-28T11:53:00-05:00",
       "lead": "Stocks end a wild week up more than 5%: S&P 500 closes Friday at 7,297.49 and the Dow gains 1.18%",
-      "stories": 3
-    },
-    {
-      "id": "2026-11-27-pm",
-      "number": 81,
-      "editionType": "pm",
-      "publishedAt": "2026-11-27T16:56:00-05:00",
-      "lead": "Stocks rally in the Black Friday half-day as chips lead; Dow reported up about 1.2%, final closes unconfirmed",
       "stories": 3
     }
   ]
