@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-21-am",
+      "number": 120,
+      "editionType": "am",
+      "publishedAt": "2026-12-21T06:53:00-05:00",
+      "lead": "Senate passes AI chip export curbs after the Nvidia scandal; the House takes them up Monday under a two-thirds rule",
+      "stories": 5
+    },
+    {
       "id": "2026-12-20-weekend",
       "number": 119,
       "editionType": "weekend",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-11-27T16:56:00-05:00",
       "lead": "Stocks rally in the Black Friday half-day as chips lead; Dow reported up about 1.2%, final closes unconfirmed",
       "stories": 3
-    },
-    {
-      "id": "2026-11-27-am",
-      "number": 80,
-      "editionType": "am",
-      "publishedAt": "2026-11-27T06:53:00-05:00",
-      "lead": "US futures jump about 2% to 3% after the Thanksgiving break as AI stocks rebound ahead of Friday's early close",
-      "stories": 4
     }
   ]
 }

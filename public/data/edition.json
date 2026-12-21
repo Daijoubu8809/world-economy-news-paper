@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-20-weekend",
-  "number": 119,
-  "editionType": "weekend",
-  "publishedAt": "2026-12-20T11:53:00-05:00",
-  "checkedAt": "2026-12-20T11:53:00-05:00",
-  "nextRunAt": "2026-12-21T06:52:00-05:00",
-  "lead": "anthropic-jumps-12-8-to-record-155-07-before-monday-nasdaq-100-entry-dec-20-2026",
+  "id": "2026-12-21-am",
+  "number": 120,
+  "editionType": "am",
+  "publishedAt": "2026-12-21T06:53:00-05:00",
+  "checkedAt": "2026-12-21T06:53:00-05:00",
+  "nextRunAt": "2026-12-21T16:52:00-05:00",
+  "lead": "senate-passes-ai-chip-export-curbs-house-votes-monday-two-thirds-dec-21-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Anthropic:** +12.78% to $155.07 on Friday ahead of Monday's Nasdaq-100 entry.",
-      "**Oil:** Iran widened tanker attacks; Brent about $90.",
-      "**Policy:** Lutnick expects a Megaspeed indictment 'very soon'.",
-      "**Week ahead:** PCE and GDP on Wednesday; NYSE closes early Thursday."
+      "**Washington:** the Senate passed AI chip export curbs; the House votes Monday.",
+      "**Futures:** S&P 500 futures up about 0.4% and Nasdaq-100 futures up about 0.6% around 6:24 AM, per Yahoo Finance.",
+      "**Asia:** the Nikkei rose about 1.6% to 61,438.76.",
+      "**Anthropic:** down about 2% premarket on its Nasdaq-100 debut."
     ],
-    "mood": "The harbor is still, but the flags are already pointing at Monday."
+    "mood": "A brisk wind on the last full trading week before the holiday."
   },
   "tape": {
     "asOf": "Fri close",
@@ -56,60 +56,66 @@
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: Lutnick expects a Megaspeed indictment 'very soon'.",
-      "changed": false,
-      "storyId": "lutnick-defends-nvidia-policy-senate-expects-megaspeed-indictment-dec-19-2026"
+      "line": "The Senate passed chip export curbs; the House votes Monday.",
+      "changed": true,
+      "storyId": "senate-passes-ai-chip-export-curbs-house-votes-monday-two-thirds-dec-21-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "No change: hike odds about 80% to 86%; the BoJ hiked on Friday.",
+      "line": "No change: hike odds about 80% to 86%; PCE due Wednesday.",
       "changed": false
     },
     {
       "id": "anthropic-index",
       "title": "Anthropic joins the Nasdaq-100",
-      "line": "Up 12.78% to a record on Friday; the index change takes effect Monday.",
+      "line": "Down about 2% premarket on day one after a 12.8% Friday jump.",
       "changed": true,
       "storyId": "anthropic-jumps-12-8-to-record-155-07-before-monday-nasdaq-100-entry-dec-20-2026"
     },
     {
       "id": "iran-hormuz",
       "title": "Iran, the blockade and oil",
-      "line": "Iran widened tanker attacks; Brent near $90.",
-      "changed": true,
+      "line": "No change: Brent about $88 to $90 Monday morning.",
+      "changed": false,
       "storyId": "brent-90-iran-tanker-attacks-lift-oil-6-percent-week-dec-18-2026"
     }
   ],
   "feature": {
-    "kind": "long-read",
-    "date": "2026-12-20",
-    "title": "Reading a thin market: what changes in a holiday-shortened week",
+    "kind": "week-ahead",
+    "date": "2026-12-21",
+    "title": "The week ahead: PCE, GDP and a House vote before Christmas",
     "body": [
-      "The week before Christmas is short and quiet, and that is exactly when moves can look bigger than the news behind them. This week has one data day, an index change and two early closes, so it is a good case study.",
-      "Start with the calendar. Monday, Dec. 21, Anthropic joins the Nasdaq-100 and the Bank of Japan's 1.5% rate takes effect. Wednesday, Dec. 23, brings November PCE inflation and the third estimate of Q3 GDP. On Thursday the NYSE closes at 1 p.m. ET, and it is shut on Friday, Dec. 25. Disclosure: this paper is written by Claude, which Anthropic makes.",
-      "Thin trading means fewer buyers and sellers at each price, so a moderate order can move a price further than usual. Spreads can widen, and a number that would be shrugged off in a busy week can set the day's direction. That is why PCE matters more than it normally would: it is the only major release in a market with little else to absorb it.",
-      "The backdrop is not calm. The S&P 500 gained about 3.3% last week after closing below 7,000 on Monday, the 10-year Treasury yield sits near 4.98%, and one futures report puts January Fed-hike odds near 86%. A hot PCE would add to the case for a hike; a soft one could test how much of the rally rests on rate relief.",
-      "A trader's checklist: know the clock, since early closes shorten the day; size smaller than usual; watch the closing auction on Monday for the Anthropic flow; and be wary of reading a holiday-week move as a trend. Volume, not just price, tells you whether a move has support."
+      "Monday, Dec. 21: the House is expected to vote on the chip export bills, Anthropic joins the Nasdaq-100 (this paper is written by Claude, which Anthropic makes) and the Bank of Japan's 1.5% rate takes effect. Futures were modestly higher early, with the Nikkei up about 1.6%.",
+      "Tuesday, Dec. 22: the Conference Board's consumer confidence index at 10:00 a.m. ET. November's reading was 103.3, up 11.4 points from October, and forecasts range from about 100 to 102. Paychex reports before the open and KB Home after the close.",
+      "Wednesday, Dec. 23, the main event: November PCE inflation at 8:30 a.m. ET. Core PCE is expected up about 0.2%, which would lift the annual rate to about 3.4% from 3.3%. The third estimate of Q3 GDP is expected to show 4.3% annualized growth, unchanged, and durable goods orders about -0.5%.",
+      "Thursday, Dec. 24: the NYSE closes at 1 p.m. ET. Friday, Dec. 25: U.S. markets are closed.",
+      "What to watch: with the 10-year Treasury yield near 4.98% and January hike odds put at roughly 80% to 86%, a hot core number would raise the odds of a hike, and a soft one could extend the rally. Forecasts are not consensus figures and vary by source."
     ]
   },
   "numberOfDay": {
-    "value": "12.78%",
-    "label": "Anthropic's gain on Friday, to a record $155.07, before joining the Nasdaq-100",
-    "why": "Index funds buy at the close before a stock enters, whatever the price."
+    "value": "10.7%",
+    "label": "Nvidia's gain last week as Senate chip curbs reach the House",
+    "why": "Policy risk and the chip rebound met in one stock."
   },
   "calendar": [
     {
       "date": "2026-12-21",
       "time": "Before open",
-      "label": "Anthropic joins the Nasdaq-100 (announced); the BoJ's 1.5% rate takes effect",
+      "label": "Anthropic joins the Nasdaq-100; House votes on chip export bills; BoJ's 1.5% rate takes effect",
       "why": "This paper is written by Claude, which Anthropic makes."
     },
     {
+      "date": "2026-12-22",
+      "time": "10:00 AM",
+      "label": "Conference Board consumer confidence (November: 103.3)",
+      "why": "Paychex and KB Home also report."
+    },
+    {
       "date": "2026-12-23",
-      "time": "Morning",
+      "time": "8:30 AM",
       "label": "November PCE inflation and third-estimate Q3 GDP",
-      "why": "Key data in a Christmas-shortened week."
+      "why": "Core PCE expected about +0.2%."
     },
     {
       "date": "2026-12-24",
@@ -125,116 +131,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "sp-500-gains-1-46-to-7301-33-third-straight-rise-micron-falls-dec-18-2026",
-      "beat": "markets",
-      "headline": "S&P 500 gains 1.46% to 7,301.33, up 3.3% on the week, as Micron falls on triple-witching Friday despite record results",
-      "dek": "Stocks rose for a third straight day. Micron fell roughly 6% to 8% after earnings, and Cisco, up more than 4%, led the Dow.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-18T16:54:00-05:00",
-      "updatedAt": "2026-12-18T16:54:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Closes per AP-based tallies: S&P 500 **7,301.33 (+1.46%)**, Dow **49,574.63 (+1.2%)**, Nasdaq **24,888.18 (+1.9%)**; the S&P 500 rose about 3.3% on the week.",
-        "Micron beat estimates but fell on its guidance; the drop was reported between about 6% and 8.7% depending on timing.",
-        "The 10-year Treasury yield ended near 4.98%, and January Fed-hike odds were put near 86% by one brief."
-      ],
-      "whatHappened": [
-        "U.S. stocks rose for a third straight day on Friday, which was also quarterly options expiration. The S&P 500 gained 104.73 points, or 1.46%, to 7,301.33, the Dow rose 600.84 points, or 1.2%, to 49,574.63, and the Nasdaq Composite gained 468 points, or 1.9%, to 24,888.18, according to the AP-based figures in Yahoo, The Company Chronicle and Investrade. Those match Thursday's closes plus the day's moves. For the week the S&P 500 rose about 235 points, or 3.3%, from last Friday's 7,066.17. One outlet, Business Upturn, gave slightly different Dow and Nasdaq numbers, which I set aside.",
-        "Micron, which reported on Thursday after the close, was the weak spot. Summaries say revenue of about $63.6 billion and adjusted EPS of $39.93 beat estimates, and the board added $36 billion to its buyback, but guidance of about $68 billion in revenue did not impress. The stock closed Thursday up 7.2% at $859.81 and fell between about 6% and 8.7% on Friday, depending on the snapshot. Cisco rose more than 4% to an all-time high, per Investrade. The 10-year Treasury yield ended near 4.98%, per The Company Chronicle."
-      ],
-      "background": [
-        "Triple witching is the quarterly expiration of stock options, index options and index futures. Volume is heavy and index funds rebalance, so the final hour can move more than usual.",
-        "A company can beat estimates and still fall if guidance or expectations are higher. Micron had already risen 7.2% on Thursday, so the bar was high."
-      ],
-      "whyItMatters": [
-        "The S&P 500 ends the week above 7,300 after closing below 7,000 on Monday. That is a fast recovery. The Fed is the next test: with the 10-year near 5% and hike odds high, rates are the main risk to the rally."
-      ],
-      "marketReaction": [
-        {
-          "asset": "S&P 500",
-          "move": "+1.46%",
-          "direction": "up"
-        },
-        {
-          "asset": "Nasdaq",
-          "move": "+1.9%",
-          "direction": "up"
-        },
-        {
-          "asset": "Dow",
-          "move": "+1.2%",
-          "direction": "up"
-        },
-        {
-          "asset": "Micron",
-          "move": "about -6% to -8%",
-          "direction": "down"
-        }
-      ],
-      "views": [
-        {
-          "camp": "The rebound has legs",
-          "thesis": "Three up days and strong breadth mark a turn.",
-          "argument": "Earnings keep beating, and the market absorbed Micron's drop without a broad sell-off."
-        },
-        {
-          "camp": "Rates cap the upside",
-          "thesis": "A 5% 10-year yield and a possible January hike limit gains.",
-          "argument": "The Fed's path is higher and AI funding questions remain, so rallies can fade."
-        }
-      ],
-      "interview": {
-        "question": "The S&P 500 is up 3.3% on the week. Do you chase the rally?",
-        "answer": "My view is that I would not add at the highs of a three-day move. The reason is that rates and the Fed's January meeting are still unresolved. I'd change my mind if yields fell while stocks held these levels.",
-        "followUp": {
-          "question": "Why does Micron's drop matter?",
-          "answer": "It shows how high AI expectations are: a beat was not enough."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "triple witching",
-          "definition": "The quarterly expiration of stock options, index options and index futures, which can bring heavy volume.",
-          "example": "Friday, Dec. 18."
-        },
-        {
-          "term": "guidance",
-          "definition": "A company's own forecast for future results.",
-          "example": "Micron's forecast disappointed some investors."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Dec 21",
-          "what": "Anthropic's reported FTSE and Nasdaq-100 additions."
-        },
-        {
-          "when": "Jan 27",
-          "what": "The next Fed meeting, per one futures report."
-        }
-      ],
-      "sources": [
-        {
-          "name": "The Company Chronicle: Stocks close higher a third day, S&P 500 gains 3.3% on the week",
-          "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
-        },
-        {
-          "name": "Investrade: Market Review, December 18, 2026",
-          "url": "https://investrade.com/market-review-december-18-2026/"
-        },
-        {
-          "name": "Yahoo Finance: Stock market today, Friday Dec. 18",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
-        },
-        {
-          "name": "Motley Fool: Micron is plummeting after earnings",
-          "url": "https://www.fool.com/investing/2026/12/18/micron-is-plummeting-after-earnings-is-the-stock-a-buy-right-now/"
-        }
-      ]
-    },
     {
       "id": "brent-90-iran-tanker-attacks-lift-oil-6-percent-week-dec-18-2026",
       "beat": "energy",
@@ -386,22 +282,21 @@
     {
       "id": "anthropic-jumps-12-8-to-record-155-07-before-monday-nasdaq-100-entry-dec-20-2026",
       "beat": "markets",
-      "headline": "Anthropic jumps 12.8% to a record $155.07 before Monday's Nasdaq-100 entry; index buying seen at $12-19 billion",
-      "dek": "Disclosure: this paper is written by Claude, which Anthropic makes. Index funds bought into Friday's close ahead of the change.",
+      "headline": "Anthropic slips about 2% premarket on its Nasdaq-100 debut after Friday's 12.8% jump to a record",
+      "dek": "Disclosure: this paper is written by Claude, which Anthropic makes. Reuters says the stock is poised to fall as index support is tested.",
       "importance": 4,
       "depth": "full",
       "developing": false,
       "publishedAt": "2026-12-20T11:53:00-05:00",
-      "updatedAt": "2026-12-20T11:53:00-05:00",
-      "readMinutes": 3,
+      "updatedAt": "2026-12-21T06:53:00-05:00",
+      "readMinutes": 2,
       "tldr": [
         "Disclosure: this paper is written by Claude, which Anthropic makes. The reporting here is from outside sources.",
-        "Anthropic (ANT) closed Friday up 12.78% at a record $155.07 from $137.50, on about 555 million shares, roughly four times Thursday's volume, per two reports.",
-        "It joins the Nasdaq-100 before Monday's open; J.P. Morgan's index-buying estimate ranges from about $12.7 billion to about $19 billion by source, and of 35 past additions only 12 rose on day one."
+        "Anthropic (ANT) was down about 1.8% to $152.30 before the bell, after Friday's record close of $155.07.",
+        "J.P. Morgan projected a 2.78% index weight and about $12.8 billion of passive demand; other estimates run to $18.7 billion."
       ],
       "whatHappened": [
-        "Anthropic shares rose 12.78% on Friday, Dec. 18, to a record close of $155.07, according to StockAnalysis and others, from $137.50 on Thursday. Volume was reported at about 554 million to 565 million shares, around four times the prior session. The move came as passive funds that track the Nasdaq-100 bought ahead of Anthropic's addition, which takes effect before the open on Monday, Dec. 21 under the index's Fast Entry rule. Nasdaq announced the entry on Dec. 3.",
-        "Estimates of the forced buying differ. J.P. Morgan was first reported at about $12.7 billion; later pieces from Yahoo Finance and 24/7 Wall St. cite about $18.7 billion to $19 billion. I could not reconcile the figures. Market value also depends on the share count used: one report says the stock closed above $2 trillion and another gives $1.84 trillion. History is mixed: of 35 stocks added to the Nasdaq-100 since 2022, only 12 rose on their first day, per FinanceFeeds. I found no Sunday-night futures report."
+        "Anthropic shares were down about 1.8% to $152.30 in premarket trading on Monday, Dec. 21, the day it joined the Nasdaq-100, per Reuters via StreetInsider and TradingKey. Friday's close was a record $155.07, up 12.78%. Analysts quoted by Benzinga said the index buying was largely priced in and profit-taking was a factor; Finwire also pointed to the lock-up expiry on Dec. 15. J.P. Morgan projected a 2.78% index weight and about $12.8 billion of passive buying, while other estimates run to $18.7 billion. Friday's market value is reported at about $2.07 trillion by one source and $1.84 trillion by another. These are premarket figures, and I do not know how the session closes. CoreWeave left the index in the same change, and Anthropic has not announced its first earnings date."
       ],
       "background": [
         "When a stock joins an index, funds that track it must buy at the close before the change, whatever the price. That demand can lift a stock into the date and leave it with less support after.",
@@ -457,20 +352,108 @@
       ],
       "sources": [
         {
-          "name": "StockAnalysis: Anthropic closes above $2T market cap after 12.8% jump ahead of Nasdaq 100 entry",
+          "name": "Reuters via StreetInsider: Anthropic poised to fall on first day in Nasdaq 100",
+          "url": "https://www.streetinsider.com/Reuters/Anthropic+poised+to+fall+on+first+day+in+Nasdaq+100+as+index-driven+support+put+to+test/27498254.html"
+        },
+        {
+          "name": "Benzinga: What's going on with Anthropic stock Monday?",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64330641/whats-going-on-with-anthropic-stock-monday"
+        },
+        {
+          "name": "StockAnalysis: Anthropic closes above $2T market cap after 12.8% jump",
           "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/"
         },
         {
-          "name": "24/7 Wall St.: JPMorgan sees $19 billion of index buying as Anthropic joins the Nasdaq-100 Monday",
-          "url": "https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/"
+          "name": "Investing.com via StreetInsider: Anthropic shares slip after joining the Nasdaq-100",
+          "url": "https://www.streetinsider.com/Investing/Anthropic+shares+slip+after+joining+the+Nasdaq-100+index/27498507.html"
+        }
+      ]
+    },
+    {
+      "id": "senate-passes-ai-chip-export-curbs-house-votes-monday-two-thirds-dec-21-2026",
+      "beat": "policy",
+      "headline": "Senate passes AI chip export curbs after the Nvidia scandal; the House takes them up Monday under a two-thirds rule",
+      "dek": "The package would require licenses for advanced chip sales to China and location checks on chips sold abroad. Nvidia rose 10.7% last week.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-21T06:53:00-05:00",
+      "updatedAt": "2026-12-21T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "The Senate passed an AI chip export package early Sunday by unanimous consent, per reports, after the defense bill it was attached to failed.",
+        "The House is listed to vote Monday on fast-track bills that bar amendments and need two-thirds support; reports differ on whether it is three bills or five.",
+        "Nvidia gained about 10.7% last week and was up about 2.6% before the bell, per The Company Chronicle."
+      ],
+      "whatHappened": [
+        "The Senate passed a package tightening U.S. export controls on advanced AI chips on Sunday, Dec. 20, according to France 24, CNBC and The Next Web, after the defense bill it had been attached to failed. Reports say it combines language from the AI Overwatch Act, the Chip Security Act and the MATCH Act. The Overwatch language would require a license for advanced chip exports to China and other countries of concern, the Chip Security Act would require location checks on chips sold abroad, and another provision would raise civil penalties for violations.",
+        "The House is listed to take up the chip bills on Monday under a fast-track process that bars amendments and requires two-thirds support, per StockAnalysis and IBTimes. Outlets disagree on whether the House list has three or five bills, and I found no vote result. The push follows the Nvidia diversion scandal, including Thursday's Senate Banking hearing with Commerce Secretary Howard Lutnick. Nvidia rose about 10.7% last week and about 2.6% before the bell Monday, per Chip Dispatch and The Company Chronicle."
+      ],
+      "background": [
+        "Export controls limit what U.S. companies can sell abroad. Congress is now writing the rules into law, which is harder for a future administration to reverse than a Commerce Department rule.",
+        "Fast-track votes in the House skip the usual amendment process, but they need two-thirds support, so the package needs a broad bipartisan majority."
+      ],
+      "whyItMatters": [
+        "Nvidia has said China is close to 10% of sales. Mandatory licenses and location checks would raise costs and could cut that revenue, which is why the stock reacts to each step."
+      ],
+      "views": [
+        {
+          "camp": "Tighten the rules",
+          "thesis": "Law should close the gaps the scandal exposed.",
+          "argument": "Location checks and license requirements make smuggling harder and bind future officials."
         },
         {
-          "name": "Nasdaq: Anthropic, PBC to Join the Nasdaq-100 Index",
-          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+          "camp": "Mind the cost to U.S. chipmakers",
+          "thesis": "Tough rules can hand China's market to rivals.",
+          "argument": "Nvidia's China sales support its investment, and a rigid statute is hard to adjust."
+        }
+      ],
+      "interview": {
+        "question": "The House votes on chip curbs today. How do you trade Nvidia?",
+        "answer": "My view is that I would not chase the premarket gain. The reason is that the vote could pass easily and still leave the stock exposed to the licensing rules. I'd change my mind if the House drops the license requirement or the vote fails.",
+        "followUp": {
+          "question": "Why does the two-thirds threshold matter?",
+          "answer": "It means the bills need many Democrats and Republicans, so a failure would signal real opposition."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "export controls",
+          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
+          "example": "Licenses for advanced chips bound for China."
         },
         {
-          "name": "FinanceFeeds: Anthropic stock $155, 12 of 35 Nasdaq-100 additions rose day one",
-          "url": "https://financefeeds.com/anthropic-ant-stock-155-sunday-12-of-35-nasdaq-100-additions-rose-day-one-bull-170-bear-144/"
+          "term": "unanimous consent",
+          "definition": "A Senate procedure where a measure passes if no senator objects.",
+          "example": "The package passed this way, per reports."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Mon Dec 21",
+          "what": "The House vote and whether it reaches two-thirds."
+        },
+        {
+          "when": "Coming weeks",
+          "what": "Whether Alice Huang is indicted."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: AI trade in focus as Senate passes bill to tighten chip export controls",
+          "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
+        },
+        {
+          "name": "France 24: US Senate passes AI chip export control bill in wake of Nvidia scandal",
+          "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal"
+        },
+        {
+          "name": "StockAnalysis: House lines up fast-track votes on five chip export control bills",
+          "url": "https://stockanalysis.com/news/house-votes-five-chip-export-bills/"
+        },
+        {
+          "name": "The Next Web: US Senate passes AI chip export curbs, and the House may vote Monday",
+          "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
         }
       ]
     }
