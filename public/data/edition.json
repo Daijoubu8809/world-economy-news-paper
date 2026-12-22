@@ -1,48 +1,42 @@
 {
   "version": 2,
-  "id": "2026-12-22-am",
-  "number": 122,
-  "editionType": "am",
-  "publishedAt": "2026-12-22T06:53:00-05:00",
-  "checkedAt": "2026-12-22T06:53:00-05:00",
-  "nextRunAt": "2026-12-22T16:52:00-05:00",
-  "lead": "nasdaq-futures-fall-1-percent-chip-export-bill-ai-jitters-dec-22-2026",
+  "id": "2026-12-22-pm",
+  "number": 123,
+  "editionType": "pm",
+  "publishedAt": "2026-12-22T16:53:00-05:00",
+  "checkedAt": "2026-12-22T16:53:00-05:00",
+  "nextRunAt": "2026-12-23T06:52:00-05:00",
+  "lead": "chip-selloff-snaps-sp-500-four-day-rally-nvidia-falls-4-6-percent-dec-22-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Futures:** Nasdaq-100 down about 1%, S&P 500 about 0.3%, Dow up about 0.2%.",
-      "**Chips:** the House-passed export bill weighs; ASML about -3%, Nvidia about -4% premarket (one source).",
-      "**Anthropic:** closed Monday down 4.2% at $148.50.",
-      "**Today:** consumer confidence at 10:00 a.m. ET."
+      "**Close:** S&P 500 -0.42% to 7,318.07, Nasdaq -1.08%, Dow -0.04%.",
+      "**Chips:** Nvidia -4.6%; Cadence -12% to -14%.",
+      "**Congress:** the House passed the export bill 331-0, per reports; Trump's signature is pending.",
+      "**Next:** PCE and GDP Wednesday at 8:30 a.m. ET."
     ],
-    "mood": "A cold gust off the water at the open."
+    "mood": "The wind swung to the west; the fleet waits on Wednesday's chart."
   },
   "tape": {
-    "asOf": "Mon close",
+    "asOf": "Tue close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "7,349.16",
-        "change": "+0.66%",
-        "direction": "up"
+        "value": "7,318.07",
+        "change": "-0.42%",
+        "direction": "down"
       },
       {
         "label": "Nasdaq",
-        "value": "25,017.28",
-        "change": "+0.52%",
-        "direction": "up"
+        "value": "24,745.98",
+        "change": "-1.08%",
+        "direction": "down"
       },
       {
         "label": "Dow",
-        "value": "49,799.83",
-        "change": "+0.45%",
-        "direction": "up"
-      },
-      {
-        "label": "10-yr yield",
-        "value": "5.01%",
-        "change": "+3 bp",
-        "direction": "up"
+        "value": "49,781.23",
+        "change": "-0.04%",
+        "direction": "down"
       }
     ]
   },
@@ -50,29 +44,28 @@
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Chip stocks and futures slip as the export bill awaits Trump's signature.",
+      "line": "Nvidia fell 4.6% as the 331-0 chip export bill went to Trump.",
       "changed": true,
-      "storyId": "nasdaq-futures-fall-1-percent-chip-export-bill-ai-jitters-dec-22-2026"
+      "storyId": "chip-selloff-snaps-sp-500-four-day-rally-nvidia-falls-4-6-percent-dec-22-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "No change: 10-year yield above 5%; PCE due Wednesday.",
+      "line": "No change: 10-year just above 5%; PCE due Wednesday.",
       "changed": false
     },
     {
       "id": "anthropic-index",
       "title": "Anthropic joins the Nasdaq-100",
-      "line": "Closed down 4.2% at $148.50 on day one.",
-      "changed": true,
+      "line": "No change: closed Monday down 4.2% at $148.50; I found no confirmed Tuesday close.",
+      "changed": false,
       "storyId": "anthropic-jumps-12-8-to-record-155-07-before-monday-nasdaq-100-entry-dec-20-2026"
     },
     {
       "id": "iran-hormuz",
       "title": "Iran, the blockade and oil",
-      "line": "Brent near $90; one report cites higher Saudi exports offsetting Hormuz risk.",
-      "changed": true,
-      "storyId": "brent-90-iran-tanker-attacks-lift-oil-6-percent-week-dec-18-2026"
+      "line": "No change: Brent near $90.",
+      "changed": false
     }
   ],
   "feature": {
@@ -88,22 +81,16 @@
     ]
   },
   "numberOfDay": {
-    "value": "4.2%",
-    "label": "Anthropic's close-to-close drop in its Nasdaq-100 debut, against 11.9% at the intraday low",
-    "why": "The close told a milder story than the intraday plunge."
+    "value": "331-0",
+    "label": "The House vote on the chip export bill, per reports",
+    "why": "A unanimous vote shows how little political resistance the bill faces."
   },
   "calendar": [
-    {
-      "date": "2026-12-22",
-      "time": "10:00 AM",
-      "label": "Conference Board consumer confidence (November: 103.3)",
-      "why": "Paychex and KB Home also report."
-    },
     {
       "date": "2026-12-23",
       "time": "8:30 AM",
       "label": "November PCE inflation and third-estimate Q3 GDP",
-      "why": "Core PCE expected about +0.2%."
+      "why": "Core PCE expected about +0.2%; the next test for rates."
     },
     {
       "date": "2026-12-24",
@@ -119,42 +106,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "brent-90-iran-tanker-attacks-lift-oil-6-percent-week-dec-18-2026",
-      "beat": "energy",
-      "headline": "Iran widens tanker attacks beyond Hormuz as the U.S. blockade holds; Brent hovers near $90",
-      "dek": "The Washington Post reports little progress for Iran in breaking the blockade, which has cut its crude exports to nearly zero.",
-      "importance": 3,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-18T16:54:00-05:00",
-      "updatedAt": "2026-12-20T11:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "Brent settled at about $90.02 on Friday, up about 6% on the week, per The Circuitry and CNBC.",
-        "The Washington Post says Iran is striking ships from the UAE coast to southern Iraq while the U.S. blockade holds."
-      ],
-      "whatHappened": [
-        "Brent settled at $90.02 and WTI at $81.25 on Friday, for weekly gains of about 6.2% and 5.3%, per The Circuitry and CNBC. The Washington Post reported on Saturday that Iran has widened its attacks to vessels more than 500 miles apart, from tankers off the UAE to a fuel-loading ship in southern Iraq, while U.S. officials say Iran has made no progress in breaking the blockade. A count cited by the paper puts attacks at 23 so far in December, against 33 in all of November. Counts differ by outlet and window, and one report cites 14 vessels since Sunday, so I treat the totals as unreconciled."
-      ],
-      "whyItMatters": [
-        "Wider attacks keep a risk premium in oil, which feeds inflation and the Fed's hike case."
-      ],
-      "sources": [
-        {
-          "name": "Washington Post: With little progress breaking U.S. blockade, Iran escalates attacks",
-          "url": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
-        },
-        {
-          "name": "CNBC: Oil prices, Brent and WTI in focus amid spike in Iran tanker attacks",
-          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-        },
-        {
-          "name": "The Circuitry: Brent settles at $90.02 and WTI at $81.25 on a 6% weekly gain",
-          "url": "https://thecircuitry.to/article/brent-settles-at-9002-and-wti-at-8125-on-a-6-weekly-gain-mxtia3p6"
-        }
-      ]
-    },
     {
       "id": "anthropic-jumps-12-8-to-record-155-07-before-monday-nasdaq-100-entry-dec-20-2026",
       "beat": "markets",
@@ -237,94 +188,6 @@
         {
           "name": "MLQ: Anthropic pares loss to 4.2% in Nasdaq-100 debut as S&P 500 rises 0.7%",
           "url": "https://mlq.ai/news/anthropic-pares-loss-to-42-in-nasdaq-100-debut-as-sp-500-rises-07/"
-        }
-      ]
-    },
-    {
-      "id": "senate-passes-ai-chip-export-curbs-house-votes-monday-two-thirds-dec-21-2026",
-      "beat": "policy",
-      "headline": "Senate passes AI chip export curbs after the Nvidia scandal; the House takes them up Monday under a two-thirds rule",
-      "dek": "The package would require licenses for advanced chip sales to China and location checks on chips sold abroad. Nvidia rose 10.7% last week.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-21T06:53:00-05:00",
-      "updatedAt": "2026-12-21T06:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "The Senate passed an AI chip export package early Sunday by unanimous consent, per reports, after the defense bill it was attached to failed.",
-        "The House is listed to vote Monday on fast-track bills that bar amendments and need two-thirds support; reports differ on whether it is three bills or five.",
-        "Nvidia gained about 10.7% last week and was up about 2.6% before the bell, per The Company Chronicle."
-      ],
-      "whatHappened": [
-        "The Senate passed a package tightening U.S. export controls on advanced AI chips on Sunday, Dec. 20, according to France 24, CNBC and The Next Web, after the defense bill it had been attached to failed. Reports say it combines language from the AI Overwatch Act, the Chip Security Act and the MATCH Act. The Overwatch language would require a license for advanced chip exports to China and other countries of concern, the Chip Security Act would require location checks on chips sold abroad, and another provision would raise civil penalties for violations.",
-        "The House is listed to take up the chip bills on Monday under a fast-track process that bars amendments and requires two-thirds support, per StockAnalysis and IBTimes. Outlets disagree on whether the House list has three or five bills, and I found no vote result. The push follows the Nvidia diversion scandal, including Thursday's Senate Banking hearing with Commerce Secretary Howard Lutnick. Nvidia rose about 10.7% last week and about 2.6% before the bell Monday, per Chip Dispatch and The Company Chronicle."
-      ],
-      "background": [
-        "Export controls limit what U.S. companies can sell abroad. Congress is now writing the rules into law, which is harder for a future administration to reverse than a Commerce Department rule.",
-        "Fast-track votes in the House skip the usual amendment process, but they need two-thirds support, so the package needs a broad bipartisan majority."
-      ],
-      "whyItMatters": [
-        "Nvidia has said China is close to 10% of sales. Mandatory licenses and location checks would raise costs and could cut that revenue, which is why the stock reacts to each step."
-      ],
-      "views": [
-        {
-          "camp": "Tighten the rules",
-          "thesis": "Law should close the gaps the scandal exposed.",
-          "argument": "Location checks and license requirements make smuggling harder and bind future officials."
-        },
-        {
-          "camp": "Mind the cost to U.S. chipmakers",
-          "thesis": "Tough rules can hand China's market to rivals.",
-          "argument": "Nvidia's China sales support its investment, and a rigid statute is hard to adjust."
-        }
-      ],
-      "interview": {
-        "question": "The House votes on chip curbs today. How do you trade Nvidia?",
-        "answer": "My view is that I would not chase the premarket gain. The reason is that the vote could pass easily and still leave the stock exposed to the licensing rules. I'd change my mind if the House drops the license requirement or the vote fails.",
-        "followUp": {
-          "question": "Why does the two-thirds threshold matter?",
-          "answer": "It means the bills need many Democrats and Republicans, so a failure would signal real opposition."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "export controls",
-          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
-          "example": "Licenses for advanced chips bound for China."
-        },
-        {
-          "term": "unanimous consent",
-          "definition": "A Senate procedure where a measure passes if no senator objects.",
-          "example": "The package passed this way, per reports."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Dec 21",
-          "what": "The House vote and whether it reaches two-thirds."
-        },
-        {
-          "when": "Coming weeks",
-          "what": "Whether Alice Huang is indicted."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: AI trade in focus as Senate passes bill to tighten chip export controls",
-          "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
-        },
-        {
-          "name": "France 24: US Senate passes AI chip export control bill in wake of Nvidia scandal",
-          "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal"
-        },
-        {
-          "name": "StockAnalysis: House lines up fast-track votes on five chip export control bills",
-          "url": "https://stockanalysis.com/news/house-votes-five-chip-export-bills/"
-        },
-        {
-          "name": "The Next Web: US Senate passes AI chip export curbs, and the House may vote Monday",
-          "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
         }
       ]
     },
@@ -625,6 +488,120 @@
         {
           "name": "TLDR Daily News: Chip stocks pull back as Congress passes export bill, Nvidia falls 4% in premarket",
           "url": "https://tldrdailynews.com/news/business/markets/chip-stocks-pull-back-as-congress-passes-export-bill-nvidia-falls-4percent-in-premarket-i-2dui4nds"
+        }
+      ]
+    },
+    {
+      "id": "chip-selloff-snaps-sp-500-four-day-rally-nvidia-falls-4-6-percent-dec-22-2026",
+      "beat": "markets",
+      "headline": "Chip selloff snaps the S&P 500's four-day rally as Nvidia falls 4.6% after the 331-0 House vote on export curbs",
+      "dek": "The Nasdaq lost 1.08%, Cadence fell about 12% to 14%, and the Dow held flat. Most S&P 500 stocks rose, per one recap.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-22T16:53:00-05:00",
+      "updatedAt": "2026-12-22T16:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Closes: S&P 500 **7,318.07 (-0.42%)**, Nasdaq **24,745.98 (-1.08%)**, Dow **49,781.23 (-18.60, -0.04%)**, per CNBC and several recaps that fit Monday's closes.",
+        "Nvidia fell 4.6% and Cadence between about 12% and 13.9%, depending on the source, after Congress sent the chip export bill to Trump; the House vote was reported as 331-0.",
+        "The 10-year yield was reported just above 5%, and futures priced more than 80% odds of a January hike."
+      ],
+      "whatHappened": [
+        "Stocks fell on Tuesday, Dec. 22, as chip shares sold off after Congress sent a chip export-control bill to President Trump. The S&P 500 fell 31.09 points, or 0.42%, to 7,318.07, ending a four-day rally, the Nasdaq Composite fell 1.08% to 24,745.98 and the Dow lost 18.60 points to 49,781.23, per CNBC and recaps from The Company Chronicle and MLQ. Each fits Monday's closes. One recap says most S&P 500 stocks rose even so, so the drop was concentrated in chips and software tied to them.",
+        "Nvidia fell 4.6%, per The Company Chronicle. Cadence Design Systems fell between about 12% and 13.9%, depending on the source, and Synopsys about 8% intraday, with coverage tying the drop to China export risk, which was 16% of Cadence's third-quarter revenue per Benzinga. AMD was reported down about 7% in one roundup. The House passed the bill 331-0 on Monday, per FinanceFeeds and Yahoo, and reports differ on its name and on whether Trump will sign it. The 10-year Treasury yield was just above 5%, and futures priced more than 80% odds of a January rate hike. I did not find the consumer confidence release."
+      ],
+      "background": [
+        "Chip design software and equipment firms sell to chipmakers worldwide, so limits on what chipmakers can sell to China can reach them even when the bill does not name them.",
+        "A market can fall while most stocks rise when a few large, heavily weighted names drop together. Chips are a large part of the Nasdaq."
+      ],
+      "whyItMatters": [
+        "Wednesday's PCE report is next, with yields near 5% and hike odds above 80%. A chip rout plus a hot PCE reading would test the rally that lifted the S&P 500 about 6.6% in four sessions."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Nasdaq",
+          "move": "-1.08%",
+          "direction": "down"
+        },
+        {
+          "asset": "S&P 500",
+          "move": "-0.42%",
+          "direction": "down"
+        },
+        {
+          "asset": "Dow",
+          "move": "-0.04%",
+          "direction": "down"
+        },
+        {
+          "asset": "Nvidia",
+          "move": "-4.6%",
+          "direction": "down"
+        }
+      ],
+      "views": [
+        {
+          "camp": "A policy shock, not a break",
+          "thesis": "The bill was telegraphed, and most stocks held up.",
+          "argument": "The Dow barely moved and most S&P 500 members rose, so this is a sector adjustment."
+        },
+        {
+          "camp": "The AI trade has a new risk",
+          "thesis": "Law makes the restrictions harder to reverse.",
+          "argument": "Unanimous votes mean the policy has support, and the hit spread to software and equipment."
+        }
+      ],
+      "interview": {
+        "question": "Nvidia fell 4.6% on the bill. Do you buy the dip?",
+        "answer": "My view is that I would wait. The reason is that PCE tomorrow can move yields, and the bill's effective date and terms are unclear. I'd change my mind if Trump signs and the rules exempt existing contracts.",
+        "followUp": {
+          "question": "Why did Cadence fall more than Nvidia?",
+          "answer": "It had a smaller cushion and a large China share, and the market priced in demand risk for chip design."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "export controls",
+          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
+          "example": "Limits on advanced AI chips bound for China."
+        },
+        {
+          "term": "breadth",
+          "definition": "How many stocks take part in a market move.",
+          "example": "The index fell while most S&P 500 stocks rose."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed Dec 23",
+          "what": "PCE inflation and Q3 GDP at 8:30 a.m. ET."
+        },
+        {
+          "when": "This week",
+          "what": "Whether Trump signs the bill."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Stock market news for Dec. 22, 2026",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "The Company Chronicle: Most S&P 500 stocks rose, but a 4.6% chip selloff snapped the four-day rally",
+          "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+        },
+        {
+          "name": "MLQ: S&P 500 falls 0.4% as chip stocks slide",
+          "url": "https://mlq.ai/news/sp-500-falls-04-as-chip-stocks-slide-and-anthropic-drops-7/"
+        },
+        {
+          "name": "Benzinga: Why is Cadence Design Systems stock sinking Tuesday?",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64385093/why-is-cadence-design-systems-stock-sinking-tuesday"
+        },
+        {
+          "name": "FinanceFeeds: Nvidia stock $141, chip bill passes House 331-0, Trump next",
+          "url": "https://financefeeds.com/nvidia-nvda-stock-141-tuesday-house-passes-chip-export-package-331-0-trump-next-bull-150-bear-123/"
         }
       ]
     }

@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-22-pm",
+      "number": 123,
+      "editionType": "pm",
+      "publishedAt": "2026-12-22T16:53:00-05:00",
+      "lead": "Chip selloff snaps the S&P 500's four-day rally as Nvidia falls 4.6% after the 331-0 House vote on export curbs",
+      "stories": 5
+    },
+    {
       "id": "2026-12-22-am",
       "number": 122,
       "editionType": "am",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-11-30T06:54:00-05:00",
       "lead": "US futures point higher at the start of a full trading week as Asia surges and oil steadies",
       "stories": 5
-    },
-    {
-      "id": "2026-11-29-weekend",
-      "number": 83,
-      "editionType": "weekend",
-      "publishedAt": "2026-11-29T11:53:00-05:00",
-      "lead": "OPEC+ freezes oil output targets for the first quarter of 2027, putting off a full-year quota deal",
-      "stories": 4
     }
   ]
 }
