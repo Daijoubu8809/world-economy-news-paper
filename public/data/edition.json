@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-22-pm",
-  "number": 123,
-  "editionType": "pm",
-  "publishedAt": "2026-12-22T16:53:00-05:00",
-  "checkedAt": "2026-12-22T16:53:00-05:00",
-  "nextRunAt": "2026-12-23T06:52:00-05:00",
-  "lead": "chip-selloff-snaps-sp-500-four-day-rally-nvidia-falls-4-6-percent-dec-22-2026",
+  "id": "2026-12-23-am",
+  "number": 124,
+  "editionType": "am",
+  "publishedAt": "2026-12-23T06:53:00-05:00",
+  "checkedAt": "2026-12-23T06:53:00-05:00",
+  "nextRunAt": "2026-12-23T16:52:00-05:00",
+  "lead": "trump-noncommittal-on-signing-unanimous-chip-export-bill-well-see-dec-23-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** S&P 500 -0.42% to 7,318.07, Nasdaq -1.08%, Dow -0.04%.",
-      "**Chips:** Nvidia -4.6%; Cadence -12% to -14%.",
-      "**Congress:** the House passed the export bill 331-0, per reports; Trump's signature is pending.",
-      "**Next:** PCE and GDP Wednesday at 8:30 a.m. ET."
+      "**Washington:** Trump said 'we'll see' on signing the chip export bill, which passed 331-0 in the House.",
+      "**Data:** PCE and Q3 GDP at 8:30 a.m. ET; core PCE seen near 3.3% to 3.4%.",
+      "**Futures:** Dow up about 0.2%, S&P 500 little changed.",
+      "**Nvidia:** closed Tuesday down 4.6%."
     ],
-    "mood": "The wind swung to the west; the fleet waits on Wednesday's chart."
+    "mood": "The flags are still at half-mast over Washington; the fleet waits on the 8:30 bell."
   },
   "tape": {
     "asOf": "Tue close",
@@ -44,20 +44,21 @@
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Nvidia fell 4.6% as the 331-0 chip export bill went to Trump.",
+      "line": "Trump said 'we'll see' on signing the chip export bill.",
       "changed": true,
-      "storyId": "chip-selloff-snaps-sp-500-four-day-rally-nvidia-falls-4-6-percent-dec-22-2026"
+      "storyId": "trump-noncommittal-on-signing-unanimous-chip-export-bill-well-see-dec-23-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "No change: 10-year just above 5%; PCE due Wednesday.",
-      "changed": false
+      "line": "PCE and GDP due 8:30 a.m.; about 80% odds of a January hike.",
+      "changed": true,
+      "storyId": "pce-gdp-preview-core-pce-seen-3-4-gdp-4-3-percent-dec-23-2026"
     },
     {
       "id": "anthropic-index",
       "title": "Anthropic joins the Nasdaq-100",
-      "line": "No change: closed Monday down 4.2% at $148.50; I found no confirmed Tuesday close.",
+      "line": "No change: closed Monday down 4.2% at $148.50.",
       "changed": false,
       "storyId": "anthropic-jumps-12-8-to-record-155-07-before-monday-nasdaq-100-entry-dec-20-2026"
     },
@@ -69,21 +70,21 @@
     }
   ],
   "feature": {
-    "kind": "explainer",
-    "date": "2026-12-22",
-    "title": "Why a 5% 10-year yield matters for stocks",
+    "kind": "debate",
+    "date": "2026-12-23",
+    "title": "Should Trump sign the chip export bill?",
     "body": [
-      "The 10-year Treasury yield closed Monday at 5.01%, up from 4.98% on Friday. A round number like 5% gets headlines, but the effect on stocks comes from arithmetic.",
-      "A stock is worth the cash it will pay in the future, discounted to today. The higher the discount rate, the less future cash is worth now. For example, $100 received in 10 years is worth about $61.39 today at 5%, against $67.56 at 4%. Stocks whose profits lie far in the future, such as growth and AI companies, lose the most when the rate rises.",
-      "The yield is also the alternative. If a safe government bond pays 5%, investors can ask for more before they take stock risk. That is why a rising yield tends to pressure valuations, and why a market that rises into a 5% yield is doing something harder.",
-      "The Fed matters because it sets the short end of the curve. With January hike odds near 80% to 86% in recent reports, Wednesday's PCE inflation report can move the whole curve. A hot reading pushes yields up, and a soft one can bring them down.",
-      "What to watch: the level of the yield at the close, the 2-year yield (reported near 4.86%), and whether chip and growth stocks fall on days when yields rise. Watch both the direction and the size of the moves."
+      "The question: Congress passed a chip export-control bill 331-0 in the House and unanimously in the Senate, and Trump said 'we'll see' when asked if he will sign it. Reports say it limits his power to approve advanced chip sales to China. Should he sign?",
+      "The case for signing: the bill follows a smuggling scandal and a hearing in which senators from both parties pressed the Commerce Secretary. Supporters say statute is the only durable fix, because rules set by one administration can be loosened by the next. Location checks and congressional oversight of licenses make diversion harder, and the votes show that the case has no organized opponent in Congress.",
+      "The case against: the White House has pressed Congress to reject similar limits before, per earlier reports, arguing that the president needs flexibility in dealing with China. Critics say a rigid statute removes a bargaining chip, may hand China's market to non-U.S. rivals, and hits U.S. chipmakers and equipment suppliers, as Tuesday's selloff in Nvidia, Cadence and others showed.",
+      "What the margins mean: the votes exceed the two-thirds needed to override a veto, so a veto would likely delay rather than defeat the bill. That puts the real negotiation on whether the White House seeks changes to the license tiers first.",
+      "Your call: weigh a lasting limit on smuggling against flexibility with China. Which risk costs more, a loophole that lets chips leak or a rule that cannot bend?"
     ]
   },
   "numberOfDay": {
-    "value": "331-0",
-    "label": "The House vote on the chip export bill, per reports",
-    "why": "A unanimous vote shows how little political resistance the bill faces."
+    "value": "3.4%",
+    "label": "The forecast for core PCE inflation in the year to November, up from 3.3% (some previews say it holds)",
+    "why": "The Fed's preferred gauge could decide January's hike odds."
   },
   "calendar": [
     {
@@ -192,90 +193,6 @@
       ]
     },
     {
-      "id": "house-approves-ai-chip-export-controls-sends-package-to-trump-dec-21-2026",
-      "beat": "policy",
-      "headline": "House approves AI chip export controls, sending the Senate-passed package to Trump",
-      "dek": "The bundle gives Congress a role over advanced chip exports and adds tracking rules to fight smuggling. Chip-equipment stocks slid.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-21T16:53:00-05:00",
-      "updatedAt": "2026-12-21T16:53:00-05:00",
-      "readMinutes": 2,
-      "tldr": [
-        "The House approved the package Monday under a rule that needed two-thirds support; Reuters, via Yahoo, says it now goes to President Trump for his signature.",
-        "It bundles the AI OVERWATCH Act, the MATCH Act and the Chip Security Act, which the Senate passed unanimously early Sunday.",
-        "Chip-equipment makers fell as the House took up the bill, per Benzinga; I did not find the vote count."
-      ],
-      "whatHappened": [
-        "The House voted Monday, Dec. 21, to approve chip export-control legislation, according to a Reuters report republished by Yahoo. The package bundles the AI OVERWATCH Act, the MATCH Act and the Chip Security Act. Reuters says it would give Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling, and require U.S. allies to restrict more sales of chipmaking equipment to China. The Senate passed it by unanimous consent early Sunday, and the House considered it under suspension of the rules, which requires a two-thirds majority.",
-        "The bill now goes to President Trump. I did not find the vote tally, whether he has said he will sign, or an effective date. Benzinga reported that chip-equipment makers slid while the House took up the bill. The push followed the Nvidia diversion scandal and Lutnick's Senate hearing last Thursday."
-      ],
-      "background": [
-        "Export controls limit what U.S. firms can sell abroad. Writing them into law, rather than leaving them to the Commerce Department, makes them harder for a future administration to loosen.",
-        "Requiring allies to restrict chipmaking equipment sales would widen the effect beyond Nvidia to the equipment makers that supply Chinese factories."
-      ],
-      "whyItMatters": [
-        "If signed, the law could raise compliance costs for chipmakers and equipment makers and could cut China sales, the kind of risk that has made chip stocks react to each step."
-      ],
-      "views": [
-        {
-          "camp": "Lock the rules in law",
-          "thesis": "Statute closes the gaps the scandal exposed.",
-          "argument": "Chip tracking and congressional oversight make smuggling harder and bind future officials."
-        },
-        {
-          "camp": "Watch the cost to U.S. firms",
-          "thesis": "Rigid rules can push China's demand to rivals.",
-          "argument": "Equipment makers sold to China for years, and a statute is hard to adjust."
-        }
-      ],
-      "interview": {
-        "question": "The House passed the chip curbs. What do you do with chip stocks?",
-        "answer": "My view is that I would not add to equipment makers before the details are clear. The reason is that the allied-restriction piece could hit their China sales. I'd change my mind if the President signs and the rule text exempts existing contracts.",
-        "followUp": {
-          "question": "Why did equipment makers fall rather than Nvidia?",
-          "answer": "The bill's allied restriction on chipmaking tools targets their sales directly."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "export controls",
-          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
-          "example": "Licenses and tracking for advanced chips."
-        },
-        {
-          "term": "suspension of the rules",
-          "definition": "A House procedure that speeds a bill with limited debate and no amendments but needs two-thirds support.",
-          "example": "The chip package passed this way."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "This week",
-          "what": "Whether Trump signs the package."
-        },
-        {
-          "when": "Coming weeks",
-          "what": "Whether Alice Huang is indicted."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters via Yahoo: US House approves chips export-control legislation",
-          "url": "https://www.yahoo.com/news/politics/articles/us-house-representatives-approves-chips-213655396.html"
-        },
-        {
-          "name": "CNBC: AI chip export control bills up for House vote in Nvidia scandal's wake",
-          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-        },
-        {
-          "name": "Benzinga: Anthropic sinks in Nasdaq-100 debut, yields top 5%",
-          "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
-        }
-      ]
-    },
-    {
       "id": "sp-500-rises-4th-day-to-7349-16-10-year-yield-tops-5-anthropic-sinks-dec-21-2026",
       "beat": "markets",
       "headline": "S&P 500 rises a fourth day to 7,349.16 and the 10-year yield tops 5% as Anthropic sinks in its Nasdaq-100 debut",
@@ -378,116 +295,6 @@
         {
           "name": "TV News Check: Dow adds 225, Nasdaq climbs 129, S&P 500 gains 48",
           "url": "https://tvnewscheck.com/business/article/dow-adds-225-nasdaq-climbs-129-sp-500-gains-48/"
-        }
-      ]
-    },
-    {
-      "id": "nasdaq-futures-fall-1-percent-chip-export-bill-ai-jitters-dec-22-2026",
-      "beat": "markets",
-      "headline": "Nasdaq futures fall about 1% as the chip export bill rekindles AI jitters; Nvidia slips about 4% premarket and ASML 3%",
-      "dek": "Dow futures edged up while the 10-year Treasury yield held above 5%, ahead of consumer confidence and Wednesday's PCE.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-22T06:53:00-05:00",
-      "updatedAt": "2026-12-22T06:53:00-05:00",
-      "readMinutes": 2,
-      "tldr": [
-        "Early Tuesday, Nasdaq-100 futures were down about 1% (roughly 270 to 290 points), S&P 500 futures about 0.3% and Dow futures up about 0.2%, per Reuters via Yahoo and Invezz.",
-        "Reuters ties the slide to the House-passed chip export bill; ASML fell about 3% in Europe, and one outlet has Nvidia down about 4% premarket.",
-        "The 10-year Treasury yield was reported above 5%; one source says 5.02%, which I could not confirm."
-      ],
-      "whatHappened": [
-        "U.S. stock futures slipped on Tuesday, Dec. 22. Nasdaq-100 futures fell about 1%, or 270 to 290 points, and S&P 500 futures about 0.3%, while Dow futures rose about 0.2%, according to Reuters via Yahoo Finance and Invezz. Reuters said the chip export-control bill, which the House passed Monday, had rekindled AI jitters. Dutch-listed ASML fell about 3% in mid-morning trading, as analysts see the rules limiting sales of chipmaking equipment to China, and tldrdailynews has Nvidia down about 4% premarket. That is one outlet, and I did not see a second source for the Nvidia figure.",
-        "Yields stayed high: the 10-year Treasury was reported above 5%, after closing Monday at 5.01%, and a market preview warned that yields settling above 5% would limit stock gains. Brent crude was reported near $90.49, down 0.1%, with one report crediting higher Saudi exports for offsetting Hormuz concerns. The bill awaits President Trump's signature. Premarket moves can reverse by the open."
-      ],
-      "background": [
-        "Futures are contracts on an index that trade almost around the clock, so they show how the market is leaning before the regular session opens.",
-        "The rally rested on chips and AI. A rule that limits chip and equipment sales to China hits revenue expectations for those groups directly."
-      ],
-      "whyItMatters": [
-        "Four straight gains had pushed the S&P 500 to 7,349. If the chip slide holds at the open, it tests the rally while yields sit above 5%."
-      ],
-      "marketReaction": [
-        {
-          "asset": "Nasdaq-100 futures",
-          "move": "about -1%",
-          "direction": "down"
-        },
-        {
-          "asset": "S&P 500 futures",
-          "move": "about -0.3%",
-          "direction": "down"
-        },
-        {
-          "asset": "Dow futures",
-          "move": "about +0.2%",
-          "direction": "up"
-        },
-        {
-          "asset": "ASML",
-          "move": "about -3%",
-          "direction": "down"
-        }
-      ],
-      "views": [
-        {
-          "camp": "A pause, not a turn",
-          "thesis": "A one-day dip after four gains is normal.",
-          "argument": "The bill was widely expected, and Dow futures rose, which suggests rotation rather than panic."
-        },
-        {
-          "camp": "The AI trade is exposed",
-          "thesis": "Policy and 5% yields can reverse the leaders.",
-          "argument": "Chip leaders drove the rally, and the bill touches both chip and equipment sales."
-        }
-      ],
-      "interview": {
-        "question": "Nasdaq futures are down 1% on the chip bill. Do you buy the dip?",
-        "answer": "My view is that I would wait for the open. The reason is that premarket moves often reverse, and PCE on Wednesday is the larger risk. I'd change my mind if chips stabilize while yields fall.",
-        "followUp": {
-          "question": "Why did the Dow hold up better?",
-          "answer": "It has fewer chip stocks, so it is less exposed to this bill."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "futures",
-          "definition": "Contracts that track an index and trade nearly around the clock.",
-          "example": "Nasdaq-100 futures fell before Tuesday's open."
-        },
-        {
-          "term": "premarket",
-          "definition": "Trading before the regular session opens.",
-          "example": "Nvidia was reported down about 4% premarket."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Tue Dec 22",
-          "what": "The open, and consumer confidence at 10:00 a.m. ET."
-        },
-        {
-          "when": "Wed Dec 23",
-          "what": "PCE inflation and Q3 GDP."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Reuters via Yahoo: S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
-          "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"
-        },
-        {
-          "name": "Invezz: Nasdaq 100 futures plunge 290 points",
-          "url": "https://invezz.com/news/2026/12/22/nasdaq-100-futures-plunge-290-points-5-things-to-know-before-wall-street-opens/"
-        },
-        {
-          "name": "Investing.com: European stocks tick higher despite ASML slide",
-          "url": "https://za.investing.com/news/stock-market-news/european-stocks-tick-higher-with-gains-broadbased-despite-asml-slide-4640157"
-        },
-        {
-          "name": "TLDR Daily News: Chip stocks pull back as Congress passes export bill, Nvidia falls 4% in premarket",
-          "url": "https://tldrdailynews.com/news/business/markets/chip-stocks-pull-back-as-congress-passes-export-bill-nvidia-falls-4percent-in-premarket-i-2dui4nds"
         }
       ]
     },
@@ -602,6 +409,130 @@
         {
           "name": "FinanceFeeds: Nvidia stock $141, chip bill passes House 331-0, Trump next",
           "url": "https://financefeeds.com/nvidia-nvda-stock-141-tuesday-house-passes-chip-export-package-331-0-trump-next-bull-150-bear-123/"
+        }
+      ]
+    },
+    {
+      "id": "trump-noncommittal-on-signing-unanimous-chip-export-bill-well-see-dec-23-2026",
+      "beat": "policy",
+      "headline": "Trump is noncommittal on signing the chip export bill Congress passed unanimously: 'We'll see'",
+      "dek": "The bill would limit the administration's power to approve advanced chip sales to China. Nvidia fell 4.6% Tuesday on the bill.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-23T06:53:00-05:00",
+      "updatedAt": "2026-12-23T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Asked Tuesday whether he would sign the chip export bill, Trump said 'we'll see', per ABC News and CNBC; the White House did not say whether he would sign it.",
+        "The House passed it 331-0 and the Senate unanimously, margins far above the two-thirds needed to override a veto.",
+        "Reports say it would restrict the administration's power to authorize advanced chip exports to China, tighten smuggling safeguards and give Congress more oversight of licenses."
+      ],
+      "whatHappened": [
+        "President Trump left open whether he will sign the chip export-control bill that Congress passed Sunday and Monday. 'We'll see,' he said when asked on Tuesday, Dec. 22, according to ABC News and CNBC. The White House did not answer questions on whether he would sign. The House passed the bill 331-0 after the Senate approved it unanimously, per ABC News.",
+        "Reports describe a bill, called the Export Controls Modernization Act in some of them, that would restrict the administration's ability to authorize exports of advanced AI chips to China, strengthen smuggling safeguards and give Congress more oversight of export licensing. FinanceFeeds describes two chip tiers: a 'restricted' tier that would include Nvidia's Blackwell chips and a 'covered' tier that includes the older H200. Reports differ on the bill's name and exact contents, and I have not read the text. Nvidia fell 4.6% on Tuesday to about $134.93, per FinanceFeeds, which notes the bill is not law yet. I found no premarket coverage for Wednesday."
+      ],
+      "background": [
+        "A president has 10 days, excluding Sundays, to sign or veto a bill. A veto can be overridden by two-thirds of both chambers, and these votes exceeded that in the House and passed the Senate by unanimous consent.",
+        "Congress writing license limits into law would take away some of the room the executive branch has to approve or loosen chip sales to China."
+      ],
+      "whyItMatters": [
+        "Nvidia has said China is close to 10% of its sales. Whether the bill becomes law, and in what form, sets the rules for Nvidia, AMD and the equipment makers that fell Tuesday."
+      ],
+      "views": [
+        {
+          "camp": "Sign it",
+          "thesis": "A unanimous Congress and the smuggling scandal justify firm limits.",
+          "argument": "Location checks and oversight make rules harder to evade and harder for future officials to loosen."
+        },
+        {
+          "camp": "Keep flexibility",
+          "thesis": "The president needs room to bargain with China.",
+          "argument": "A rigid statute cannot be adjusted if talks change, and could cost U.S. firms the market."
+        }
+      ],
+      "interview": {
+        "question": "Trump said 'we'll see' on the chip bill. How do you position in Nvidia?",
+        "answer": "My view is that I would stay small until there is a signature or a veto. The reason is that the margins make an override likely, so the policy risk does not go away with a veto. I'd change my mind if the White House negotiates changes to the license tiers.",
+        "followUp": {
+          "question": "Why does a veto not remove the risk?",
+          "answer": "The votes already exceed the two-thirds needed to override a veto."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "veto override",
+          "definition": "A vote of two-thirds of both chambers that makes a bill law despite the president's veto.",
+          "example": "The chip bill's margins exceed that."
+        },
+        {
+          "term": "export controls",
+          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
+          "example": "Licenses for advanced AI chips bound for China."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "This week",
+          "what": "Whether Trump signs, vetoes or lets the bill sit."
+        },
+        {
+          "when": "Wed Dec 23",
+          "what": "PCE inflation and Q3 GDP at 8:30 a.m. ET."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Trump leaves open whether he'll sign AI chip export control bill",
+          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        },
+        {
+          "name": "ABC News: 'We'll see': Trump noncommittal on signing chip export control bill",
+          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+        },
+        {
+          "name": "ABC News: House unanimously passes chip export control package",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+        },
+        {
+          "name": "FinanceFeeds: Why Nvidia stock fell as the chip export bill waits on Trump",
+          "url": "https://financefeeds.com/why-nvidia-stock-fell-chip-export-bill-trump/"
+        }
+      ]
+    },
+    {
+      "id": "pce-gdp-preview-core-pce-seen-3-4-gdp-4-3-percent-dec-23-2026",
+      "beat": "fed-macro",
+      "headline": "PCE inflation and third-estimate Q3 GDP are due at 8:30 a.m. ET; core PCE is seen at 3.3% to 3.4%",
+      "dek": "The data lands with the 10-year yield near 5% and futures pricing about an 80% chance of a January hike.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-23T06:53:00-05:00",
+      "updatedAt": "2026-12-23T06:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Forecasts: headline PCE about 3.7% from 3.8%, core about 3.4% from 3.3% (some previews say it holds at 3.3%), monthly core about 0.2%.",
+        "The third estimate of Q3 GDP is expected to confirm 4.3% annualized growth."
+      ],
+      "whatHappened": [
+        "The November PCE report and the third estimate of Q3 GDP are due Wednesday, Dec. 23, at 8:30 a.m. ET, per Econoday-based previews cited by Investing.com and Admiral Markets. Headline PCE is forecast to slow to about 3.7% from 3.8% and core to rise to about 3.4% from 3.3%, though one preview expects core to hold at 3.3%. GDP is expected to stay at 4.3% annualized. Futures put the odds of a quarter-point January hike at about 80%. Stock futures were mixed early: Dow futures up about 0.2% and S&P 500 futures little changed. These are forecasts, not results; I will report the figures once they are published."
+      ],
+      "whyItMatters": [
+        "A core reading above forecast would support the January hike case and push yields up. A soft one could help stocks after the chip selloff."
+      ],
+      "sources": [
+        {
+          "name": "Investing.com: Key data and Fed signals to watch, PCE, GDP and jobless claims",
+          "url": "https://ng.investing.com/news/stock-market-news/key-data-and-fed-signals-to-watch-pce-gdp-and-jobless-claims-93CH-2871741"
+        },
+        {
+          "name": "Admiral Markets: US PCE and GDP preview, 23 December 2026",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026"
+        },
+        {
+          "name": "Invezz: Dow futures surge ahead of PCE data",
+          "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens"
         }
       ]
     }
