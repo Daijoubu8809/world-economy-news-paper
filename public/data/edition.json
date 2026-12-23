@@ -1,42 +1,42 @@
 {
   "version": 2,
-  "id": "2026-12-23-am",
-  "number": 124,
-  "editionType": "am",
-  "publishedAt": "2026-12-23T06:53:00-05:00",
-  "checkedAt": "2026-12-23T06:53:00-05:00",
-  "nextRunAt": "2026-12-23T16:52:00-05:00",
-  "lead": "trump-noncommittal-on-signing-unanimous-chip-export-bill-well-see-dec-23-2026",
+  "id": "2026-12-23-pm",
+  "number": 125,
+  "editionType": "pm",
+  "publishedAt": "2026-12-23T16:53:00-05:00",
+  "checkedAt": "2026-12-23T16:53:00-05:00",
+  "nextRunAt": "2026-12-24T06:52:00-05:00",
+  "lead": "dow-tops-50000-sp-500-7378-44-as-us-china-truce-is-extended-dec-23-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Washington:** Trump said 'we'll see' on signing the chip export bill, which passed 331-0 in the House.",
-      "**Data:** PCE and Q3 GDP at 8:30 a.m. ET; core PCE seen near 3.3% to 3.4%.",
-      "**Futures:** Dow up about 0.2%, S&P 500 little changed.",
-      "**Nvidia:** closed Tuesday down 4.6%."
+      "**Close:** S&P 500 +0.8% to 7,378.44, Nasdaq +1.1% to 25,028.96, Dow +0.7% to 50,106.46.",
+      "**Trade:** the U.S. and China extended their truce to July 10, 2027.",
+      "**Inflation:** core PCE rose to 3.4%; headline eased to 3.8%; Q3 GDP 4.3%.",
+      "**Oil:** fell about 3% on Trump's Iran comments."
     ],
-    "mood": "The flags are still at half-mast over Washington; the fleet waits on the 8:30 bell."
+    "mood": "A bright afternoon, with the barometer still high."
   },
   "tape": {
-    "asOf": "Tue close",
+    "asOf": "Wed close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "7,318.07",
-        "change": "-0.42%",
-        "direction": "down"
+        "value": "7,378.44",
+        "change": "+0.82%",
+        "direction": "up"
       },
       {
         "label": "Nasdaq",
-        "value": "24,745.98",
-        "change": "-1.08%",
-        "direction": "down"
+        "value": "25,028.96",
+        "change": "+1.14%",
+        "direction": "up"
       },
       {
         "label": "Dow",
-        "value": "49,781.23",
-        "change": "-0.04%",
-        "direction": "down"
+        "value": "50,106.46",
+        "change": "+0.65%",
+        "direction": "up"
       }
     ]
   },
@@ -44,14 +44,14 @@
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Trump said 'we'll see' on signing the chip export bill.",
-      "changed": true,
+      "line": "No change: Trump has not said whether he will sign the chip export bill.",
+      "changed": false,
       "storyId": "trump-noncommittal-on-signing-unanimous-chip-export-bill-well-see-dec-23-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "PCE and GDP due 8:30 a.m.; about 80% odds of a January hike.",
+      "line": "Core PCE rose to 3.4%, a three-year high; monthly core 0.2%.",
       "changed": true,
       "storyId": "pce-gdp-preview-core-pce-seen-3-4-gdp-4-3-percent-dec-23-2026"
     },
@@ -65,8 +65,16 @@
     {
       "id": "iran-hormuz",
       "title": "Iran, the blockade and oil",
-      "line": "No change: Brent near $90.",
-      "changed": false
+      "line": "Oil fell about 3% after Trump said no immediate Iran strikes.",
+      "changed": true,
+      "storyId": "dow-tops-50000-sp-500-7378-44-as-us-china-truce-is-extended-dec-23-2026"
+    },
+    {
+      "id": "us-china-truce",
+      "title": "The U.S.-China trade truce",
+      "line": "Extended six months to July 10, 2027.",
+      "changed": true,
+      "storyId": "us-china-extend-trade-truce-six-months-to-july-10-2027-dec-23-2026"
     }
   ],
   "feature": {
@@ -82,17 +90,11 @@
     ]
   },
   "numberOfDay": {
-    "value": "3.4%",
-    "label": "The forecast for core PCE inflation in the year to November, up from 3.3% (some previews say it holds)",
-    "why": "The Fed's preferred gauge could decide January's hike odds."
+    "value": "50,106",
+    "label": "The Dow's close, its first above 50,000 since Dec. 9",
+    "why": "A round number reached on a late truce headline."
   },
   "calendar": [
-    {
-      "date": "2026-12-23",
-      "time": "8:30 AM",
-      "label": "November PCE inflation and third-estimate Q3 GDP",
-      "why": "Core PCE expected about +0.2%; the next test for rates."
-    },
     {
       "date": "2026-12-24",
       "time": "1:00 PM",
@@ -103,7 +105,7 @@
       "date": "2027-01-27",
       "time": "All day",
       "label": "Fed meeting, per one futures report",
-      "why": "Markets price a quarter-point hike."
+      "why": "Markets priced a quarter-point hike before the PCE data."
     }
   ],
   "stories": [
@@ -189,112 +191,6 @@
         {
           "name": "MLQ: Anthropic pares loss to 4.2% in Nasdaq-100 debut as S&P 500 rises 0.7%",
           "url": "https://mlq.ai/news/anthropic-pares-loss-to-42-in-nasdaq-100-debut-as-sp-500-rises-07/"
-        }
-      ]
-    },
-    {
-      "id": "sp-500-rises-4th-day-to-7349-16-10-year-yield-tops-5-anthropic-sinks-dec-21-2026",
-      "beat": "markets",
-      "headline": "S&P 500 rises a fourth day to 7,349.16 and the 10-year yield tops 5% as Anthropic sinks in its Nasdaq-100 debut",
-      "dek": "Stocks extended their rally into a shortened Christmas week even as Treasury yields climbed and chip-equipment stocks slid.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-21T16:53:00-05:00",
-      "updatedAt": "2026-12-21T16:53:00-05:00",
-      "readMinutes": 2,
-      "tldr": [
-        "Closes per AP and CNBC: S&P 500 **7,349.16 (+0.7%)**, Nasdaq **25,017.28**, Dow **49,799.83 (+225.20, +0.45%)**.",
-        "The S&P 500 posted its best four-day winning stretch since April 2025, per CNBC.",
-        "The 10-year Treasury yield rose to 5.01% from 4.98% on Friday."
-      ],
-      "whatHappened": [
-        "U.S. stocks rose for a fourth straight day to start the shortened Christmas week. The S&P 500 gained about 48 points, or 0.7%, to 7,349.16, the Nasdaq Composite rose about 129 points to 25,017.28 and the Dow added 225.20 points to 49,799.83, per AP-based figures and CNBC. Each matches Friday's close plus the day's move. CNBC said it was the S&P 500's best four-day run since April 2025, and General Motors was the index's top performer.",
-        "The 10-year Treasury yield rose to 5.01% from 4.98% late Friday, per AP. Chip-equipment stocks slid as the House took up the export bill. Anthropic closed down about 4.2% at $148.50 in its first Nasdaq-100 session, after an intraday low about 11.9% below Friday's close; an earlier version of this story gave only intraday drops. Wednesday's PCE report is the next test for rates."
-      ],
-      "background": [
-        "A yield at or above 5% raises the return that safe bonds offer, which can pressure stock valuations, especially growth stocks.",
-        "Index funds buy at the close before a stock enters an index, so a stock can fall the first day the change takes effect once that demand is gone."
-      ],
-      "whyItMatters": [
-        "Stocks are rising against rising yields, which is hard to keep up. A hot PCE reading on Wednesday would add to the case for a January hike."
-      ],
-      "marketReaction": [
-        {
-          "asset": "S&P 500",
-          "move": "+0.7%",
-          "direction": "up"
-        },
-        {
-          "asset": "Nasdaq",
-          "move": "+0.5%",
-          "direction": "up"
-        },
-        {
-          "asset": "Dow",
-          "move": "+0.45%",
-          "direction": "up"
-        },
-        {
-          "asset": "10-yr yield",
-          "move": "5.01%",
-          "direction": "up"
-        }
-      ],
-      "views": [
-        {
-          "camp": "The rally has momentum",
-          "thesis": "Four up days and strong earnings keep buyers in control.",
-          "argument": "Breadth is solid and the market absorbed a 5% yield without selling off."
-        },
-        {
-          "camp": "Yields are the limit",
-          "thesis": "A 5% 10-year makes the move fragile.",
-          "argument": "The Fed's path is higher and thin holiday trading can exaggerate moves both ways."
-        }
-      ],
-      "interview": {
-        "question": "Stocks rose with the 10-year at 5%. Do you buy more before PCE?",
-        "answer": "My view is that I would hold. The reason is that Wednesday's PCE can move rate expectations, and holiday liquidity is thin. I'd change my mind if core PCE comes in soft and yields fall.",
-        "followUp": {
-          "question": "Why does the 10-year yield matter for stocks?",
-          "answer": "It is the benchmark for discounting future earnings, so higher yields lower present value."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "10-year yield",
-          "definition": "The annual return on the 10-year Treasury note, a benchmark for borrowing costs.",
-          "example": "It rose to 5.01% on Monday."
-        },
-        {
-          "term": "PCE",
-          "definition": "Personal consumption expenditures price index, the Fed's preferred inflation gauge.",
-          "example": "November's report is due Wednesday."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Tue Dec 22",
-          "what": "Consumer confidence at 10:00 a.m. ET."
-        },
-        {
-          "when": "Wed Dec 23",
-          "what": "PCE inflation and Q3 GDP."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: S&P 500 rises for a fourth session as tech stocks extend rally",
-          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
-        },
-        {
-          "name": "TV News Check: Dow adds 225, Nasdaq climbs 129, S&P 500 gains 48",
-          "url": "https://tvnewscheck.com/business/article/dow-adds-225-nasdaq-climbs-129-sp-500-gains-48/"
         }
       ]
     },
@@ -503,36 +399,182 @@
     {
       "id": "pce-gdp-preview-core-pce-seen-3-4-gdp-4-3-percent-dec-23-2026",
       "beat": "fed-macro",
-      "headline": "PCE inflation and third-estimate Q3 GDP are due at 8:30 a.m. ET; core PCE is seen at 3.3% to 3.4%",
-      "dek": "The data lands with the 10-year yield near 5% and futures pricing about an 80% chance of a January hike.",
+      "headline": "Core PCE rises to 3.4%, the highest since 2023, as headline inflation eases to 3.8%; Q3 GDP holds at 4.3%",
+      "dek": "Core came in above the Dow Jones consensus of 3.3%, though the monthly rise of 0.2% was softer than expected.",
       "importance": 4,
       "depth": "brief",
       "developing": false,
       "publishedAt": "2026-12-23T06:53:00-05:00",
-      "updatedAt": "2026-12-23T06:53:00-05:00",
+      "updatedAt": "2026-12-23T16:53:00-05:00",
       "readMinutes": 1,
       "tldr": [
-        "Forecasts: headline PCE about 3.7% from 3.8%, core about 3.4% from 3.3% (some previews say it holds at 3.3%), monthly core about 0.2%.",
-        "The third estimate of Q3 GDP is expected to confirm 4.3% annualized growth."
+        "November core PCE rose 3.4% from a year earlier, up from 3.3%, per Stockanalysis and CNBC; monthly core was 0.2%, below the 0.3% forecast.",
+        "Headline PCE eased to 3.8% from 3.9%; third-quarter GDP held at 4.3%, per two sources."
       ],
       "whatHappened": [
-        "The November PCE report and the third estimate of Q3 GDP are due Wednesday, Dec. 23, at 8:30 a.m. ET, per Econoday-based previews cited by Investing.com and Admiral Markets. Headline PCE is forecast to slow to about 3.7% from 3.8% and core to rise to about 3.4% from 3.3%, though one preview expects core to hold at 3.3%. GDP is expected to stay at 4.3% annualized. Futures put the odds of a quarter-point January hike at about 80%. Stock futures were mixed early: Dow futures up about 0.2% and S&P 500 futures little changed. These are forecasts, not results; I will report the figures once they are published."
+        "The November PCE report showed core prices up 3.4% over the year, the highest since November 2023, from 3.3% in October, per Stockanalysis. Core rose 0.2% on the month against a 0.3% forecast and 0.3% in October. Headline PCE was 3.8% year over year, down from 3.9%, and rose 0.1% on the month. CNBC reports the Dow Jones consensus for core was 3.3%, while Babypips says 3.4% matched its forecast, so sources differ on whether it beat. The third estimate of Q3 GDP held at 4.3% per Babypips and ANC Stock Investments; I did not find a third source. My morning preview gave a headline forecast of 3.7%, which was wrong; the actual was 3.8%. I did not find the market's reaction in January hike odds."
       ],
       "whyItMatters": [
-        "A core reading above forecast would support the January hike case and push yields up. A soft one could help stocks after the chip selloff."
+        "A three-year high in core inflation supports the Fed's hike case, though the soft monthly figure kept stocks from selling off."
       ],
       "sources": [
         {
-          "name": "Investing.com: Key data and Fed signals to watch, PCE, GDP and jobless claims",
-          "url": "https://ng.investing.com/news/stock-market-news/key-data-and-fed-signals-to-watch-pce-gdp-and-jobless-claims-93CH-2871741"
+          "name": "Stockanalysis: US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%",
+          "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
         },
         {
-          "name": "Admiral Markets: US PCE and GDP preview, 23 December 2026",
-          "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026"
+          "name": "CNBC: PCE inflation, November",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
         },
         {
-          "name": "Invezz: Dow futures surge ahead of PCE data",
-          "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens"
+          "name": "Babypips: US core PCE Nov. 2026 rose to 3.4% Y/Y; Q3 GDP holds at 4.3%",
+          "url": "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp"
+        }
+      ]
+    },
+    {
+      "id": "dow-tops-50000-sp-500-7378-44-as-us-china-truce-is-extended-dec-23-2026",
+      "beat": "markets",
+      "headline": "Dow closes above 50,000 as stocks rebound on a late US-China truce extension, despite a hotter core PCE",
+      "dek": "The S&P 500 rose 0.8% to 7,378.44 and the Nasdaq 1.1%, with chips recovering part of Tuesday's selloff and oil falling about 3%.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-23T16:53:00-05:00",
+      "updatedAt": "2026-12-23T16:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Closes per AP-based tallies: S&P 500 **7,378.44 (+0.8%)**, Nasdaq **25,028.96 (+1.1%)**, Dow **50,106.46 (+325.23, +0.7%)**; the Russell 2000 rose 0.5% to 2,688.78.",
+        "About 10 minutes before the close, Bessent said the U.S. and China had agreed to extend their trade truce six months, to July 10, 2027.",
+        "Core PCE rose to 3.4% in November, the highest since 2023 and above the Dow Jones consensus of 3.3%; oil fell about 3% and airlines rose."
+      ],
+      "whatHappened": [
+        "U.S. stocks rose on Wednesday, Dec. 23, led by tech. The S&P 500 gained 60.37 points, or 0.8%, to 7,378.44, its highest close since December, the Nasdaq Composite rose 282.98 points, or 1.1%, to 25,028.96, and the Dow added 325.23 points, or 0.7%, to 50,106.46, its first close above 50,000 since Dec. 9, per AP-based tallies and The Company Chronicle. Each fits Tuesday's close plus the day's move. Chips recovered part of Tuesday's selloff, and The Company Chronicle's headline has Nvidia up 4.4%. For the week, the S&P 500 is up about 1.1% from Friday's 7,301.33.",
+        "About 10 minutes before the close, Treasury Secretary Scott Bessent said the U.S. and China had agreed to extend their trade truce by six months, to July 10, 2027, which helped the late gains. Oil fell about 3% after Trump said there were no immediate plans for more military action against Iran, the dollar strengthened and preliminary data showed a U.S. crude stock build. Reports put Brent near $90.65 and WTI near $81.29, though outlets differ on the exact settlement. The PCE report showed core inflation rising to 3.4% from 3.3%, the highest since 2023, while headline eased to 3.8% from 3.9%. I did not find the 10-year yield at the close or any change in January hike odds."
+      ],
+      "background": [
+        "A trade truce is an agreement to hold off new tariffs and trade restrictions while talks continue. Extending it removes a deadline that markets feared.",
+        "Core PCE strips out food and energy and is the Fed's preferred inflation gauge. A rise to 3.4% is hotter than the consensus and supports the case for another hike."
+      ],
+      "whyItMatters": [
+        "The market rose on the truce even though inflation ran hot. That leaves the rally exposed to the Fed: January hike odds were near 80% before the data, and the yield sits near 5%."
+      ],
+      "marketReaction": [
+        {
+          "asset": "S&P 500",
+          "move": "+0.8%",
+          "direction": "up"
+        },
+        {
+          "asset": "Nasdaq",
+          "move": "+1.1%",
+          "direction": "up"
+        },
+        {
+          "asset": "Dow",
+          "move": "+0.7%",
+          "direction": "up"
+        },
+        {
+          "asset": "Oil",
+          "move": "about -3%",
+          "direction": "down"
+        }
+      ],
+      "views": [
+        {
+          "camp": "Good news is winning",
+          "thesis": "Trade relief and a chip rebound outweigh the inflation print.",
+          "argument": "Monthly core was 0.2%, below the 0.3% forecast, and growth held at 4.3%."
+        },
+        {
+          "camp": "The Fed is the risk",
+          "thesis": "Annual core at a three-year high keeps hikes on the table.",
+          "argument": "A yield near 5% and 3.4% core inflation limit how far stocks can rise."
+        }
+      ],
+      "interview": {
+        "question": "Core PCE hit 3.4% and the Dow topped 50,000. Do you buy?",
+        "answer": "My view is that I would not chase. The reason is that the late jump came from a headline, and the Fed can still hike in January. I'd change my mind if yields fall while stocks hold these levels.",
+        "followUp": {
+          "question": "Why did monthly core matter?",
+          "answer": "At 0.2% it was softer than the 0.3% expected, so the annual rise came from older months dropping out."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "core PCE",
+          "definition": "The personal consumption expenditures price index excluding food and energy, the Fed's preferred inflation gauge.",
+          "example": "It rose to 3.4% in the year to November."
+        },
+        {
+          "term": "trade truce",
+          "definition": "An agreement to pause new tariffs and restrictions while talks continue.",
+          "example": "The U.S.-China truce now runs to July 10, 2027."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Thu Dec 24",
+          "what": "NYSE closes at 1 p.m. ET."
+        },
+        {
+          "when": "This week",
+          "what": "Whether Trump signs the chip export bill."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance: How major US stock indexes fared Wednesday 12/23/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
+        },
+        {
+          "name": "The Company Chronicle: Stocks close higher, Nvidia bounces 4.4% and the Dow is back above 50,000",
+          "url": "https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026"
+        },
+        {
+          "name": "Global Eye 24: Oil falls about 3.5% on Wednesday 23 December",
+          "url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746"
+        },
+        {
+          "name": "CNBC: PCE inflation, November",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+        }
+      ]
+    },
+    {
+      "id": "us-china-extend-trade-truce-six-months-to-july-10-2027-dec-23-2026",
+      "beat": "world",
+      "headline": "US and China extend their trade truce six months, to July 10, 2027, Bessent and Greer say",
+      "dek": "The announcement came as Congress's chip export bill awaits Trump's signature. It did not say whether Beijing made concessions.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-23T16:53:00-05:00",
+      "updatedAt": "2026-12-23T16:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced a six-month extension in a joint statement on Wednesday.",
+        "Newsmax says it did not specify further Chinese concessions, and disputes over rare earth exports remain."
+      ],
+      "whatHappened": [
+        "The U.S. and China agreed to extend their trade truce by six months, to July 10, 2027, according to Axios, TRT World and Newsmax, citing a joint statement from Bessent and Greer on Dec. 23. The truce was originally set to expire Nov. 10, and an earlier extension in September pushed it to January. Axios notes the extension comes amid concern about a trade clash over legislation that would tighten China's access to advanced chips, and that Trump has not said whether he will sign it. Newsmax says the announcement did not say whether Beijing agreed to additional concessions, and rare earth export disputes remain. I did not read the statement itself."
+      ],
+      "whyItMatters": [
+        "A longer truce removes a near-term tariff risk and gave stocks a late lift, but the chip bill could test it."
+      ],
+      "sources": [
+        {
+          "name": "Axios: U.S. and China agree to extend trade truce by six months",
+          "url": "https://www.axios.com/2026/12/23/china-trade-truce-chips"
+        },
+        {
+          "name": "TRT World: US, China agree to extend trade truce by 6 months",
+          "url": "https://trtworld.com/article/6d6b402dad1c"
+        },
+        {
+          "name": "Newsmax: US, China extend trade truce by 6 months",
+          "url": "https://www.newsmax.com/world/globaltalk/china-trade-scott-bessent/2026/12/23/id/1280579/"
         }
       ]
     }
