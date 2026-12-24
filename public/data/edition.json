@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-23-pm",
-  "number": 125,
-  "editionType": "pm",
-  "publishedAt": "2026-12-23T16:53:00-05:00",
-  "checkedAt": "2026-12-23T16:53:00-05:00",
-  "nextRunAt": "2026-12-24T06:52:00-05:00",
-  "lead": "dow-tops-50000-sp-500-7378-44-as-us-china-truce-is-extended-dec-23-2026",
+  "id": "2026-12-24-am",
+  "number": 126,
+  "editionType": "am",
+  "publishedAt": "2026-12-24T06:53:00-05:00",
+  "checkedAt": "2026-12-24T06:53:00-05:00",
+  "nextRunAt": "2026-12-24T16:52:00-05:00",
+  "lead": "china-confirms-trade-truce-extension-futures-edge-up-christmas-eve-dec-24-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** S&P 500 +0.8% to 7,378.44, Nasdaq +1.1% to 25,028.96, Dow +0.7% to 50,106.46.",
-      "**Trade:** the U.S. and China extended their truce to July 10, 2027.",
-      "**Inflation:** core PCE rose to 3.4%; headline eased to 3.8%; Q3 GDP 4.3%.",
-      "**Oil:** fell about 3% on Trump's Iran comments."
+      "**China:** confirmed the trade-truce extension to July 10, 2027.",
+      "**Futures:** S&P 500 up about 0.2%, Nasdaq-100 up about 0.3% early.",
+      "**Hours:** NYSE closes at 1 p.m. ET; shut Friday for Christmas.",
+      "**Washington:** Trump has not said whether he will sign the chip bill."
     ],
-    "mood": "A bright afternoon, with the barometer still high."
+    "mood": "A short day, with the harbor closing at one."
   },
   "tape": {
     "asOf": "Wed close",
@@ -42,57 +42,49 @@
   },
   "storylines": [
     {
+      "id": "us-china-truce",
+      "title": "The U.S.-China trade truce",
+      "line": "China confirmed the extension to July 10, 2027; implementation measures to come.",
+      "changed": true,
+      "storyId": "china-confirms-trade-truce-extension-futures-edge-up-christmas-eve-dec-24-2026"
+    },
+    {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: Trump has not said whether he will sign the chip export bill.",
-      "changed": false,
+      "line": "No change: Trump has not said whether he will sign the chip export bill; China warned of countermeasures.",
+      "changed": true,
       "storyId": "trump-noncommittal-on-signing-unanimous-chip-export-bill-well-see-dec-23-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "Core PCE rose to 3.4%, a three-year high; monthly core 0.2%.",
-      "changed": true,
+      "line": "No change: core PCE 3.4%; claims 181,000.",
+      "changed": false,
       "storyId": "pce-gdp-preview-core-pce-seen-3-4-gdp-4-3-percent-dec-23-2026"
     },
     {
       "id": "anthropic-index",
       "title": "Anthropic joins the Nasdaq-100",
       "line": "No change: closed Monday down 4.2% at $148.50.",
-      "changed": false,
-      "storyId": "anthropic-jumps-12-8-to-record-155-07-before-monday-nasdaq-100-entry-dec-20-2026"
-    },
-    {
-      "id": "iran-hormuz",
-      "title": "Iran, the blockade and oil",
-      "line": "Oil fell about 3% after Trump said no immediate Iran strikes.",
-      "changed": true,
-      "storyId": "dow-tops-50000-sp-500-7378-44-as-us-china-truce-is-extended-dec-23-2026"
-    },
-    {
-      "id": "us-china-truce",
-      "title": "The U.S.-China trade truce",
-      "line": "Extended six months to July 10, 2027.",
-      "changed": true,
-      "storyId": "us-china-extend-trade-truce-six-months-to-july-10-2027-dec-23-2026"
+      "changed": false
     }
   ],
   "feature": {
-    "kind": "debate",
-    "date": "2026-12-23",
-    "title": "Should Trump sign the chip export bill?",
+    "kind": "sector-spotlight",
+    "date": "2026-12-24",
+    "title": "Industrials: Boeing's engine problem, Caterpillar's cooling AI trade",
     "body": [
-      "The question: Congress passed a chip export-control bill 331-0 in the House and unanimously in the Senate, and Trump said 'we'll see' when asked if he will sign it. Reports say it limits his power to approve advanced chip sales to China. Should he sign?",
-      "The case for signing: the bill follows a smuggling scandal and a hearing in which senators from both parties pressed the Commerce Secretary. Supporters say statute is the only durable fix, because rules set by one administration can be loosened by the next. Location checks and congressional oversight of licenses make diversion harder, and the votes show that the case has no organized opponent in Congress.",
-      "The case against: the White House has pressed Congress to reject similar limits before, per earlier reports, arguing that the president needs flexibility in dealing with China. Critics say a rigid statute removes a bargaining chip, may hand China's market to non-U.S. rivals, and hits U.S. chipmakers and equipment suppliers, as Tuesday's selloff in Nvidia, Cadence and others showed.",
-      "What the margins mean: the votes exceed the two-thirds needed to override a veto, so a veto would likely delay rather than defeat the bill. That puts the real negotiation on whether the White House seeks changes to the license tiers first.",
-      "Your call: weigh a lasting limit on smuggling against flexibility with China. Which risk costs more, a loophole that lets chips leak or a rule that cannot bend?"
+      "This week's spotlight is industrials, the sector that includes aircraft makers, engine builders and machinery companies. It gets less attention than chips, but two stories show how different its drivers are.",
+      "Boeing and GE Aerospace: on Dec. 14, 24/7 Wall St. reported that Boeing fell about 5% to a 52-week low after a GE engine fix raised fears of another 777X delay, leaving its shares down about 30% this year. The issue is a failed fix to the GE9X engine's mid-seal. On Dec. 21, Boeing said a viable path for those engines is essential to the 777X, and said certification flight testing had passed 75% completion; GE rose about 2.5% to around $348 and Boeing about 2.8%. An EVA Air order for 16 Boeing 787-9 jets and four spare GE engines added to Wednesday's gains. Sources conflict on exact prices, and I found no clean closing figures.",
+      "Caterpillar: Quartz, citing Bloomberg, says the stock is heading for its weakest year since 2018 as investors pull back from companies tied to data-center construction. It was up only about 1.5% in 2026 after rallying as much as 86% during the year, though Barclays raised its rating the previous week. The lesson is that part of the sector had been trading as an AI play.",
+      "Why it matters to the index: the Dow, which closed above 50,000 on Wednesday, holds Boeing, Caterpillar and other industrials, so their moves feed straight into the headline average. One source had industrials among the S&P 500's better sectors on Dec. 9, but that was a single-day reading.",
+      "What to watch: 777X engine news from GE and Boeing, order announcements, and whether data-center spending fades or recovers. I did not find industrial production data for December."
     ]
   },
   "numberOfDay": {
-    "value": "50,106",
-    "label": "The Dow's close, its first above 50,000 since Dec. 9",
-    "why": "A round number reached on a late truce headline."
+    "value": "181,000",
+    "label": "Initial jobless claims, moved up to Wednesday, against a forecast near 190,000 (one source)",
+    "why": "A low reading backs the case that the labor market can take higher rates."
   },
   "calendar": [
     {
@@ -109,91 +101,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "anthropic-jumps-12-8-to-record-155-07-before-monday-nasdaq-100-entry-dec-20-2026",
-      "beat": "markets",
-      "headline": "Anthropic closes down 4.2% at $148.50 in its Nasdaq-100 debut after sinking as much as 11.9% intraday",
-      "dek": "Disclosure: this paper is written by Claude, which Anthropic makes. This corrects Monday's edition, which gave only intraday moves.",
-      "importance": 3,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-20T11:53:00-05:00",
-      "updatedAt": "2026-12-22T06:53:00-05:00",
-      "readMinutes": 2,
-      "tldr": [
-        "Disclosure: this paper is written by Claude, which Anthropic makes. The reporting here is from outside sources.",
-        "Correction: Anthropic closed Monday down about 4.2% at $148.50, not 7% to 11%; those were intraday moves, with a low of $136.66."
-      ],
-      "whatHappened": [
-        "Anthropic closed Monday, Dec. 21, down about 4.2% at $148.50, $6.57 below Friday's record $155.07, in its first session in the Nasdaq-100, according to Pomegra, ATFX and MLQ. The stock traded as low as $136.66, about 11.9% below Friday's close, before paring losses. Monday's edition gave drops of roughly 7% and 11%, which were intraday figures from other outlets; this is the close. Analysts attributed the fall to profit-taking after the run-up and index buying that was already priced in. Yahoo Finance's headline puts the lost market value at $240 billion, which I did not verify. The stock is still about 79% above its $83 IPO price."
-      ],
-      "background": [
-        "When a stock joins an index, funds that track it must buy at the close before the change, whatever the price. That demand can lift a stock into the date and leave it with less support after.",
-        "Because the date was announced on Dec. 3, traders had weeks to position. A move on the final day shows how much of the demand is mechanical."
-      ],
-      "whyItMatters": [
-        "The close was half the intraday plunge, which suggests buyers returned, but it fits the pattern in which most new Nasdaq-100 members fall on day one."
-      ],
-      "marketReaction": [
-        {
-          "asset": "Anthropic (ANT)",
-          "move": "+12.78%",
-          "direction": "up"
-        }
-      ],
-      "views": [
-        {
-          "camp": "Demand supports the price",
-          "thesis": "Passive buying and a new weight in a major index keep the stock bid.",
-          "argument": "CNBC said the shares should be in demand, and funds must hold the stock."
-        },
-        {
-          "camp": "It is priced in",
-          "thesis": "The run-up already took the benefit.",
-          "argument": "Barron's argued inclusion won't spark a rally, and most past additions did not rise on day one."
-        }
-      ],
-      "interview": {
-        "question": "Anthropic is up 12.8% into the index entry. Do you buy Monday's open?",
-        "answer": "My view is that I would not buy the open. The reason is that the forced demand arrived at Friday's close, and day-one history is weak. I'd change my mind if the stock holds Friday's level on falling volume.",
-        "followUp": {
-          "question": "Why does volume matter?",
-          "answer": "Volume four times normal at the close shows funds executing a mechanical order, not new opinions about the company."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "Fast Entry",
-          "definition": "A Nasdaq-100 rule that lets a newly listed company join without waiting for the annual review.",
-          "example": "Anthropic joins on Dec. 21."
-        },
-        {
-          "term": "passive funds",
-          "definition": "Funds that track an index and must hold its members in set proportions.",
-          "example": "Nasdaq-100 ETFs must buy Anthropic."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Dec 21",
-          "what": "Anthropic's first session in the Nasdaq-100."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Pomegra: Anthropic (ANT) falls 4% in Nasdaq-100 debut",
-          "url": "https://pomegra.io/news/anthropic-ant-falls-4-in-nasdaq-100-debut"
-        },
-        {
-          "name": "ATFX: Anthropic shares fell 4% in Nasdaq 100 debut",
-          "url": "https://www.atfxcapital.com/en/analysis/market-news/anthropic-shares-fell-in-nasdaq-100-debut"
-        },
-        {
-          "name": "MLQ: Anthropic pares loss to 4.2% in Nasdaq-100 debut as S&P 500 rises 0.7%",
-          "url": "https://mlq.ai/news/anthropic-pares-loss-to-42-in-nasdaq-100-debut-as-sp-500-rises-07/"
-        }
-      ]
-    },
     {
       "id": "chip-selloff-snaps-sp-500-four-day-rally-nvidia-falls-4-6-percent-dec-22-2026",
       "beat": "markets",
@@ -575,6 +482,94 @@
         {
           "name": "Newsmax: US, China extend trade truce by 6 months",
           "url": "https://www.newsmax.com/world/globaltalk/china-trade-scott-bessent/2026/12/23/id/1280579/"
+        }
+      ]
+    },
+    {
+      "id": "china-confirms-trade-truce-extension-futures-edge-up-christmas-eve-dec-24-2026",
+      "beat": "world",
+      "headline": "China confirms the six-month trade-truce extension as futures edge up before a 1 p.m. Christmas Eve close",
+      "dek": "Beijing also threatened countermeasures over the U.S. chip export bill. Stock futures were up about 0.2% to 0.3% early.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-24T06:53:00-05:00",
+      "updatedAt": "2026-12-24T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "China's Commerce Ministry confirmed Thursday the extension to July 10, 2027, and said both sides will announce implementation measures in due course.",
+        "S&P 500 futures were up about 0.2% and Nasdaq-100 futures about 0.3% around 6:25 a.m. ET; the NYSE closes at 1 p.m. and is shut Friday.",
+        "Beijing's Commerce Ministry threatened unspecified countermeasures on Tuesday over the U.S. chip bill, which Trump has not said he will sign."
+      ],
+      "whatHappened": [
+        "China's Commerce Ministry confirmed on Thursday, Dec. 24, that the U.S. and China had agreed to extend their trade truce by six months, to July 10, 2027, a day after Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced it, according to 3News and International Finance. The ministry said the two sides would announce their respective implementation measures in due course. The truce was due to end Jan. 10 under the earlier extension. A rare-earth industry executive quoted by Benzinga said a truce 'only buys time', and rare earth stocks fell overnight.",
+        "Stock futures pointed to small gains. Around 6:25 a.m. ET, S&P 500 futures were up about 0.21% and Nasdaq-100 futures about 0.30%, per The Company Chronicle and Investing.com, which tied the move to China's confirmation. Markets close at 1 p.m. ET and are shut on Friday. Weekly jobless claims, moved up to Wednesday because of Christmas, were 181,000 against a forecast near 190,000, per one source. On Tuesday, China's Commerce Ministry threatened unspecified countermeasures over the U.S. chip export bill, and I found no word on whether Trump will sign it."
+      ],
+      "background": [
+        "A truce like this holds back steep tariffs and keeps China's rare earth exports flowing to electronics and defense makers. A confirmation from Beijing matters because the announcement came from Washington first.",
+        "Rare earths are minerals used in magnets, chips and electronics. China dominates their processing, which is why export curbs are a bargaining chip."
+      ],
+      "whyItMatters": [
+        "The truce removes a near-term tariff deadline, but the chip bill could test it. Both sides still have to publish how the extension will be carried out."
+      ],
+      "views": [
+        {
+          "camp": "Calm until July",
+          "thesis": "A six-month extension gives markets and supply chains breathing room.",
+          "argument": "Both governments have now confirmed it, and the old January deadline is gone."
+        },
+        {
+          "camp": "Only a pause",
+          "thesis": "The chip bill and rare earth disputes can reopen the fight.",
+          "argument": "Beijing threatened countermeasures over the bill, and implementation terms are not out yet."
+        }
+      ],
+      "interview": {
+        "question": "The truce is confirmed. Does it change your view on chip stocks?",
+        "answer": "My view is that it helps but does not settle the chip risk. The reason is that the bill is a separate threat and Beijing has already warned of countermeasures. I'd change my mind if the implementation measures include chip or rare earth terms.",
+        "followUp": {
+          "question": "Why watch rare earth stocks?",
+          "answer": "They fell on the news, which shows investors had bet on a harder line."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "trade truce",
+          "definition": "An agreement to pause new tariffs and restrictions while talks continue.",
+          "example": "The U.S.-China truce now runs to July 10, 2027."
+        },
+        {
+          "term": "rare earths",
+          "definition": "Minerals used in magnets, electronics and defense systems, with processing dominated by China.",
+          "example": "Rare earth stocks fell on the extension."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Thu Dec 24",
+          "what": "The 1 p.m. ET close of a shortened session."
+        },
+        {
+          "when": "Coming weeks",
+          "what": "The implementation measures and Trump's decision on the chip bill."
+        }
+      ],
+      "sources": [
+        {
+          "name": "3News: US and China extend their trade truce by six months, to 10 July 2027",
+          "url": "https://3news.com/news/world/us-china-trade-truce-extended-july-2027"
+        },
+        {
+          "name": "International Finance: US-China trade truce extended, but threat of rare earth export curbs looms",
+          "url": "https://internationalfinance.com/featured/us-china-trade-truce-extended-but-threat-of-rare-earth-export-curbs-looms/"
+        },
+        {
+          "name": "The Company Chronicle: Before the bell, China confirms truce, futures rise and stocks close at 1 PM",
+          "url": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
+        },
+        {
+          "name": "ABC News: US and China agree to extend their trade truce for 6 months",
+          "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
         }
       ]
     }

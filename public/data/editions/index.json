@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-24-am",
+      "number": 126,
+      "editionType": "am",
+      "publishedAt": "2026-12-24T06:53:00-05:00",
+      "lead": "China confirms the six-month trade-truce extension as futures edge up before a 1 p.m. Christmas Eve close",
+      "stories": 6
+    },
+    {
       "id": "2026-12-23-pm",
       "number": 125,
       "editionType": "pm",
@@ -310,14 +318,6 @@
       "editionType": "pm",
       "publishedAt": "2026-12-01T16:53:00-05:00",
       "lead": "Stocks rise for a third straight session as Nvidia leads; S&P 500 closes at 7,404.20, Nasdaq at 24,800.05",
-      "stories": 4
-    },
-    {
-      "id": "2026-12-01-am",
-      "number": 86,
-      "editionType": "am",
-      "publishedAt": "2026-12-01T06:54:00-05:00",
-      "lead": "Huang sits for closed-door House interviews today on China chip access; Nvidia's counsel goes Wednesday",
       "stories": 4
     }
   ]
