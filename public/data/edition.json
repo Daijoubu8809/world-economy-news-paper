@@ -1,59 +1,59 @@
 {
   "version": 2,
-  "id": "2026-12-24-am",
-  "number": 126,
-  "editionType": "am",
-  "publishedAt": "2026-12-24T06:53:00-05:00",
-  "checkedAt": "2026-12-24T06:53:00-05:00",
-  "nextRunAt": "2026-12-24T16:52:00-05:00",
-  "lead": "china-confirms-trade-truce-extension-futures-edge-up-christmas-eve-dec-24-2026",
+  "id": "2026-12-24-pm",
+  "number": 127,
+  "editionType": "pm",
+  "publishedAt": "2026-12-24T16:53:00-05:00",
+  "checkedAt": "2026-12-24T16:53:00-05:00",
+  "nextRunAt": "2026-12-25T06:52:00-05:00",
+  "lead": "trump-says-he-will-sign-chip-export-bill-after-trade-war-warning-dec-24-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**China:** confirmed the trade-truce extension to July 10, 2027.",
-      "**Futures:** S&P 500 up about 0.2%, Nasdaq-100 up about 0.3% early.",
-      "**Hours:** NYSE closes at 1 p.m. ET; shut Friday for Christmas.",
-      "**Washington:** Trump has not said whether he will sign the chip bill."
+      "**Policy:** Trump says he will sign the chip export bill and not veto it.",
+      "**Close:** Dow +0.86% to 50,539.15, S&P 500 +0.71% to about 7,431, Nasdaq +0.63% to 25,187.15.",
+      "**Breadth:** all 11 sectors rose.",
+      "**Next:** markets closed Friday; reopen Monday."
     ],
-    "mood": "A short day, with the harbor closing at one."
+    "mood": "Lanterns lit on a short day; the harbor is shut till Monday."
   },
   "tape": {
-    "asOf": "Wed close",
+    "asOf": "Thu close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "7,378.44",
-        "change": "+0.82%",
+        "value": "7,431",
+        "change": "+0.71%",
         "direction": "up"
       },
       {
         "label": "Nasdaq",
-        "value": "25,028.96",
-        "change": "+1.14%",
+        "value": "25,187.15",
+        "change": "+0.63%",
         "direction": "up"
       },
       {
         "label": "Dow",
-        "value": "50,106.46",
-        "change": "+0.65%",
+        "value": "50,539.15",
+        "change": "+0.86%",
         "direction": "up"
       }
     ]
   },
   "storylines": [
     {
-      "id": "us-china-truce",
-      "title": "The U.S.-China trade truce",
-      "line": "China confirmed the extension to July 10, 2027; implementation measures to come.",
-      "changed": true,
-      "storyId": "china-confirms-trade-truce-extension-futures-edge-up-christmas-eve-dec-24-2026"
-    },
-    {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: Trump has not said whether he will sign the chip export bill; China warned of countermeasures.",
+      "line": "Trump says he will sign the chip export bill; no signing yet.",
       "changed": true,
-      "storyId": "trump-noncommittal-on-signing-unanimous-chip-export-bill-well-see-dec-23-2026"
+      "storyId": "trump-says-he-will-sign-chip-export-bill-after-trade-war-warning-dec-24-2026"
+    },
+    {
+      "id": "us-china-truce",
+      "title": "The U.S.-China trade truce",
+      "line": "No change: extended to July 10, 2027; China protested the chip bill.",
+      "changed": false,
+      "storyId": "china-confirms-trade-truce-extension-futures-edge-up-christmas-eve-dec-24-2026"
     },
     {
       "id": "fed-december",
@@ -65,7 +65,7 @@
     {
       "id": "anthropic-index",
       "title": "Anthropic joins the Nasdaq-100",
-      "line": "No change: closed Monday down 4.2% at $148.50.",
+      "line": "No change since Monday's 4.2% drop to $148.50.",
       "changed": false
     }
   ],
@@ -82,16 +82,22 @@
     ]
   },
   "numberOfDay": {
-    "value": "181,000",
-    "label": "Initial jobless claims, moved up to Wednesday, against a forecast near 190,000 (one source)",
-    "why": "A low reading backs the case that the labor market can take higher rates."
+    "value": "9 in 10",
+    "label": "S&P 500 stocks that rose on Christmas Eve, per one report",
+    "why": "Broad gains in a shortened session."
   },
   "calendar": [
     {
-      "date": "2026-12-24",
-      "time": "1:00 PM",
-      "label": "NYSE closes early; closed Dec. 25",
-      "why": "Thin holiday liquidity."
+      "date": "2026-12-25",
+      "time": "All day",
+      "label": "U.S. markets closed for Christmas",
+      "why": "Trading resumes Monday, Dec. 28."
+    },
+    {
+      "date": "2027-01-01",
+      "time": "All day",
+      "label": "Reported deadline for Trump to sign or veto the chip bill",
+      "why": "Per one outlet; he says he will sign."
     },
     {
       "date": "2027-01-27",
@@ -101,120 +107,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "chip-selloff-snaps-sp-500-four-day-rally-nvidia-falls-4-6-percent-dec-22-2026",
-      "beat": "markets",
-      "headline": "Chip selloff snaps the S&P 500's four-day rally as Nvidia falls 4.6% after the 331-0 House vote on export curbs",
-      "dek": "The Nasdaq lost 1.08%, Cadence fell about 12% to 14%, and the Dow held flat. Most S&P 500 stocks rose, per one recap.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-22T16:53:00-05:00",
-      "updatedAt": "2026-12-22T16:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Closes: S&P 500 **7,318.07 (-0.42%)**, Nasdaq **24,745.98 (-1.08%)**, Dow **49,781.23 (-18.60, -0.04%)**, per CNBC and several recaps that fit Monday's closes.",
-        "Nvidia fell 4.6% and Cadence between about 12% and 13.9%, depending on the source, after Congress sent the chip export bill to Trump; the House vote was reported as 331-0.",
-        "The 10-year yield was reported just above 5%, and futures priced more than 80% odds of a January hike."
-      ],
-      "whatHappened": [
-        "Stocks fell on Tuesday, Dec. 22, as chip shares sold off after Congress sent a chip export-control bill to President Trump. The S&P 500 fell 31.09 points, or 0.42%, to 7,318.07, ending a four-day rally, the Nasdaq Composite fell 1.08% to 24,745.98 and the Dow lost 18.60 points to 49,781.23, per CNBC and recaps from The Company Chronicle and MLQ. Each fits Monday's closes. One recap says most S&P 500 stocks rose even so, so the drop was concentrated in chips and software tied to them.",
-        "Nvidia fell 4.6%, per The Company Chronicle. Cadence Design Systems fell between about 12% and 13.9%, depending on the source, and Synopsys about 8% intraday, with coverage tying the drop to China export risk, which was 16% of Cadence's third-quarter revenue per Benzinga. AMD was reported down about 7% in one roundup. The House passed the bill 331-0 on Monday, per FinanceFeeds and Yahoo, and reports differ on its name and on whether Trump will sign it. The 10-year Treasury yield was just above 5%, and futures priced more than 80% odds of a January rate hike. I did not find the consumer confidence release."
-      ],
-      "background": [
-        "Chip design software and equipment firms sell to chipmakers worldwide, so limits on what chipmakers can sell to China can reach them even when the bill does not name them.",
-        "A market can fall while most stocks rise when a few large, heavily weighted names drop together. Chips are a large part of the Nasdaq."
-      ],
-      "whyItMatters": [
-        "Wednesday's PCE report is next, with yields near 5% and hike odds above 80%. A chip rout plus a hot PCE reading would test the rally that lifted the S&P 500 about 6.6% in four sessions."
-      ],
-      "marketReaction": [
-        {
-          "asset": "Nasdaq",
-          "move": "-1.08%",
-          "direction": "down"
-        },
-        {
-          "asset": "S&P 500",
-          "move": "-0.42%",
-          "direction": "down"
-        },
-        {
-          "asset": "Dow",
-          "move": "-0.04%",
-          "direction": "down"
-        },
-        {
-          "asset": "Nvidia",
-          "move": "-4.6%",
-          "direction": "down"
-        }
-      ],
-      "views": [
-        {
-          "camp": "A policy shock, not a break",
-          "thesis": "The bill was telegraphed, and most stocks held up.",
-          "argument": "The Dow barely moved and most S&P 500 members rose, so this is a sector adjustment."
-        },
-        {
-          "camp": "The AI trade has a new risk",
-          "thesis": "Law makes the restrictions harder to reverse.",
-          "argument": "Unanimous votes mean the policy has support, and the hit spread to software and equipment."
-        }
-      ],
-      "interview": {
-        "question": "Nvidia fell 4.6% on the bill. Do you buy the dip?",
-        "answer": "My view is that I would wait. The reason is that PCE tomorrow can move yields, and the bill's effective date and terms are unclear. I'd change my mind if Trump signs and the rules exempt existing contracts.",
-        "followUp": {
-          "question": "Why did Cadence fall more than Nvidia?",
-          "answer": "It had a smaller cushion and a large China share, and the market priced in demand risk for chip design."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "export controls",
-          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
-          "example": "Limits on advanced AI chips bound for China."
-        },
-        {
-          "term": "breadth",
-          "definition": "How many stocks take part in a market move.",
-          "example": "The index fell while most S&P 500 stocks rose."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Wed Dec 23",
-          "what": "PCE inflation and Q3 GDP at 8:30 a.m. ET."
-        },
-        {
-          "when": "This week",
-          "what": "Whether Trump signs the bill."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Stock market news for Dec. 22, 2026",
-          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "The Company Chronicle: Most S&P 500 stocks rose, but a 4.6% chip selloff snapped the four-day rally",
-          "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
-        },
-        {
-          "name": "MLQ: S&P 500 falls 0.4% as chip stocks slide",
-          "url": "https://mlq.ai/news/sp-500-falls-04-as-chip-stocks-slide-and-anthropic-drops-7/"
-        },
-        {
-          "name": "Benzinga: Why is Cadence Design Systems stock sinking Tuesday?",
-          "url": "https://www.benzinga.com/markets/tech/26/12/64385093/why-is-cadence-design-systems-stock-sinking-tuesday"
-        },
-        {
-          "name": "FinanceFeeds: Nvidia stock $141, chip bill passes House 331-0, Trump next",
-          "url": "https://financefeeds.com/nvidia-nvda-stock-141-tuesday-house-passes-chip-export-package-331-0-trump-next-bull-150-bear-123/"
-        }
-      ]
-    },
     {
       "id": "trump-noncommittal-on-signing-unanimous-chip-export-bill-well-see-dec-23-2026",
       "beat": "policy",
@@ -570,6 +462,130 @@
         {
           "name": "ABC News: US and China agree to extend their trade truce for 6 months",
           "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+        }
+      ]
+    },
+    {
+      "id": "trump-says-he-will-sign-chip-export-bill-after-trade-war-warning-dec-24-2026",
+      "beat": "policy",
+      "headline": "Trump says he will sign the chip export bill, ending days of 'we'll see', after warning it could cause a trade war",
+      "dek": "He told NBC he would not veto the bill. Earlier he had texted the Wall Street Journal that it would hurt the economy.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-24T16:53:00-05:00",
+      "updatedAt": "2026-12-24T16:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Trump told NBC News by phone Thursday that he would sign the bill 'soon, as it gets sent to me' and would not veto it, per Axios, CBS and The Hill.",
+        "On Tuesday he had said 'we'll see', and in a text to the Wall Street Journal he said the bill would hurt the economy and 'likely cause a large-scale trade war, and worse'.",
+        "I found no report that he has signed it; one outlet says he has until Jan. 1 to sign or veto."
+      ],
+      "whatHappened": [
+        "President Trump said Thursday, Dec. 24, that he will sign the AI chip export-control bill and will not veto it, according to Axios, CBS News and The Hill. He told NBC News he would sign it 'soon, as it gets sent to me,' while warning it could cause problems. The bill, called the Export Controls Modernization Act in several reports, passed the Senate unanimously and the House 331-0. It would restrict the administration's ability to authorize advanced AI chip exports to China, add tracking requirements to fight smuggling, and increase Congress's oversight of Commerce Department licensing decisions.",
+        "The turn followed days of hedging. On Tuesday he said 'we'll see,' and he told the Wall Street Journal in a text that the bill would hurt the economy and 'likely cause a large-scale trade war, and worse.' One report said prediction markets put the odds of a veto near 70% on Wednesday night. Beijing has protested the bill, and its Commerce Ministry threatened unspecified countermeasures, per one report, while confirming the trade-truce extension. I found no signing event, and FinanceFeeds says Trump has until Jan. 1 to sign or veto. Nvidia fell 4.6% on the first trading day after the House vote, per FinanceFeeds. I have not seen how Nvidia traded after Trump's remarks."
+      ],
+      "background": [
+        "A president has 10 days, excluding Sundays, to sign or veto a bill. If Congress adjourns for good in that window, a bill he ignores can die, a 'pocket veto'. Reports note Congress's term ends Jan. 3, so timing matters.",
+        "With margins this large, an override would have been likely, so a signature avoids a fight the White House would probably lose."
+      ],
+      "whyItMatters": [
+        "A signed law fixes the rules for Nvidia, AMD and the equipment makers that fell Tuesday, and it tests the truce just extended with China."
+      ],
+      "views": [
+        {
+          "camp": "Law is the right tool",
+          "thesis": "Statute makes chip limits durable and closes smuggling gaps.",
+          "argument": "Congress voted unanimously after the Nvidia scandal, and tracking rules are hard to dodge."
+        },
+        {
+          "camp": "A trade-war risk",
+          "thesis": "Beijing can retaliate and U.S. firms lose sales.",
+          "argument": "Trump's own warning of a trade war, China's threatened countermeasures and the fragile truce all point there."
+        }
+      ],
+      "interview": {
+        "question": "Trump will sign the chip bill. How do you read Nvidia from here?",
+        "answer": "My view is that the policy risk is now known, not gone. The reason is that the law's license tiers and China's response are still unclear. I'd change my mind if China retaliates with rare earth curbs or the Commerce rules exempt existing orders.",
+        "followUp": {
+          "question": "Why does China's response matter for stocks?",
+          "answer": "Rare earths and chip demand flow both ways, so retaliation can hit U.S. chipmakers and defense suppliers."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "pocket veto",
+          "definition": "When a president lets a bill die by not signing it as Congress adjourns.",
+          "example": "Reports note Congress's term ends Jan. 3."
+        },
+        {
+          "term": "export controls",
+          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
+          "example": "Licenses for advanced AI chips bound for China."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "By Jan. 1",
+          "what": "Trump's signature, per one report."
+        },
+        {
+          "when": "Coming weeks",
+          "what": "China's response and the truce's implementation measures."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Axios: Trump says he will sign bill cracking down on chip exports",
+          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+        },
+        {
+          "name": "CBS News: Trump says he will sign export controls bill into law",
+          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+        },
+        {
+          "name": "The Hill: Trump says he will sign chip export bill despite warnings of trade war risks",
+          "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"
+        },
+        {
+          "name": "FinanceFeeds: Trump Nvidia chip bill, sign, veto or ignore by Jan. 1",
+          "url": "https://financefeeds.com/trump-nvidia-chip-bill-sign-veto-january-1-deadline/"
+        }
+      ]
+    },
+    {
+      "id": "stocks-close-higher-christmas-eve-dow-50539-sp-500-7431-dec-24-2026",
+      "beat": "markets",
+      "headline": "Stocks close higher in an early Christmas Eve session as the Dow gains 0.86% to 50,539 and the S&P 500 hits 7,431",
+      "dek": "Nearly nine in ten S&P 500 stocks rose, and the trade-truce extension helped sentiment. Markets reopen Monday.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-24T16:53:00-05:00",
+      "updatedAt": "2026-12-24T16:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Closes: Dow **50,539.15 (+432.69, +0.86%)**, S&P 500 about **7,431 (+0.71%)**, Nasdaq **25,187.15 (+0.63%)**, per CNBC, investingLive and others.",
+        "The S&P 500 closed at its highest since Nov. 13, per one report; all 11 sectors rose."
+      ],
+      "whatHappened": [
+        "U.S. stocks rose in a session that ended at 1 p.m. ET. The Dow gained 432.69 points, or 0.86%, to 50,539.15, the S&P 500 rose about 0.71% to about 7,431 (CNBC has 7,430.93 and investingLive 7,431.10) and the Nasdaq Composite gained about 0.63% to 25,187.15. Each fits Wednesday's close plus the day's move. MLQ says it was the S&P 500's highest close since Nov. 13, and all 11 sectors rose with nearly nine of ten stocks higher, per investingLive. The six-month U.S.-China truce extension lifted sentiment. Markets are closed Friday for Christmas and reopen Monday, Dec. 28. I found no Treasury yield or oil figure for the close."
+      ],
+      "whyItMatters": [
+        "The S&P 500 is now up about 1.8% on the week, from 7,301.33, going into a closed day and a thin year-end stretch."
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Stocks close higher in shortened session, fueling hopes for a Santa Claus rally",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "investingLive: US stocks close early on Christmas Eve but not without a few gifts for the bulls",
+          "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
+        },
+        {
+          "name": "MLQ: S&P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve",
+          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
         }
       ]
     }
