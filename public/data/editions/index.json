@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-25-am",
+      "number": 128,
+      "editionType": "am",
+      "publishedAt": "2026-12-25T06:53:00-05:00",
+      "lead": "S&P 500 ends the holiday-shortened week up about 1.8% and the Dow near 50,539 as U.S. markets close for Christmas",
+      "stories": 7
+    },
+    {
       "id": "2026-12-24-pm",
       "number": 127,
       "editionType": "pm",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-12-02T16:53:00-05:00",
       "lead": "Dow gains 322 points to 51,257 as the Nasdaq slips 0.4% with Nvidia weighing; S&P 500 ends flat",
       "stories": 4
-    },
-    {
-      "id": "2026-12-02-am",
-      "number": 88,
-      "editionType": "am",
-      "publishedAt": "2026-12-02T06:53:00-05:00",
-      "lead": "Futures turn mixed as Marvell's soft outlook meets $95 oil and a 10-year yield near 5%",
-      "stories": 5
     }
   ]
 }

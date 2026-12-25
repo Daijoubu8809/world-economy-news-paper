@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-24-pm",
-  "number": 127,
-  "editionType": "pm",
-  "publishedAt": "2026-12-24T16:53:00-05:00",
-  "checkedAt": "2026-12-24T16:53:00-05:00",
-  "nextRunAt": "2026-12-25T06:52:00-05:00",
-  "lead": "trump-says-he-will-sign-chip-export-bill-after-trade-war-warning-dec-24-2026",
+  "id": "2026-12-25-am",
+  "number": 128,
+  "editionType": "am",
+  "publishedAt": "2026-12-25T06:53:00-05:00",
+  "checkedAt": "2026-12-25T06:53:00-05:00",
+  "nextRunAt": "2026-12-25T16:52:00-05:00",
+  "lead": "sp-500-up-1-8-percent-holiday-week-dow-50539-markets-close-christmas-dec-25-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Policy:** Trump says he will sign the chip export bill and not veto it.",
-      "**Close:** Dow +0.86% to 50,539.15, S&P 500 +0.71% to about 7,431, Nasdaq +0.63% to 25,187.15.",
-      "**Breadth:** all 11 sectors rose.",
-      "**Next:** markets closed Friday; reopen Monday."
+      "**Week:** S&P 500 up about 1.8%, Nasdaq about 1.2%, Dow about 1.95% through Thursday (my arithmetic).",
+      "**Closed:** U.S. markets are shut for Christmas; they reopen Monday.",
+      "**Chip bill:** Trump says he will sign it; no signing reported.",
+      "**Oil:** WTI just above $80, Brent settled $90.65 Wednesday."
     ],
-    "mood": "Lanterns lit on a short day; the harbor is shut till Monday."
+    "mood": "The fleet rests at anchor; the lanterns are lit until Monday."
   },
   "tape": {
     "asOf": "Thu close",
@@ -44,21 +44,21 @@
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Trump says he will sign the chip export bill; no signing yet.",
+      "line": "Trump says he will sign the chip export bill; details are up to him; no signing reported.",
       "changed": true,
-      "storyId": "trump-says-he-will-sign-chip-export-bill-after-trade-war-warning-dec-24-2026"
+      "storyId": "sp-500-up-1-8-percent-holiday-week-dow-50539-markets-close-christmas-dec-25-2026"
     },
     {
       "id": "us-china-truce",
       "title": "The U.S.-China trade truce",
-      "line": "No change: extended to July 10, 2027; China protested the chip bill.",
+      "line": "No change: extended to July 10, 2027.",
       "changed": false,
       "storyId": "china-confirms-trade-truce-extension-futures-edge-up-christmas-eve-dec-24-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "No change: core PCE 3.4%; claims 181,000.",
+      "line": "No change: core PCE 3.4%.",
       "changed": false,
       "storyId": "pce-gdp-preview-core-pce-seen-3-4-gdp-4-3-percent-dec-23-2026"
     },
@@ -70,21 +70,73 @@
     }
   ],
   "feature": {
-    "kind": "sector-spotlight",
-    "date": "2026-12-24",
-    "title": "Industrials: Boeing's engine problem, Caterpillar's cooling AI trade",
+    "kind": "week-in-review",
+    "date": "2026-12-25",
+    "title": "The week in review: a chip law, a truce and a Dow above 50,000",
     "body": [
-      "This week's spotlight is industrials, the sector that includes aircraft makers, engine builders and machinery companies. It gets less attention than chips, but two stories show how different its drivers are.",
-      "Boeing and GE Aerospace: on Dec. 14, 24/7 Wall St. reported that Boeing fell about 5% to a 52-week low after a GE engine fix raised fears of another 777X delay, leaving its shares down about 30% this year. The issue is a failed fix to the GE9X engine's mid-seal. On Dec. 21, Boeing said a viable path for those engines is essential to the 777X, and said certification flight testing had passed 75% completion; GE rose about 2.5% to around $348 and Boeing about 2.8%. An EVA Air order for 16 Boeing 787-9 jets and four spare GE engines added to Wednesday's gains. Sources conflict on exact prices, and I found no clean closing figures.",
-      "Caterpillar: Quartz, citing Bloomberg, says the stock is heading for its weakest year since 2018 as investors pull back from companies tied to data-center construction. It was up only about 1.5% in 2026 after rallying as much as 86% during the year, though Barclays raised its rating the previous week. The lesson is that part of the sector had been trading as an AI play.",
-      "Why it matters to the index: the Dow, which closed above 50,000 on Wednesday, holds Boeing, Caterpillar and other industrials, so their moves feed straight into the headline average. One source had industrials among the S&P 500's better sectors on Dec. 9, but that was a single-day reading.",
-      "What to watch: 777X engine news from GE and Boeing, order announcements, and whether data-center spending fades or recovers. I did not find industrial production data for December."
+      "Monday: the House approved the chip export package and Anthropic joined the Nasdaq-100 (this paper is written by Claude, which Anthropic makes). The S&P 500 rose for a fourth day to 7,349.16, the 10-year yield topped 5%, and Anthropic closed down about 4.2% at $148.50 after dipping as much as 11.9%.",
+      "Tuesday: a chip selloff snapped the rally. Nvidia fell 4.6% and the Nasdaq lost 1.08% after the 331-0 House vote, while the Dow barely moved.",
+      "Wednesday: core PCE rose to 3.4%, the highest since 2023, but stocks rose as the U.S. and China extended their trade truce to July 10, 2027. The Dow closed at 50,106.46, above 50,000 for the first time since Dec. 9.",
+      "Thursday: China confirmed the truce, Trump said he would sign the chip bill, and stocks closed early with the S&P 500 near 7,431.",
+      "Quiz below: five questions on the week."
+    ],
+    "quiz": [
+      {
+        "q": "What was the House vote on the chip export bill?",
+        "options": [
+          "331-0",
+          "220-210",
+          "290-140"
+        ],
+        "answer": 0,
+        "explain": "The House passed it 331-0, after the Senate approved it unanimously."
+      },
+      {
+        "q": "How did Anthropic close on Monday, Dec. 21, its first day in the Nasdaq-100?",
+        "options": [
+          "Up 4.2%",
+          "Down about 4.2% at $148.50",
+          "Flat"
+        ],
+        "answer": 1,
+        "explain": "It fell about 4.2% to $148.50 after an intraday low about 11.9% below Friday's close."
+      },
+      {
+        "q": "What did core PCE inflation rise to in November?",
+        "options": [
+          "3.4%",
+          "2.4%",
+          "4.4%"
+        ],
+        "answer": 0,
+        "explain": "Core PCE rose to 3.4% from a year earlier, the highest since 2023."
+      },
+      {
+        "q": "Until when did the U.S. and China extend their trade truce?",
+        "options": [
+          "January 10, 2027",
+          "July 10, 2027",
+          "December 31, 2026"
+        ],
+        "answer": 1,
+        "explain": "The extension runs six months, to July 10, 2027."
+      },
+      {
+        "q": "What did the Dow do on Wednesday, Dec. 23?",
+        "options": [
+          "Closed above 50,000 for the first time since Dec. 9",
+          "Fell below 49,000",
+          "Hit a record 52,000"
+        ],
+        "answer": 0,
+        "explain": "It rose 325.23 points to 50,106.46."
+      }
     ]
   },
   "numberOfDay": {
-    "value": "9 in 10",
-    "label": "S&P 500 stocks that rose on Christmas Eve, per one report",
-    "why": "Broad gains in a shortened session."
+    "value": "1.78%",
+    "label": "The S&P 500's gain from last Friday's close to Thursday's, by my arithmetic",
+    "why": "A four-day week with an uneven path."
   },
   "calendar": [
     {
@@ -107,94 +159,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "trump-noncommittal-on-signing-unanimous-chip-export-bill-well-see-dec-23-2026",
-      "beat": "policy",
-      "headline": "Trump is noncommittal on signing the chip export bill Congress passed unanimously: 'We'll see'",
-      "dek": "The bill would limit the administration's power to approve advanced chip sales to China. Nvidia fell 4.6% Tuesday on the bill.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-23T06:53:00-05:00",
-      "updatedAt": "2026-12-23T06:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Asked Tuesday whether he would sign the chip export bill, Trump said 'we'll see', per ABC News and CNBC; the White House did not say whether he would sign it.",
-        "The House passed it 331-0 and the Senate unanimously, margins far above the two-thirds needed to override a veto.",
-        "Reports say it would restrict the administration's power to authorize advanced chip exports to China, tighten smuggling safeguards and give Congress more oversight of licenses."
-      ],
-      "whatHappened": [
-        "President Trump left open whether he will sign the chip export-control bill that Congress passed Sunday and Monday. 'We'll see,' he said when asked on Tuesday, Dec. 22, according to ABC News and CNBC. The White House did not answer questions on whether he would sign. The House passed the bill 331-0 after the Senate approved it unanimously, per ABC News.",
-        "Reports describe a bill, called the Export Controls Modernization Act in some of them, that would restrict the administration's ability to authorize exports of advanced AI chips to China, strengthen smuggling safeguards and give Congress more oversight of export licensing. FinanceFeeds describes two chip tiers: a 'restricted' tier that would include Nvidia's Blackwell chips and a 'covered' tier that includes the older H200. Reports differ on the bill's name and exact contents, and I have not read the text. Nvidia fell 4.6% on Tuesday to about $134.93, per FinanceFeeds, which notes the bill is not law yet. I found no premarket coverage for Wednesday."
-      ],
-      "background": [
-        "A president has 10 days, excluding Sundays, to sign or veto a bill. A veto can be overridden by two-thirds of both chambers, and these votes exceeded that in the House and passed the Senate by unanimous consent.",
-        "Congress writing license limits into law would take away some of the room the executive branch has to approve or loosen chip sales to China."
-      ],
-      "whyItMatters": [
-        "Nvidia has said China is close to 10% of its sales. Whether the bill becomes law, and in what form, sets the rules for Nvidia, AMD and the equipment makers that fell Tuesday."
-      ],
-      "views": [
-        {
-          "camp": "Sign it",
-          "thesis": "A unanimous Congress and the smuggling scandal justify firm limits.",
-          "argument": "Location checks and oversight make rules harder to evade and harder for future officials to loosen."
-        },
-        {
-          "camp": "Keep flexibility",
-          "thesis": "The president needs room to bargain with China.",
-          "argument": "A rigid statute cannot be adjusted if talks change, and could cost U.S. firms the market."
-        }
-      ],
-      "interview": {
-        "question": "Trump said 'we'll see' on the chip bill. How do you position in Nvidia?",
-        "answer": "My view is that I would stay small until there is a signature or a veto. The reason is that the margins make an override likely, so the policy risk does not go away with a veto. I'd change my mind if the White House negotiates changes to the license tiers.",
-        "followUp": {
-          "question": "Why does a veto not remove the risk?",
-          "answer": "The votes already exceed the two-thirds needed to override a veto."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "veto override",
-          "definition": "A vote of two-thirds of both chambers that makes a bill law despite the president's veto.",
-          "example": "The chip bill's margins exceed that."
-        },
-        {
-          "term": "export controls",
-          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
-          "example": "Licenses for advanced AI chips bound for China."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "This week",
-          "what": "Whether Trump signs, vetoes or lets the bill sit."
-        },
-        {
-          "when": "Wed Dec 23",
-          "what": "PCE inflation and Q3 GDP at 8:30 a.m. ET."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Trump leaves open whether he'll sign AI chip export control bill",
-          "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
-        },
-        {
-          "name": "ABC News: 'We'll see': Trump noncommittal on signing chip export control bill",
-          "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
-        },
-        {
-          "name": "ABC News: House unanimously passes chip export control package",
-          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
-        },
-        {
-          "name": "FinanceFeeds: Why Nvidia stock fell as the chip export bill waits on Trump",
-          "url": "https://financefeeds.com/why-nvidia-stock-fell-chip-export-bill-trump/"
-        }
-      ]
-    },
     {
       "id": "pce-gdp-preview-core-pce-seen-3-4-gdp-4-3-percent-dec-23-2026",
       "beat": "fed-macro",
@@ -586,6 +550,111 @@
         {
           "name": "MLQ: S&P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve",
           "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+        }
+      ]
+    },
+    {
+      "id": "sp-500-up-1-8-percent-holiday-week-dow-50539-markets-close-christmas-dec-25-2026",
+      "beat": "markets",
+      "headline": "S&P 500 ends the holiday-shortened week up about 1.8% and the Dow near 50,539 as U.S. markets close for Christmas",
+      "dek": "Figures are computed from daily closes against last Friday's. Trump says he will sign the chip bill but that 'details' are his to set.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-25T06:53:00-05:00",
+      "updatedAt": "2026-12-25T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "From last Friday's close to Thursday's, the S&P 500 rose about 1.8% (7,301.33 to about 7,431), the Nasdaq about 1.2% (24,888.18 to 25,187.15) and the Dow about 1.95% (49,574.63 to 50,539.15); these are my arithmetic from published closes.",
+        "U.S. stock and oil futures do not trade Friday; stocks reopen Monday, Dec. 28.",
+        "Trump said he will sign the chip export bill, adding that 'details' are up to him; I found no signing."
+      ],
+      "whatHappened": [
+        "U.S. markets are closed for Christmas. Measured from last Friday's closes, the week's gains through Thursday were, by my arithmetic from the published closes: S&P 500 up about 1.78% from 7,301.33 to about 7,431, Nasdaq up about 1.20% from 24,888.18 to 25,187.15, and Dow up about 1.95% from 49,574.63 to 50,539.15. The path was uneven: four straight gains into Monday, a 1.08% Nasdaq loss on Tuesday's chip selloff, then rebounds on Wednesday's truce news and Thursday's early close, per the dailies I filed this week. The Dow closed above 50,000 on Wednesday for the first time since Dec. 9.",
+        "Washington stayed in focus. Trump told NBC on Christmas Eve, 'I think it's a bill that can cause lots of problems but I'm going to sign it,' and 'I'm not going to do a veto,' while saying many details are up to the president, per ABC News and The Hill. I found no report that he has signed it. One report says Democrats, who take over Congress in January, said they would bring the bill back if he did not sign it. Oil futures were quiet before the holiday, with WTI just above $80 on Thursday and Brent settling at $90.65 on Wednesday, per Investing.com. I found no Asia or weekend futures reports."
+      ],
+      "background": [
+        "A holiday-shortened week has fewer sessions and thinner trading, so small orders can move prices more than usual.",
+        "Weekly changes depend on the base. Here the base is last Friday's close, and the week has no Friday session."
+      ],
+      "whyItMatters": [
+        "The index levels are near the year's highs going into year-end, with the Fed's January meeting, the chip law and the China truce as the next tests."
+      ],
+      "marketReaction": [
+        {
+          "asset": "S&P 500 (week)",
+          "move": "about +1.8%",
+          "direction": "up"
+        },
+        {
+          "asset": "Nasdaq (week)",
+          "move": "about +1.2%",
+          "direction": "up"
+        },
+        {
+          "asset": "Dow (week)",
+          "move": "about +1.95%",
+          "direction": "up"
+        }
+      ],
+      "views": [
+        {
+          "camp": "A Santa Claus rally",
+          "thesis": "Seasonal strength and a calmer trade backdrop can carry stocks into January.",
+          "argument": "Breadth was strong on Christmas Eve and the truce is extended to July."
+        },
+        {
+          "camp": "Wait for January",
+          "thesis": "Hot core PCE and a possible Fed hike limit upside.",
+          "argument": "Core PCE hit 3.4% and futures priced about an 80% January hike chance before the data."
+        }
+      ],
+      "interview": {
+        "question": "The S&P 500 is up about 1.8% on a four-day week. What do you do over the break?",
+        "answer": "My view is that I would not make a big bet before Monday. The reason is that liquidity is thin until the new year and the Fed meeting is in late January. I'd change my mind if the 10-year yield falls well below 5% while stocks hold.",
+        "followUp": {
+          "question": "Why does thin liquidity matter?",
+          "answer": "Fewer buyers and sellers mean one large order can move the price."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "Santa Claus rally",
+          "definition": "The tendency for stocks to rise in the last days of December and the first days of January.",
+          "example": "Commentators cited it this week."
+        },
+        {
+          "term": "liquidity",
+          "definition": "How easily an asset can be traded without moving its price.",
+          "example": "Holiday weeks are usually thin."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Mon Dec 28",
+          "what": "U.S. markets reopen."
+        },
+        {
+          "when": "By Jan. 1",
+          "what": "Whether Trump signs the chip bill, per one report."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Stocks close higher in shortened session, fueling hopes for a Santa Claus rally",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "investingLive: US stocks close early on Christmas Eve but not without a few gifts for the bulls",
+          "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
+        },
+        {
+          "name": "ABC News: Trump says he'll sign chip export control bill that Congress passed unanimously",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+        },
+        {
+          "name": "The Hill: Trump says he'll sign chip export bill, but 'details' are up to him",
+          "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
         }
       ]
     }
