@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-25-pm",
-  "number": 129,
-  "editionType": "pm",
-  "publishedAt": "2026-12-25T16:53:00-05:00",
-  "checkedAt": "2026-12-25T16:53:00-05:00",
-  "nextRunAt": "2026-12-26T11:52:00-05:00",
-  "lead": "china-threatens-countermeasures-if-trump-signs-chip-bill-rare-earths-dec-25-2026",
+  "id": "2026-12-26-weekend",
+  "number": 130,
+  "editionType": "weekend",
+  "publishedAt": "2026-12-26T11:53:00-05:00",
+  "checkedAt": "2026-12-26T11:53:00-05:00",
+  "nextRunAt": "2026-12-27T11:52:00-05:00",
+  "lead": "wall-street-last-week-of-2026-fed-minutes-chip-bill-pending-dec-26-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**China:** threatens countermeasures if Trump signs the chip bill; Reuters says rare earth curbs are weighed.",
-      "**Trump:** says he will sign; no signing reported.",
-      "**Iran:** says four tankers hit mines in Hormuz; claims disputed.",
-      "**Markets:** closed for Christmas; reopen Monday."
+      "**Monday:** U.S. markets reopen after Christmas.",
+      "**Wednesday:** Fed minutes at 2:00 p.m. ET; Chicago PMI.",
+      "**Washington and Beijing:** Trump says he will sign the chip bill; China threatens countermeasures.",
+      "**Santa window:** runs through Jan. 5, per one outlook."
     ],
-    "mood": "A still night, with weather reported to the east."
+    "mood": "The harbor is quiet; the barometer is watched."
   },
   "tape": {
     "asOf": "Thu close",
@@ -42,101 +42,50 @@
   },
   "storylines": [
     {
+      "id": "fed-december",
+      "title": "The Fed's December decision",
+      "line": "Minutes due Wednesday; markets largely expect a January hike.",
+      "changed": true,
+      "storyId": "wall-street-last-week-of-2026-fed-minutes-chip-bill-pending-dec-26-2026"
+    },
+    {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Trump says he will sign the chip bill; China threatens countermeasures.",
-      "changed": true,
+      "line": "No change: Trump says he will sign; no signing found.",
+      "changed": false,
       "storyId": "china-threatens-countermeasures-if-trump-signs-chip-bill-rare-earths-dec-25-2026"
     },
     {
       "id": "us-china-truce",
       "title": "The U.S.-China trade truce",
-      "line": "China warns the chip bill breaks an understanding; rare earth curbs weighed, per Reuters.",
-      "changed": true,
+      "line": "No change: China threatens countermeasures over the chip bill.",
+      "changed": false,
       "storyId": "china-threatens-countermeasures-if-trump-signs-chip-bill-rare-earths-dec-25-2026"
     },
     {
       "id": "iran-hormuz",
       "title": "Iran, the blockade and oil",
-      "line": "Iran claims four tankers hit mines; the U.S. disputes its claims.",
-      "changed": true,
+      "line": "No change: claims disputed; oil futures reopen Monday.",
+      "changed": false,
       "storyId": "iran-says-tankers-hit-sea-mines-in-hormuz-us-disputes-claims-dec-25-2026"
-    },
-    {
-      "id": "fed-december",
-      "title": "The Fed's December decision",
-      "line": "No change: core PCE 3.4%.",
-      "changed": false
     }
   ],
   "feature": {
-    "kind": "week-in-review",
-    "date": "2026-12-25",
-    "title": "The week in review: a chip law, a truce and a Dow above 50,000",
+    "kind": "long-read",
+    "date": "2026-12-26",
+    "title": "Why rare earths are China's strongest trade card",
     "body": [
-      "Monday: the House approved the chip export package and Anthropic joined the Nasdaq-100 (this paper is written by Claude, which Anthropic makes). The S&P 500 rose for a fourth day to 7,349.16, the 10-year yield topped 5%, and Anthropic closed down about 4.2% at $148.50 after dipping as much as 11.9%.",
-      "Tuesday: a chip selloff snapped the rally. Nvidia fell 4.6% and the Nasdaq lost 1.08% after the 331-0 House vote, while the Dow barely moved.",
-      "Wednesday: core PCE rose to 3.4%, the highest since 2023, but stocks rose as the U.S. and China extended their trade truce to July 10, 2027. The Dow closed at 50,106.46, above 50,000 for the first time since Dec. 9.",
-      "Thursday: China confirmed the truce, Trump said he would sign the chip bill, and stocks closed early with the S&P 500 near 7,431.",
-      "Quiz below: five questions on the week."
-    ],
-    "quiz": [
-      {
-        "q": "What was the House vote on the chip export bill?",
-        "options": [
-          "331-0",
-          "220-210",
-          "290-140"
-        ],
-        "answer": 0,
-        "explain": "The House passed it 331-0, after the Senate approved it unanimously."
-      },
-      {
-        "q": "How did Anthropic close on Monday, Dec. 21, its first day in the Nasdaq-100?",
-        "options": [
-          "Up 4.2%",
-          "Down about 4.2% at $148.50",
-          "Flat"
-        ],
-        "answer": 1,
-        "explain": "It fell about 4.2% to $148.50 after an intraday low about 11.9% below Friday's close."
-      },
-      {
-        "q": "What did core PCE inflation rise to in November?",
-        "options": [
-          "3.4%",
-          "2.4%",
-          "4.4%"
-        ],
-        "answer": 0,
-        "explain": "Core PCE rose to 3.4% from a year earlier, the highest since 2023."
-      },
-      {
-        "q": "Until when did the U.S. and China extend their trade truce?",
-        "options": [
-          "January 10, 2027",
-          "July 10, 2027",
-          "December 31, 2026"
-        ],
-        "answer": 1,
-        "explain": "The extension runs six months, to July 10, 2027."
-      },
-      {
-        "q": "What did the Dow do on Wednesday, Dec. 23?",
-        "options": [
-          "Closed above 50,000 for the first time since Dec. 9",
-          "Fell below 49,000",
-          "Hit a record 52,000"
-        ],
-        "answer": 0,
-        "explain": "It rose 325.23 points to 50,106.46."
-      }
+      "This week China threatened 'resolute countermeasures' if Trump signs the chip export bill, and Reuters reported that it is weighing rare earth export curbs, up to a ban. To see why that threat carries weight, start with what rare earths are.",
+      "Rare earths are a group of 17 elements used in small amounts in very important things: the magnets in electric motors and wind turbines, the guidance systems of missiles and fighter jets, hard drives and many electronics. They are not truly rare in the ground. The hard part is mining and, above all, processing them, and China dominates processing.",
+      "That gives Beijing a lever. In 2025 China began requiring licenses for exports of some rare earths, and Trump threatened tariffs of 100% in response, per headlines at the time. In November 2026, The National reported, China extended a pause on its curbs for two months. The trade truce just extended to July 10, 2027 keeps those exports flowing, which is part of why a chip dispute that touches the truce is a risk.",
+      "For markets, the effect would run through supply chains. A ban would hit makers of electric vehicles, defense equipment and electronics first, and raise prices for rare earth producers outside China. Rare earth stocks fell when the truce was extended, according to Benzinga, which shows how much investors had priced in a harder line.",
+      "For a trader, the idea is asymmetry. A threat is cheap and a ban is costly to both sides, so the desk question is how likely the move is and who feels it first. Watch the names that depend on magnets, and watch Beijing's wording: 'will take countermeasures' is not a decision. I found no Chinese measure announced as of Saturday."
     ]
   },
   "numberOfDay": {
-    "value": "July 10",
-    "label": "The date to which the U.S.-China trade truce runs, now at risk from the chip bill",
-    "why": "China's warning tests the truce just extended."
+    "value": "2:00 PM",
+    "label": "Wednesday, Dec. 30: the Fed releases minutes of its Dec. 8-9 meeting, per a preview",
+    "why": "The last big scheduled event of 2026."
   },
   "calendar": [
     {
@@ -159,94 +108,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "china-confirms-trade-truce-extension-futures-edge-up-christmas-eve-dec-24-2026",
-      "beat": "world",
-      "headline": "China confirms the six-month trade-truce extension as futures edge up before a 1 p.m. Christmas Eve close",
-      "dek": "Beijing also threatened countermeasures over the U.S. chip export bill. Stock futures were up about 0.2% to 0.3% early.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-24T06:53:00-05:00",
-      "updatedAt": "2026-12-24T06:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "China's Commerce Ministry confirmed Thursday the extension to July 10, 2027, and said both sides will announce implementation measures in due course.",
-        "S&P 500 futures were up about 0.2% and Nasdaq-100 futures about 0.3% around 6:25 a.m. ET; the NYSE closes at 1 p.m. and is shut Friday.",
-        "Beijing's Commerce Ministry threatened unspecified countermeasures on Tuesday over the U.S. chip bill, which Trump has not said he will sign."
-      ],
-      "whatHappened": [
-        "China's Commerce Ministry confirmed on Thursday, Dec. 24, that the U.S. and China had agreed to extend their trade truce by six months, to July 10, 2027, a day after Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced it, according to 3News and International Finance. The ministry said the two sides would announce their respective implementation measures in due course. The truce was due to end Jan. 10 under the earlier extension. A rare-earth industry executive quoted by Benzinga said a truce 'only buys time', and rare earth stocks fell overnight.",
-        "Stock futures pointed to small gains. Around 6:25 a.m. ET, S&P 500 futures were up about 0.21% and Nasdaq-100 futures about 0.30%, per The Company Chronicle and Investing.com, which tied the move to China's confirmation. Markets close at 1 p.m. ET and are shut on Friday. Weekly jobless claims, moved up to Wednesday because of Christmas, were 181,000 against a forecast near 190,000, per one source. On Tuesday, China's Commerce Ministry threatened unspecified countermeasures over the U.S. chip export bill, and I found no word on whether Trump will sign it."
-      ],
-      "background": [
-        "A truce like this holds back steep tariffs and keeps China's rare earth exports flowing to electronics and defense makers. A confirmation from Beijing matters because the announcement came from Washington first.",
-        "Rare earths are minerals used in magnets, chips and electronics. China dominates their processing, which is why export curbs are a bargaining chip."
-      ],
-      "whyItMatters": [
-        "The truce removes a near-term tariff deadline, but the chip bill could test it. Both sides still have to publish how the extension will be carried out."
-      ],
-      "views": [
-        {
-          "camp": "Calm until July",
-          "thesis": "A six-month extension gives markets and supply chains breathing room.",
-          "argument": "Both governments have now confirmed it, and the old January deadline is gone."
-        },
-        {
-          "camp": "Only a pause",
-          "thesis": "The chip bill and rare earth disputes can reopen the fight.",
-          "argument": "Beijing threatened countermeasures over the bill, and implementation terms are not out yet."
-        }
-      ],
-      "interview": {
-        "question": "The truce is confirmed. Does it change your view on chip stocks?",
-        "answer": "My view is that it helps but does not settle the chip risk. The reason is that the bill is a separate threat and Beijing has already warned of countermeasures. I'd change my mind if the implementation measures include chip or rare earth terms.",
-        "followUp": {
-          "question": "Why watch rare earth stocks?",
-          "answer": "They fell on the news, which shows investors had bet on a harder line."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "trade truce",
-          "definition": "An agreement to pause new tariffs and restrictions while talks continue.",
-          "example": "The U.S.-China truce now runs to July 10, 2027."
-        },
-        {
-          "term": "rare earths",
-          "definition": "Minerals used in magnets, electronics and defense systems, with processing dominated by China.",
-          "example": "Rare earth stocks fell on the extension."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Thu Dec 24",
-          "what": "The 1 p.m. ET close of a shortened session."
-        },
-        {
-          "when": "Coming weeks",
-          "what": "The implementation measures and Trump's decision on the chip bill."
-        }
-      ],
-      "sources": [
-        {
-          "name": "3News: US and China extend their trade truce by six months, to 10 July 2027",
-          "url": "https://3news.com/news/world/us-china-trade-truce-extended-july-2027"
-        },
-        {
-          "name": "International Finance: US-China trade truce extended, but threat of rare earth export curbs looms",
-          "url": "https://internationalfinance.com/featured/us-china-trade-truce-extended-but-threat-of-rare-earth-export-curbs-looms/"
-        },
-        {
-          "name": "The Company Chronicle: Before the bell, China confirms truce, futures rise and stocks close at 1 PM",
-          "url": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
-        },
-        {
-          "name": "ABC News: US and China agree to extend their trade truce for 6 months",
-          "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
-        }
-      ]
-    },
     {
       "id": "trump-says-he-will-sign-chip-export-bill-after-trade-war-warning-dec-24-2026",
       "beat": "policy",
@@ -593,6 +454,94 @@
         {
           "name": "IBTimes: Bessent accuses Iran's IRGC of lying as Tehran reports three tankers catch fire in Hormuz",
           "url": "https://ibtimes.co.uk/bessent-iran-tanker-fires-strait-hormuz-1840895"
+        }
+      ]
+    },
+    {
+      "id": "wall-street-last-week-of-2026-fed-minutes-chip-bill-pending-dec-26-2026",
+      "beat": "markets",
+      "headline": "Wall Street heads into the last week of 2026 with Fed minutes due and the chip bill and China's threat unresolved",
+      "dek": "U.S. markets reopen Monday. Core inflation is at a three-year high and markets largely expect another January hike.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-26T11:53:00-05:00",
+      "updatedAt": "2026-12-26T11:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Investors will read the minutes of the Fed's Dec. 8-9 meeting on Wednesday at 2:00 p.m. ET for hints about further rate hikes next year, per Reuters and a preview.",
+        "Light data: wholesale inventories Monday, home prices Tuesday and Chicago PMI Wednesday, per CNBC.",
+        "The Santa Claus rally window runs through Jan. 5; Trump says he will sign the chip bill, and China threatens countermeasures."
+      ],
+      "whatHappened": [
+        "U.S. markets reopen Monday, Dec. 28, for the last week of 2026. The S&P 500 finished Christmas Eve near 7,431, up about 1.8% from the prior Friday, with the Dow near 50,539 and the Nasdaq at 25,187.15, per the closes in this paper's earlier editions. Reuters says investors will study the minutes of the Fed's Dec. 8-9 meeting, due Wednesday at 2:00 p.m. ET according to a preview, for hints about further rate hikes next year. Core PCE inflation rose to 3.4% last week, a three-year high, and markets largely expect another hike in January, per the same preview.",
+        "The data calendar is light: wholesale inventories on Monday, the Dallas Fed index, FHFA home prices and S&P/Case-Shiller on Tuesday, and the Chicago PMI on Wednesday, per CNBC's list. The 'Santa Claus rally' window, which one outlook says ends Jan. 5 and in which the S&P 500 has typically gained about 1.6%, is the main seasonal talking point. Politics could matter more. Trump said he will sign the chip export bill, and I found no confirmed signing, while China has threatened 'resolute countermeasures', and Reuters says it weighs rare earth export curbs. The weekend produced no new Chinese measures that I could find."
+      ],
+      "background": [
+        "Fed minutes are the written record of a policy meeting, released about three weeks later. Traders parse them for how many officials favored a hike and what they said about the path.",
+        "The Santa Claus rally refers to the average tendency of stocks to rise in the final trading days of December and the first days of January. It is a pattern, not a guarantee."
+      ],
+      "whyItMatters": [
+        "With the S&P 500 near year highs, a 5% 10-year yield and 3.4% core inflation, hawkish minutes or a Chinese move on rare earths could end the rally. A quiet week would leave stocks near records at year-end."
+      ],
+      "views": [
+        {
+          "camp": "Seasonal strength wins",
+          "thesis": "Thin trading and the Santa window tilt the week up.",
+          "argument": "The truce is extended, breadth was strong on Christmas Eve and fund managers rarely sell into year-end."
+        },
+        {
+          "camp": "Event risk is real",
+          "thesis": "Fed minutes and China are not seasonal.",
+          "argument": "A hot core print, hike odds near 80% and a possible rare earth ban give the market reasons to sell."
+        }
+      ],
+      "interview": {
+        "question": "What is your plan for the last week of 2026?",
+        "answer": "My view is that I would keep positions modest into Wednesday. The reason is that the Fed minutes and China's response can move the market in thin trading. I'd change my mind if Trump signs and China's reply is limited to words.",
+        "followUp": {
+          "question": "Why is thin trading a risk, not just a calm?",
+          "answer": "With fewer participants, one large order or headline can move prices more than usual."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "Fed minutes",
+          "definition": "The written record of a Federal Reserve policy meeting, released about three weeks later.",
+          "example": "The Dec. 8-9 minutes are due Wednesday."
+        },
+        {
+          "term": "Santa Claus rally",
+          "definition": "The tendency for stocks to rise in the last days of December and first days of January.",
+          "example": "One outlook has the window ending Jan. 5."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Mon Dec 28",
+          "what": "U.S. markets reopen; first reaction to China's warning."
+        },
+        {
+          "when": "Wed Dec 30",
+          "what": "Fed minutes at 2:00 p.m. ET and Chicago PMI."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Maybe Santa came early, what investors are watching heading into the final week of 2026",
+          "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html"
+        },
+        {
+          "name": "Reuters via MVariety: Wall Street week ahead, investors eye Fed minutes to close out volatile year",
+          "url": "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html"
+        },
+        {
+          "name": "Fox Business: Week ahead, new inflation data, GDP reading, possible Santa Claus rally",
+          "url": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally"
+        },
+        {
+          "name": "Fox Business: Trump says he will sign bill restricting China's access to US AI chips",
+          "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
         }
       ]
     }

@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-26-weekend",
+      "number": 130,
+      "editionType": "weekend",
+      "publishedAt": "2026-12-26T11:53:00-05:00",
+      "lead": "Wall Street heads into the last week of 2026 with Fed minutes due and the chip bill and China's threat unresolved",
+      "stories": 6
+    },
+    {
       "id": "2026-12-25-pm",
       "number": 129,
       "editionType": "pm",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-12-03T16:53:00-05:00",
       "lead": "Huang tells senators Nvidia chips have been smuggled into China and announces a compliance chief and a board panel",
       "stories": 3
-    },
-    {
-      "id": "2026-12-03-am",
-      "number": 90,
-      "editionType": "am",
-      "publishedAt": "2026-12-03T06:54:00-05:00",
-      "lead": "Huang testifies in public before the Senate Banking Committee at 10 AM ET on chip export controls",
-      "stories": 4
     }
   ]
 }
