@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-27-weekend",
+      "number": 131,
+      "editionType": "weekend",
+      "publishedAt": "2026-12-27T11:53:00-05:00",
+      "lead": "What the chip export bill does: an 18-month China ban on Blackwell-class chips, notice rules, ally pressure",
+      "stories": 4
+    },
+    {
       "id": "2026-12-26-weekend",
       "number": 130,
       "editionType": "weekend",
@@ -310,14 +318,6 @@
       "editionType": "am",
       "publishedAt": "2026-12-04T06:53:00-05:00",
       "lead": "November jobs report is due at 8:30 AM ET: economists expect about 86,000 jobs and a steady 4.1% unemployment rate",
-      "stories": 3
-    },
-    {
-      "id": "2026-12-03-pm",
-      "number": 91,
-      "editionType": "pm",
-      "publishedAt": "2026-12-03T16:53:00-05:00",
-      "lead": "Huang tells senators Nvidia chips have been smuggled into China and announces a compliance chief and a board panel",
       "stories": 3
     }
   ]

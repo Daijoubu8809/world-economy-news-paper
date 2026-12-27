@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-26-weekend",
-  "number": 130,
+  "id": "2026-12-27-weekend",
+  "number": 131,
   "editionType": "weekend",
-  "publishedAt": "2026-12-26T11:53:00-05:00",
-  "checkedAt": "2026-12-26T11:53:00-05:00",
-  "nextRunAt": "2026-12-27T11:52:00-05:00",
-  "lead": "wall-street-last-week-of-2026-fed-minutes-chip-bill-pending-dec-26-2026",
+  "publishedAt": "2026-12-27T11:53:00-05:00",
+  "checkedAt": "2026-12-27T11:53:00-05:00",
+  "nextRunAt": "2026-12-28T06:52:00-05:00",
+  "lead": "whats-in-chip-export-bill-18-month-blackwell-ban-dec-27-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Monday:** U.S. markets reopen after Christmas.",
-      "**Wednesday:** Fed minutes at 2:00 p.m. ET; Chicago PMI.",
-      "**Washington and Beijing:** Trump says he will sign the chip bill; China threatens countermeasures.",
-      "**Santa window:** runs through Jan. 5, per one outlook."
+      "**Chip bill:** an 18-month China ban on Blackwell-class chips; H200 still sellable, per summaries.",
+      "**Allies:** Japan and the Netherlands pressed to tighten tool exports within 150 days.",
+      "**Trump:** says he will sign; deadline Jan. 1; no signing found.",
+      "**Markets:** reopen Monday."
     ],
-    "mood": "The harbor is quiet; the barometer is watched."
+    "mood": "The ship's log is being read closely before the tide."
   },
   "tape": {
     "asOf": "Thu close",
@@ -42,50 +42,50 @@
   },
   "storylines": [
     {
-      "id": "fed-december",
-      "title": "The Fed's December decision",
-      "line": "Minutes due Wednesday; markets largely expect a January hike.",
-      "changed": true,
-      "storyId": "wall-street-last-week-of-2026-fed-minutes-chip-bill-pending-dec-26-2026"
-    },
-    {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: Trump says he will sign; no signing found.",
-      "changed": false,
-      "storyId": "china-threatens-countermeasures-if-trump-signs-chip-bill-rare-earths-dec-25-2026"
+      "line": "What the bill does: an 18-month Blackwell ban, H200 still allowed; no signing found.",
+      "changed": true,
+      "storyId": "whats-in-chip-export-bill-18-month-blackwell-ban-dec-27-2026"
     },
     {
       "id": "us-china-truce",
       "title": "The U.S.-China trade truce",
-      "line": "No change: China threatens countermeasures over the chip bill.",
+      "line": "No change: China threatens countermeasures; no measures announced.",
       "changed": false,
       "storyId": "china-threatens-countermeasures-if-trump-signs-chip-bill-rare-earths-dec-25-2026"
     },
     {
+      "id": "fed-december",
+      "title": "The Fed's December decision",
+      "line": "No change: minutes due Wednesday.",
+      "changed": false,
+      "storyId": "wall-street-last-week-of-2026-fed-minutes-chip-bill-pending-dec-26-2026"
+    },
+    {
       "id": "iran-hormuz",
       "title": "Iran, the blockade and oil",
-      "line": "No change: claims disputed; oil futures reopen Monday.",
+      "line": "No change: claims disputed.",
       "changed": false,
       "storyId": "iran-says-tankers-hit-sea-mines-in-hormuz-us-disputes-claims-dec-25-2026"
     }
   ],
   "feature": {
     "kind": "long-read",
-    "date": "2026-12-26",
-    "title": "Why rare earths are China's strongest trade card",
+    "date": "2026-12-27",
+    "title": "How to read the Fed's minutes before Wednesday's release",
     "body": [
-      "This week China threatened 'resolute countermeasures' if Trump signs the chip export bill, and Reuters reported that it is weighing rare earth export curbs, up to a ban. To see why that threat carries weight, start with what rare earths are.",
-      "Rare earths are a group of 17 elements used in small amounts in very important things: the magnets in electric motors and wind turbines, the guidance systems of missiles and fighter jets, hard drives and many electronics. They are not truly rare in the ground. The hard part is mining and, above all, processing them, and China dominates processing.",
-      "That gives Beijing a lever. In 2025 China began requiring licenses for exports of some rare earths, and Trump threatened tariffs of 100% in response, per headlines at the time. In November 2026, The National reported, China extended a pause on its curbs for two months. The trade truce just extended to July 10, 2027 keeps those exports flowing, which is part of why a chip dispute that touches the truce is a risk.",
-      "For markets, the effect would run through supply chains. A ban would hit makers of electric vehicles, defense equipment and electronics first, and raise prices for rare earth producers outside China. Rare earth stocks fell when the truce was extended, according to Benzinga, which shows how much investors had priced in a harder line.",
-      "For a trader, the idea is asymmetry. A threat is cheap and a ban is costly to both sides, so the desk question is how likely the move is and who feels it first. Watch the names that depend on magnets, and watch Beijing's wording: 'will take countermeasures' is not a decision. I found no Chinese measure announced as of Saturday."
+      "On Wednesday, Dec. 30, at 2:00 p.m. ET, the Federal Reserve publishes the minutes of its Dec. 8-9 meeting, according to a Reuters preview. Markets care because the minutes show what the committee talked about, not just what it decided.",
+      "What the minutes are: a written summary, released about three weeks after each meeting, of the discussion among policymakers. They report how many participants favored a given move, what they said about inflation and jobs, and how they see the risks. They do not say who said what by name.",
+      "Why they matter now: core PCE inflation rose to 3.4% in November, the highest in about three years, and markets largely expect another hike in January, per recent previews. The minutes can show how firm that view is. Language such as 'many participants' or 'a few participants' signals how far a view is shared.",
+      "What traders listen for: whether officials see inflation risks as rising or easing, whether any wanted to move faster or hold, and any talk of the 'neutral' rate or of balance-sheet policy. A hawkish tilt can push the 10-year yield, already near 5%, higher and pressure stocks, while a split committee can ease it.",
+      "A caution for students: the minutes are old news by design, because the meeting was three weeks ago and later data, such as the PCE report, has since arrived. The market reaction is usually small unless the tone differs from the post-meeting statement. I have not seen the minutes, and this guide is a framework for reading them, not a forecast."
     ]
   },
   "numberOfDay": {
-    "value": "2:00 PM",
-    "label": "Wednesday, Dec. 30: the Fed releases minutes of its Dec. 8-9 meeting, per a preview",
-    "why": "The last big scheduled event of 2026."
+    "value": "18 months",
+    "label": "The minimum period of the reported ban on Blackwell-class chip exports to China",
+    "why": "It sets how long the top-end chips stay off the China market."
   },
   "calendar": [
     {
@@ -108,235 +108,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "trump-says-he-will-sign-chip-export-bill-after-trade-war-warning-dec-24-2026",
-      "beat": "policy",
-      "headline": "Trump says he will sign the chip export bill, ending days of 'we'll see', after warning it could cause a trade war",
-      "dek": "He told NBC he would not veto the bill. Earlier he had texted the Wall Street Journal that it would hurt the economy.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-24T16:53:00-05:00",
-      "updatedAt": "2026-12-24T16:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Trump told NBC News by phone Thursday that he would sign the bill 'soon, as it gets sent to me' and would not veto it, per Axios, CBS and The Hill.",
-        "On Tuesday he had said 'we'll see', and in a text to the Wall Street Journal he said the bill would hurt the economy and 'likely cause a large-scale trade war, and worse'.",
-        "I found no report that he has signed it; one outlet says he has until Jan. 1 to sign or veto."
-      ],
-      "whatHappened": [
-        "President Trump said Thursday, Dec. 24, that he will sign the AI chip export-control bill and will not veto it, according to Axios, CBS News and The Hill. He told NBC News he would sign it 'soon, as it gets sent to me,' while warning it could cause problems. The bill, called the Export Controls Modernization Act in several reports, passed the Senate unanimously and the House 331-0. It would restrict the administration's ability to authorize advanced AI chip exports to China, add tracking requirements to fight smuggling, and increase Congress's oversight of Commerce Department licensing decisions.",
-        "The turn followed days of hedging. On Tuesday he said 'we'll see,' and he told the Wall Street Journal in a text that the bill would hurt the economy and 'likely cause a large-scale trade war, and worse.' One report said prediction markets put the odds of a veto near 70% on Wednesday night. Beijing has protested the bill, and its Commerce Ministry threatened unspecified countermeasures, per one report, while confirming the trade-truce extension. I found no signing event, and FinanceFeeds says Trump has until Jan. 1 to sign or veto. Nvidia fell 4.6% on the first trading day after the House vote, per FinanceFeeds. I have not seen how Nvidia traded after Trump's remarks."
-      ],
-      "background": [
-        "A president has 10 days, excluding Sundays, to sign or veto a bill. If Congress adjourns for good in that window, a bill he ignores can die, a 'pocket veto'. Reports note Congress's term ends Jan. 3, so timing matters.",
-        "With margins this large, an override would have been likely, so a signature avoids a fight the White House would probably lose."
-      ],
-      "whyItMatters": [
-        "A signed law fixes the rules for Nvidia, AMD and the equipment makers that fell Tuesday, and it tests the truce just extended with China."
-      ],
-      "views": [
-        {
-          "camp": "Law is the right tool",
-          "thesis": "Statute makes chip limits durable and closes smuggling gaps.",
-          "argument": "Congress voted unanimously after the Nvidia scandal, and tracking rules are hard to dodge."
-        },
-        {
-          "camp": "A trade-war risk",
-          "thesis": "Beijing can retaliate and U.S. firms lose sales.",
-          "argument": "Trump's own warning of a trade war, China's threatened countermeasures and the fragile truce all point there."
-        }
-      ],
-      "interview": {
-        "question": "Trump will sign the chip bill. How do you read Nvidia from here?",
-        "answer": "My view is that the policy risk is now known, not gone. The reason is that the law's license tiers and China's response are still unclear. I'd change my mind if China retaliates with rare earth curbs or the Commerce rules exempt existing orders.",
-        "followUp": {
-          "question": "Why does China's response matter for stocks?",
-          "answer": "Rare earths and chip demand flow both ways, so retaliation can hit U.S. chipmakers and defense suppliers."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "pocket veto",
-          "definition": "When a president lets a bill die by not signing it as Congress adjourns.",
-          "example": "Reports note Congress's term ends Jan. 3."
-        },
-        {
-          "term": "export controls",
-          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
-          "example": "Licenses for advanced AI chips bound for China."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "By Jan. 1",
-          "what": "Trump's signature, per one report."
-        },
-        {
-          "when": "Coming weeks",
-          "what": "China's response and the truce's implementation measures."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Axios: Trump says he will sign bill cracking down on chip exports",
-          "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
-        },
-        {
-          "name": "CBS News: Trump says he will sign export controls bill into law",
-          "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
-        },
-        {
-          "name": "The Hill: Trump says he will sign chip export bill despite warnings of trade war risks",
-          "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/"
-        },
-        {
-          "name": "FinanceFeeds: Trump Nvidia chip bill, sign, veto or ignore by Jan. 1",
-          "url": "https://financefeeds.com/trump-nvidia-chip-bill-sign-veto-january-1-deadline/"
-        }
-      ]
-    },
-    {
-      "id": "stocks-close-higher-christmas-eve-dow-50539-sp-500-7431-dec-24-2026",
-      "beat": "markets",
-      "headline": "Stocks close higher in an early Christmas Eve session as the Dow gains 0.86% to 50,539 and the S&P 500 hits 7,431",
-      "dek": "Nearly nine in ten S&P 500 stocks rose, and the trade-truce extension helped sentiment. Markets reopen Monday.",
-      "importance": 4,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-24T16:53:00-05:00",
-      "updatedAt": "2026-12-24T16:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "Closes: Dow **50,539.15 (+432.69, +0.86%)**, S&P 500 about **7,431 (+0.71%)**, Nasdaq **25,187.15 (+0.63%)**, per CNBC, investingLive and others.",
-        "The S&P 500 closed at its highest since Nov. 13, per one report; all 11 sectors rose."
-      ],
-      "whatHappened": [
-        "U.S. stocks rose in a session that ended at 1 p.m. ET. The Dow gained 432.69 points, or 0.86%, to 50,539.15, the S&P 500 rose about 0.71% to about 7,431 (CNBC has 7,430.93 and investingLive 7,431.10) and the Nasdaq Composite gained about 0.63% to 25,187.15. Each fits Wednesday's close plus the day's move. MLQ says it was the S&P 500's highest close since Nov. 13, and all 11 sectors rose with nearly nine of ten stocks higher, per investingLive. The six-month U.S.-China truce extension lifted sentiment. Markets are closed Friday for Christmas and reopen Monday, Dec. 28. I found no Treasury yield or oil figure for the close."
-      ],
-      "whyItMatters": [
-        "The S&P 500 is now up about 1.8% on the week, from 7,301.33, going into a closed day and a thin year-end stretch."
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Stocks close higher in shortened session, fueling hopes for a Santa Claus rally",
-          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "investingLive: US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-          "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
-        },
-        {
-          "name": "MLQ: S&P 500 hits highest close since Nov. 13 as Dow gains 0.9% on Christmas Eve",
-          "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
-        }
-      ]
-    },
-    {
-      "id": "sp-500-up-1-8-percent-holiday-week-dow-50539-markets-close-christmas-dec-25-2026",
-      "beat": "markets",
-      "headline": "S&P 500 ends the holiday-shortened week up about 1.8% and the Dow near 50,539 as U.S. markets close for Christmas",
-      "dek": "Figures are computed from daily closes against last Friday's. Trump says he will sign the chip bill but that 'details' are his to set.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-25T06:53:00-05:00",
-      "updatedAt": "2026-12-25T06:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "From last Friday's close to Thursday's, the S&P 500 rose about 1.8% (7,301.33 to about 7,431), the Nasdaq about 1.2% (24,888.18 to 25,187.15) and the Dow about 1.95% (49,574.63 to 50,539.15); these are my arithmetic from published closes.",
-        "U.S. stock and oil futures do not trade Friday; stocks reopen Monday, Dec. 28.",
-        "Trump said he will sign the chip export bill, adding that 'details' are up to him; I found no signing."
-      ],
-      "whatHappened": [
-        "U.S. markets are closed for Christmas. Measured from last Friday's closes, the week's gains through Thursday were, by my arithmetic from the published closes: S&P 500 up about 1.78% from 7,301.33 to about 7,431, Nasdaq up about 1.20% from 24,888.18 to 25,187.15, and Dow up about 1.95% from 49,574.63 to 50,539.15. The path was uneven: four straight gains into Monday, a 1.08% Nasdaq loss on Tuesday's chip selloff, then rebounds on Wednesday's truce news and Thursday's early close, per the dailies I filed this week. The Dow closed above 50,000 on Wednesday for the first time since Dec. 9.",
-        "Washington stayed in focus. Trump told NBC on Christmas Eve, 'I think it's a bill that can cause lots of problems but I'm going to sign it,' and 'I'm not going to do a veto,' while saying many details are up to the president, per ABC News and The Hill. I found no report that he has signed it. One report says Democrats, who take over Congress in January, said they would bring the bill back if he did not sign it. Oil futures were quiet before the holiday, with WTI just above $80 on Thursday and Brent settling at $90.65 on Wednesday, per Investing.com. I found no Asia or weekend futures reports."
-      ],
-      "background": [
-        "A holiday-shortened week has fewer sessions and thinner trading, so small orders can move prices more than usual.",
-        "Weekly changes depend on the base. Here the base is last Friday's close, and the week has no Friday session."
-      ],
-      "whyItMatters": [
-        "The index levels are near the year's highs going into year-end, with the Fed's January meeting, the chip law and the China truce as the next tests."
-      ],
-      "marketReaction": [
-        {
-          "asset": "S&P 500 (week)",
-          "move": "about +1.8%",
-          "direction": "up"
-        },
-        {
-          "asset": "Nasdaq (week)",
-          "move": "about +1.2%",
-          "direction": "up"
-        },
-        {
-          "asset": "Dow (week)",
-          "move": "about +1.95%",
-          "direction": "up"
-        }
-      ],
-      "views": [
-        {
-          "camp": "A Santa Claus rally",
-          "thesis": "Seasonal strength and a calmer trade backdrop can carry stocks into January.",
-          "argument": "Breadth was strong on Christmas Eve and the truce is extended to July."
-        },
-        {
-          "camp": "Wait for January",
-          "thesis": "Hot core PCE and a possible Fed hike limit upside.",
-          "argument": "Core PCE hit 3.4% and futures priced about an 80% January hike chance before the data."
-        }
-      ],
-      "interview": {
-        "question": "The S&P 500 is up about 1.8% on a four-day week. What do you do over the break?",
-        "answer": "My view is that I would not make a big bet before Monday. The reason is that liquidity is thin until the new year and the Fed meeting is in late January. I'd change my mind if the 10-year yield falls well below 5% while stocks hold.",
-        "followUp": {
-          "question": "Why does thin liquidity matter?",
-          "answer": "Fewer buyers and sellers mean one large order can move the price."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "Santa Claus rally",
-          "definition": "The tendency for stocks to rise in the last days of December and the first days of January.",
-          "example": "Commentators cited it this week."
-        },
-        {
-          "term": "liquidity",
-          "definition": "How easily an asset can be traded without moving its price.",
-          "example": "Holiday weeks are usually thin."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Dec 28",
-          "what": "U.S. markets reopen."
-        },
-        {
-          "when": "By Jan. 1",
-          "what": "Whether Trump signs the chip bill, per one report."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Stocks close higher in shortened session, fueling hopes for a Santa Claus rally",
-          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "investingLive: US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-          "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
-        },
-        {
-          "name": "ABC News: Trump says he'll sign chip export control bill that Congress passed unanimously",
-          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
-        },
-        {
-          "name": "The Hill: Trump says he'll sign chip export bill, but 'details' are up to him",
-          "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/"
-        }
-      ]
-    },
     {
       "id": "china-threatens-countermeasures-if-trump-signs-chip-bill-rare-earths-dec-25-2026",
       "beat": "world",
@@ -542,6 +313,94 @@
         {
           "name": "Fox Business: Trump says he will sign bill restricting China's access to US AI chips",
           "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
+        }
+      ]
+    },
+    {
+      "id": "whats-in-chip-export-bill-18-month-blackwell-ban-dec-27-2026",
+      "beat": "policy",
+      "headline": "What the chip export bill does: an 18-month China ban on Blackwell-class chips, notice rules, ally pressure",
+      "dek": "Reports on the Export Controls Modernization Act differ in detail. Trump says he will sign; I found no signing as of Sunday.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-27T11:53:00-05:00",
+      "updatedAt": "2026-12-27T11:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Per Yahoo Finance and TNW summaries, the bill keeps a ban on exports of Nvidia's Blackwell-class chips to China for at least 18 months and lets older chips such as the H200 still be sold.",
+        "Commerce would have to notify Congress at least 15 days before approving certain licenses; the MATCH Act part presses allies such as Japan and the Netherlands to tighten chip-tool exports within 150 days.",
+        "The Chinese embassy told Reuters Washington must halt the bill or face retaliation; Trump has until Jan. 1, per reports."
+      ],
+      "whatHappened": [
+        "The chip export bill Congress passed last weekend is called the Export Controls Modernization Act of 2026 (S. 6088) in several reports. According to summaries by Yahoo Finance, The Next Web and others, it keeps a ban on exports of Nvidia's Blackwell chips and similarly powerful processors to China for at least 18 months, after which Commerce could change the technical limits. Less advanced chips, including the H200, could still be sold. Commerce would have to notify Congress at least 15 days before approving certain licenses, and applicants would have to certify that shipments of the same chip to China and Macau will not exceed half of what they ship to U.S. customers.",
+        "The package also folds in the MATCH Act, which pressures allies such as Japan and the Netherlands to tighten exports of chipmaking tools within 150 days, and provisions on remote access to chips in overseas data centers and on model distillation. The Chinese embassy told Reuters that Washington must halt the bill or face retaliation, and Reuters reported that Beijing is weighing rare earth curbs. One summary says the EU, Japan and the Netherlands objected to the bill. These details come from secondary summaries and I have not read the text. Trump told NBC he will sign it and not veto it; I found no signing or Chinese measures as of Sunday."
+      ],
+      "background": [
+        "The H200 and Blackwell are different generations of Nvidia's AI chips. The bill draws the line by capability, which is why older chips can still be sold.",
+        "Chipmaking tools come from a few firms, such as ASML in the Netherlands and companies in Japan. Pressing those governments to restrict sales widens the bill's reach beyond U.S. companies."
+      ],
+      "whyItMatters": [
+        "The terms decide who loses: Nvidia and AMD on the chip side, and equipment makers on the tool side. They also set up the next step, which is China's reply and the effect on the truce."
+      ],
+      "views": [
+        {
+          "camp": "A strong, narrow law",
+          "thesis": "It bans the top chips but leaves older ones tradable.",
+          "argument": "The H200 carve-out and congressional notice rules look like a compromise that protects some China sales."
+        },
+        {
+          "camp": "A costly overreach",
+          "thesis": "Pressure on allies and tool makers invites retaliation.",
+          "argument": "The EU, Japan and the Netherlands objected, and China is weighing rare earth curbs."
+        }
+      ],
+      "interview": {
+        "question": "The bill bans Blackwell sales for 18 months but not the H200. What does that mean for Nvidia?",
+        "answer": "My view is that it limits the top end but leaves a lane to sell older chips. The reason is that the notice rules and the 50% certification add friction. I'd change my mind if Commerce narrows the H200 lane or China bans rare earths.",
+        "followUp": {
+          "question": "What does the 15-day notice do?",
+          "answer": "It gives Congress time to object before a license is approved."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "MATCH Act",
+          "definition": "The part of the package that pressures allied governments to match U.S. limits on chipmaking tool exports.",
+          "example": "Japan and the Netherlands have 150 days."
+        },
+        {
+          "term": "export controls",
+          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
+          "example": "A ban on Blackwell-class chips to China."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "By Jan. 1",
+          "what": "Trump's signature, per reports."
+        },
+        {
+          "when": "Mon Dec 28",
+          "what": "The market's first reaction as U.S. trading reopens."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance: What's in the chip export bill, who stands to lose and will Trump sign it?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/chip-export-bill-stands-lose-185030128.html"
+        },
+        {
+          "name": "Yahoo Finance: Congress passes sweeping AI chip and tool export curbs, sending bill to Trump",
+          "url": "https://finance.yahoo.com/technology/ai/articles/congress-passes-sweeping-ai-chip-224311451.html"
+        },
+        {
+          "name": "The Next Web: Trump says he will sign the AI chip bill he warned could start a trade war",
+          "url": "https://thenextweb.com/news/trump-sign-chip-export-bill-up-to-president-china"
+        },
+        {
+          "name": "Silicon Report: China warns of countermeasures as Trump plans to sign AI chip bill",
+          "url": "https://www.siliconreport.com/china-warns-of-countermeasures-as-trump-plans-to-sign-ai-chip-bill"
         }
       ]
     }
