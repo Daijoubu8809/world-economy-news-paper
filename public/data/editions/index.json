@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-28-pm",
+      "number": 133,
+      "editionType": "pm",
+      "publishedAt": "2026-12-28T16:53:00-05:00",
+      "lead": "Trump says 'we're not finished' with Cuba and gives it a 'short period' to talk; Democrats say Congress was not briefed",
+      "stories": 5
+    },
+    {
       "id": "2026-12-28-am",
       "number": 132,
       "editionType": "am",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-12-05T11:53:00-05:00",
       "lead": "Stocks sink as AI shares sell off after the jobs miss: Nasdaq -2.37%, S&P 500 -1.47%, erasing the week's gains",
       "stories": 4
-    },
-    {
-      "id": "2026-12-04-pm",
-      "number": 93,
-      "editionType": "pm",
-      "publishedAt": "2026-12-04T16:53:00-05:00",
-      "lead": "U.S. payrolls fell by 6,000 in November, far below forecasts of about 80,000 to 90,000; unemployment slipped to 4.0%",
-      "stories": 3
     }
   ]
 }

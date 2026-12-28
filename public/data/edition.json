@@ -1,42 +1,42 @@
 {
   "version": 2,
-  "id": "2026-12-28-am",
-  "number": 132,
-  "editionType": "am",
-  "publishedAt": "2026-12-28T06:53:00-05:00",
-  "checkedAt": "2026-12-28T06:53:00-05:00",
-  "nextRunAt": "2026-12-28T16:52:00-05:00",
+  "id": "2026-12-28-pm",
+  "number": 133,
+  "editionType": "pm",
+  "publishedAt": "2026-12-28T16:53:00-05:00",
+  "checkedAt": "2026-12-28T16:53:00-05:00",
+  "nextRunAt": "2026-12-29T06:52:00-05:00",
   "lead": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Cuba:** Trump says the U.S. launched a 'precision strike' on a Havana port facility; Cuba calls it aggression.",
-      "**Chip bill:** Trump will not sign it but will let it become law.",
-      "**Asia:** tech stocks fell; Kospi down about 1.6% to 2%.",
-      "**U.S. futures:** lower in early snapshots; markets reopen today."
+      "**Cuba:** Trump says 'we're not finished' and gives Havana a 'short period' to talk.",
+      "**Congress:** Democrats say it was not briefed; some Republicans want hearings.",
+      "**Close:** S&P 500 -0.2% to 7,418.97, Nasdaq -0.4%, Dow -0.1%.",
+      "**Chips:** semiconductors extended their slide."
     ],
-    "mood": "Two gusts at once off the water; the market opens into them."
+    "mood": "Overcast on the water, with two fronts on the chart."
   },
   "tape": {
-    "asOf": "Thu close",
+    "asOf": "Mon close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "7,431",
-        "change": "+0.71%",
-        "direction": "up"
+        "value": "7,418.97",
+        "change": "-0.16%",
+        "direction": "down"
       },
       {
         "label": "Nasdaq",
-        "value": "25,187.15",
-        "change": "+0.63%",
-        "direction": "up"
+        "value": "25,090.63",
+        "change": "-0.38%",
+        "direction": "down"
       },
       {
         "label": "Dow",
-        "value": "50,539.15",
-        "change": "+0.86%",
-        "direction": "up"
+        "value": "50,481.92",
+        "change": "-0.11%",
+        "direction": "down"
       }
     ]
   },
@@ -44,21 +44,21 @@
     {
       "id": "cuba-strike",
       "title": "The U.S. strike on Cuba",
-      "line": "Trump says a precision strike hit a Havana port facility; Cuba condemns it.",
+      "line": "Trump says 'we're not finished', gives Cuba a 'short period' to talk; Congress split.",
       "changed": true,
       "storyId": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026"
     },
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "Trump will not sign the chip bill but will let it become law.",
-      "changed": true,
+      "line": "No change: chip law takes effect without his signature; semiconductors slid.",
+      "changed": false,
       "storyId": "trump-wont-sign-chip-export-bill-lets-it-become-law-dec-28-2026"
     },
     {
       "id": "us-china-truce",
       "title": "The U.S.-China trade truce",
-      "line": "China threatened countermeasures; no measures announced yet.",
+      "line": "No change: no Chinese measures announced.",
       "changed": false,
       "storyId": "trump-wont-sign-chip-export-bill-lets-it-become-law-dec-28-2026"
     },
@@ -66,7 +66,8 @@
       "id": "fed-december",
       "title": "The Fed's December decision",
       "line": "No change: minutes due Wednesday at 2:00 p.m. ET.",
-      "changed": false
+      "changed": false,
+      "storyId": "stocks-slip-s-p-500-7418-97-cuba-strike-chip-curbs-yields-dec-28-2026"
     }
   ],
   "feature": {
@@ -82,17 +83,11 @@
     ]
   },
   "numberOfDay": {
-    "value": "331-0",
-    "label": "The House vote on the chip bill that now becomes law without Trump's signature",
-    "why": "A unanimous Congress overrode a reluctant White House by default."
+    "value": "7,418.97",
+    "label": "The S&P 500's close, holding its 200-day average per TheStreet",
+    "why": "A shallow slip on a day of heavy headlines."
   },
   "calendar": [
-    {
-      "date": "2026-12-28",
-      "time": "9:30 AM",
-      "label": "U.S. markets reopen; trade balance and inventories",
-      "why": "First reaction to the Cuba strike and the chip law."
-    },
     {
       "date": "2026-12-30",
       "time": "9:45 AM",
@@ -119,94 +114,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "wall-street-last-week-of-2026-fed-minutes-chip-bill-pending-dec-26-2026",
-      "beat": "markets",
-      "headline": "Wall Street heads into the last week of 2026 with Fed minutes due and the chip bill and China's threat unresolved",
-      "dek": "U.S. markets reopen Monday. Core inflation is at a three-year high and markets largely expect another January hike.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-26T11:53:00-05:00",
-      "updatedAt": "2026-12-26T11:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Investors will read the minutes of the Fed's Dec. 8-9 meeting on Wednesday at 2:00 p.m. ET for hints about further rate hikes next year, per Reuters and a preview.",
-        "Light data: wholesale inventories Monday, home prices Tuesday and Chicago PMI Wednesday, per CNBC.",
-        "The Santa Claus rally window runs through Jan. 5; Trump says he will sign the chip bill, and China threatens countermeasures."
-      ],
-      "whatHappened": [
-        "U.S. markets reopen Monday, Dec. 28, for the last week of 2026. The S&P 500 finished Christmas Eve near 7,431, up about 1.8% from the prior Friday, with the Dow near 50,539 and the Nasdaq at 25,187.15, per the closes in this paper's earlier editions. Reuters says investors will study the minutes of the Fed's Dec. 8-9 meeting, due Wednesday at 2:00 p.m. ET according to a preview, for hints about further rate hikes next year. Core PCE inflation rose to 3.4% last week, a three-year high, and markets largely expect another hike in January, per the same preview.",
-        "The data calendar is light: wholesale inventories on Monday, the Dallas Fed index, FHFA home prices and S&P/Case-Shiller on Tuesday, and the Chicago PMI on Wednesday, per CNBC's list. The 'Santa Claus rally' window, which one outlook says ends Jan. 5 and in which the S&P 500 has typically gained about 1.6%, is the main seasonal talking point. Politics could matter more. Trump said he will sign the chip export bill, and I found no confirmed signing, while China has threatened 'resolute countermeasures', and Reuters says it weighs rare earth export curbs. The weekend produced no new Chinese measures that I could find."
-      ],
-      "background": [
-        "Fed minutes are the written record of a policy meeting, released about three weeks later. Traders parse them for how many officials favored a hike and what they said about the path.",
-        "The Santa Claus rally refers to the average tendency of stocks to rise in the final trading days of December and the first days of January. It is a pattern, not a guarantee."
-      ],
-      "whyItMatters": [
-        "With the S&P 500 near year highs, a 5% 10-year yield and 3.4% core inflation, hawkish minutes or a Chinese move on rare earths could end the rally. A quiet week would leave stocks near records at year-end."
-      ],
-      "views": [
-        {
-          "camp": "Seasonal strength wins",
-          "thesis": "Thin trading and the Santa window tilt the week up.",
-          "argument": "The truce is extended, breadth was strong on Christmas Eve and fund managers rarely sell into year-end."
-        },
-        {
-          "camp": "Event risk is real",
-          "thesis": "Fed minutes and China are not seasonal.",
-          "argument": "A hot core print, hike odds near 80% and a possible rare earth ban give the market reasons to sell."
-        }
-      ],
-      "interview": {
-        "question": "What is your plan for the last week of 2026?",
-        "answer": "My view is that I would keep positions modest into Wednesday. The reason is that the Fed minutes and China's response can move the market in thin trading. I'd change my mind if Trump signs and China's reply is limited to words.",
-        "followUp": {
-          "question": "Why is thin trading a risk, not just a calm?",
-          "answer": "With fewer participants, one large order or headline can move prices more than usual."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "Fed minutes",
-          "definition": "The written record of a Federal Reserve policy meeting, released about three weeks later.",
-          "example": "The Dec. 8-9 minutes are due Wednesday."
-        },
-        {
-          "term": "Santa Claus rally",
-          "definition": "The tendency for stocks to rise in the last days of December and first days of January.",
-          "example": "One outlook has the window ending Jan. 5."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Dec 28",
-          "what": "U.S. markets reopen; first reaction to China's warning."
-        },
-        {
-          "when": "Wed Dec 30",
-          "what": "Fed minutes at 2:00 p.m. ET and Chicago PMI."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Maybe Santa came early, what investors are watching heading into the final week of 2026",
-          "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html"
-        },
-        {
-          "name": "Reuters via MVariety: Wall Street week ahead, investors eye Fed minutes to close out volatile year",
-          "url": "https://www.mvariety.com/business/business_news/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year/article_814ded9b-396f-440a-99c2-3f06d8e97ffe.html"
-        },
-        {
-          "name": "Fox Business: Week ahead, new inflation data, GDP reading, possible Santa Claus rally",
-          "url": "https://www.foxbusiness.com/economy/week-ahead-new-inflation-data-gdp-reading-possible-santa-claus-rally"
-        },
-        {
-          "name": "Fox Business: Trump says he will sign bill restricting China's access to US AI chips",
-          "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
-        }
-      ]
-    },
     {
       "id": "whats-in-chip-export-bill-18-month-blackwell-ban-dec-27-2026",
       "beat": "policy",
@@ -298,84 +205,84 @@
     {
       "id": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026",
       "beat": "world",
-      "headline": "Trump says the U.S. launched a 'precision strike' on Cuba, hitting a Havana port facility; Havana calls it aggression",
-      "dek": "The Cuban government condemned the attack, a Russian official called it unprovoked, and U.S. stock futures fell.",
+      "headline": "Trump says 'we're not finished' with Cuba and gives it a 'short period' to talk; Democrats say Congress was not briefed",
+      "dek": "At a Mar-a-Lago news conference he called Cuba a direct threat to the homeland but did not cite evidence of an imminent attack.",
       "importance": 5,
       "depth": "full",
       "developing": false,
       "publishedAt": "2026-12-28T06:53:00-05:00",
-      "updatedAt": "2026-12-28T06:53:00-05:00",
+      "updatedAt": "2026-12-28T16:53:00-05:00",
       "readMinutes": 3,
       "tldr": [
-        "Trump said Monday the U.S. launched a 'precision strike' on Cuba's drone and missile program, and that it destroyed a military facility and naval shipyard in the Port of Havana.",
-        "NPR reports F-35s carried out the strike and calls it the first U.S. attack on Cuba since the Bay of Pigs invasion in 1961; Cuba said the 'aggression violates international law'.",
-        "CNBC reports Trump told the Wall Street Journal he does not expect further strikes; I found no casualty figures."
+        "Trump said the talks could last a short time and that if Cuba does not 'come up with the right answers, we're not finished', per NPR member stations and CNBC; he also warned of 'a force like they've never seen' if Cuba retaliates.",
+        "He called the strike a 'complete success' on a naval shipyard and military facilities in Havana's port area and said the U.S. had no evidence of an imminent attack.",
+        "Democrats including Schumer said Congress was not briefed beforehand; some Republicans, such as Sen. Todd Young, called for hearings, while Florida Republicans applauded."
       ],
       "whatHappened": [
-        "President Trump announced on Monday, Dec. 28, that the U.S. had launched a 'precision strike' on Cuba, according to NBC News, NPR, CNBC, ABC (Australia) and Al Jazeera. He said it targeted Cuba's drone and missile program and destroyed a military facility and naval shipyard in the Port of Havana. NPR reports the strike was carried out by F-35 fighter jets. Trump warned that if Cuba makes any offensive move against the U.S., 'a much more powerful and severe attack' would follow, per the reports.",
-        "Cuba's government condemned the attack and said the 'aggression violates international law', according to the reports, and Al Jazeera quotes a senior Russian official calling it an 'unprovoked act of aggression'. CNBC says Trump told the Wall Street Journal that additional strikes were not expected. NBC describes a limited strike, citing an official. Details are still emerging: I found no casualty figures, damage assessments from independent sources, or a statement from other governments beyond Russia. Benzinga reported U.S. stock futures fell after the announcement, but sources differ on the size of the moves."
+        "Trump said at a Mar-a-Lago news conference on Monday, Dec. 28, that Cuba posed a 'direct threat to our homeland' and that all options remain on the table, per CNBC, Deadline and NPR member-station reports. He said the U.S. would talk for a limited time before acting again: 'If they don't come up with the right answers, we're not finished.' He also reportedly said 'we may go all the way' and warned of 'a force like they've never seen' if Cuba retaliates. He called the strike a 'complete success' on a naval shipyard and military facilities in Havana's port area, while also saying the U.S. had no evidence Havana was planning an imminent attack. This differs from earlier reporting, via CNBC, that he did not expect more strikes, so signals have shifted.",
+        "Reaction in Washington split. Senate Democratic leader Chuck Schumer said neither he nor Congress was consulted, and Democrats said they would use their incoming majorities to push back, per The Hill. GOP Sen. Todd Young called for immediate hearings, and Florida Republicans applauded the strike. Cuba's president reportedly called the attack 'cowardly' and 'unjustified', and one outlet reported that Cuba's foreign minister said Havana was severing diplomatic relations with Washington; I could not confirm that. Other reports say Secretary of State Rubio is in touch with Cuba's top officials. I found no casualty figures."
       ],
       "background": [
-        "The U.S. and Cuba have had no diplomatic normalcy for decades, and the last U.S. military action against Cuba of this scale was the 1961 Bay of Pigs invasion, per NPR's framing.",
-        "A strike by the U.S. on another country's territory raises questions of international law, which Cuba and Russia cited, and it can move markets through risk sentiment and shipping and travel exposure in the Caribbean."
+        "The Constitution gives Congress the power to declare war, and presidents have often acted without a vote. Disputes over briefing Congress are a standard feature of such strikes.",
+        "'Imminent threat' is the usual legal justification for striking first. Saying there is no evidence of an imminent attack weakens that argument, which is why critics focused on it."
       ],
       "whyItMatters": [
-        "Markets reopen with a new geopolitical risk on top of the chip law and China's threat. How far Cuba or its allies respond, and whether Washington signals more action, will set how much of this the market prices."
+        "Markets are now pricing a possible repeat. If talks fail and more strikes follow, risk assets and Caribbean shipping and travel could be hit; congressional hearings could constrain follow-on action."
       ],
       "views": [
         {
-          "camp": "A limited, one-off action",
-          "thesis": "Trump says no more strikes are expected, and NBC calls it limited.",
-          "argument": "A short, targeted strike with a stated end lets markets look through it."
+          "camp": "A credible deterrent",
+          "thesis": "A limited strike plus a deadline gives Havana a reason to deal.",
+          "argument": "Florida Republicans and the White House say Cuba posed a direct threat and the strike was a success."
         },
         {
-          "camp": "A risky escalation",
-          "thesis": "It is the first U.S. attack on Cuba since 1961 and Russia is already condemning it.",
-          "argument": "Reaction from Havana, Moscow or others could widen the dispute and hit risk assets."
+          "camp": "Reckless and unauthorized",
+          "thesis": "Striking without notice or evidence of imminence invites escalation.",
+          "argument": "Schumer, other Democrats and some Republicans say Congress was bypassed and the justification is thin."
         }
       ],
       "interview": {
-        "question": "The U.S. struck Cuba. How do you trade the open?",
-        "answer": "My view is that I would not trade the headline alone. The reason is that the scale and the reaction are unknown and volume is thin. I'd change my mind if Cuba or Russia retaliate or Washington signals more strikes.",
+        "question": "Trump gave Cuba a 'short period' to talk. How do you manage risk?",
+        "answer": "My view is that I would assume headline risk stays elevated this week. The reason is that the deadline is open and he has said more action is possible. I'd change my mind if talks begin or Cuba publicly offers terms.",
         "followUp": {
-          "question": "Why do geopolitical shocks move markets?",
-          "answer": "They raise uncertainty, and traders reduce risk until the path is clearer."
+          "question": "Why does a deadline matter for markets?",
+          "answer": "It sets a date for the next possible shock, so traders hedge ahead of it."
         }
       },
       "keyTerms": [
         {
-          "term": "precision strike",
-          "definition": "A targeted military attack aimed at specific facilities rather than broad areas.",
-          "example": "Trump used the term for the Havana attack."
+          "term": "imminent threat",
+          "definition": "The legal standard often cited to justify striking before an attack happens.",
+          "example": "Trump said there was no evidence of an imminent attack."
         },
         {
-          "term": "risk sentiment",
-          "definition": "How willing investors are to hold riskier assets such as stocks.",
-          "example": "Futures fell after the announcement."
+          "term": "headline risk",
+          "definition": "The chance that unexpected news moves prices suddenly.",
+          "example": "Traders watch Cuba headlines this week."
         }
       ],
       "watchNext": [
         {
-          "when": "Mon Dec 28",
-          "what": "Reaction from Cuba, Russia and Congress, and the U.S. market open."
+          "when": "This week",
+          "what": "Whether talks with Havana begin, and congressional hearings."
         }
       ],
       "sources": [
         {
-          "name": "NBC News: U.S. launches military strike against Cuba",
-          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+          "name": "CNBC: Trump says Cuba posed 'direct threat to our homeland' after U.S. attacks island",
+          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
         },
         {
-          "name": "CNBC: Trump says U.S. launched 'precision strike' against Cuba",
-          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+          "name": "WUWM (NPR): Trump says 'we're not finished' after U.S. strikes Cuba",
+          "url": "https://www.wuwm.com/government-politics/2026-12-28/trump-says-were-not-finished-after-u-s-strikes-cuba"
         },
         {
-          "name": "NPR: Trump says U.S. launched 'precision strike' against Cuba",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+          "name": "The Hill: Democrats vow action against Trump over Cuba strike, say Congress not informed",
+          "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/"
         },
         {
-          "name": "Al Jazeera: US strikes Cuba live, Trump announces Havana port attacks",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
+          "name": "Deadline: Trump insists U.S. airstrikes on Cuba were in response to threat",
+          "url": "https://deadline.com/2026/12/trump-cuba-press-conference-1237259187/"
         }
       ]
     },
@@ -496,6 +403,103 @@
         {
           "name": "Benzinga: Dow Jones, S&P 500 futures fall after Trump announces US strike on Cuba",
           "url": "https://benzinga.com/markets/equities/26/12/64444563/stock-market-today-dow-jones-sp-500-futures-fall-after-trump-announces-us-strike-on-cuba-smci-rklb-nvda-in-focus"
+        }
+      ]
+    },
+    {
+      "id": "stocks-slip-s-p-500-7418-97-cuba-strike-chip-curbs-yields-dec-28-2026",
+      "beat": "markets",
+      "headline": "Stocks slip as the Cuba strike, chip curbs and higher yields weigh: S&P 500 -0.2% to 7,418.97, Nasdaq -0.4%",
+      "dek": "The Dow fell about 0.1%. Semiconductors extended their slide, and Big Tech was among the heaviest drags.",
+      "importance": 4,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-28T16:53:00-05:00",
+      "updatedAt": "2026-12-28T16:53:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "Closes per CNBC, Yahoo Finance and Greenwich Time: S&P 500 **7,418.97 (-0.2%)**, Nasdaq **25,090.63 (-0.4%)**, Dow **50,481.92 (-0.1%)**.",
+        "TheStreet ties the S&P 500's slip to the Cuba strike; Yahoo cites higher Treasury yields, chip export restrictions and geopolitical tension.",
+        "Semiconductors extended their slide, per TheStreet; I found no oil price or yield level."
+      ],
+      "whatHappened": [
+        "U.S. stocks slipped on the first session after Christmas. The S&P 500 closed at 7,418.97, down about 0.2%, the Nasdaq Composite fell about 0.4% to 25,090.63 and the Dow fell about 0.1% to 50,481.92, per CNBC, Yahoo Finance and Greenwich Time. Each fits Thursday's closes plus the day's move: the S&P 500 lost about 12 points, the Nasdaq about 97 and the Dow about 57. TheStreet says the S&P 500 held its 200-day average and that semiconductors extended their slide, and Yahoo says higher Treasury yields, new chip-export restrictions and geopolitical tension weighed.",
+        "Some pages labeled Dec. 28 show a gain with the S&P 500 at 7,430.93 and the Dow at 50,539.15, but those are Thursday's Christmas Eve closes mislabeled, so I discarded them. Trading was thin in the holiday week. I did not find a Treasury yield, an oil price or a Nvidia move for the session, and I cannot separate the effects of the Cuba strike from the chip law."
+      ],
+      "background": [
+        "The 200-day moving average is the average closing price over the past 200 trading days. Traders use it as a rough line between an uptrend and a downtrend.",
+        "Mislabeled dates are common in aggregator pages. Matching a quoted close to the prior day's close and the stated move catches most of them."
+      ],
+      "whyItMatters": [
+        "The index is only about 0.2% below its Christmas Eve level, so the slip is shallow. Wednesday's Fed minutes and any further Cuba action or Chinese reply are the next risks."
+      ],
+      "marketReaction": [
+        {
+          "asset": "S&P 500",
+          "move": "-0.2%",
+          "direction": "down"
+        },
+        {
+          "asset": "Nasdaq",
+          "move": "-0.4%",
+          "direction": "down"
+        },
+        {
+          "asset": "Dow",
+          "move": "-0.1%",
+          "direction": "down"
+        }
+      ],
+      "views": [
+        {
+          "camp": "A mild pause",
+          "thesis": "A 0.2% dip on thin volume is noise.",
+          "argument": "The index held its 200-day average and the Dow barely moved."
+        },
+        {
+          "camp": "Risks are stacking",
+          "thesis": "Chips, Cuba, 5% yields and the Fed all point the same way.",
+          "argument": "Semiconductors are sliding and the trade truce is now under pressure from the chip law."
+        }
+      ],
+      "interview": {
+        "question": "Stocks slipped on Cuba and chips. Do you sell into year-end?",
+        "answer": "My view is that I would hold and watch Wednesday. The reason is that the dip is shallow and liquidity is thin. I'd change my mind if the S&P 500 loses its 200-day average or yields rise further.",
+        "followUp": {
+          "question": "What is the 200-day average telling us?",
+          "answer": "It marks the long trend, and a break below it often triggers more selling."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "200-day moving average",
+          "definition": "The average closing price over the last 200 trading days, used as a trend gauge.",
+          "example": "The S&P 500 held it, per TheStreet."
+        },
+        {
+          "term": "semiconductors",
+          "definition": "Chipmakers and related companies, a heavy weight in tech indexes.",
+          "example": "They extended their slide Monday."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Wed Dec 30",
+          "what": "Chicago PMI at 9:45 a.m. and Fed minutes at 2:00 p.m. ET."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Yahoo Finance: How major US stock indexes fared Monday 12/28/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+        },
+        {
+          "name": "CNBC: Stock market news for Dec. 28, 2026",
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "TheStreet: Stock market today, December 28, 2026",
+          "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
         }
       ]
     }
