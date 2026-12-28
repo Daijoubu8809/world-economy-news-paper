@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-27-weekend",
-  "number": 131,
-  "editionType": "weekend",
-  "publishedAt": "2026-12-27T11:53:00-05:00",
-  "checkedAt": "2026-12-27T11:53:00-05:00",
-  "nextRunAt": "2026-12-28T06:52:00-05:00",
-  "lead": "whats-in-chip-export-bill-18-month-blackwell-ban-dec-27-2026",
+  "id": "2026-12-28-am",
+  "number": 132,
+  "editionType": "am",
+  "publishedAt": "2026-12-28T06:53:00-05:00",
+  "checkedAt": "2026-12-28T06:53:00-05:00",
+  "nextRunAt": "2026-12-28T16:52:00-05:00",
+  "lead": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Chip bill:** an 18-month China ban on Blackwell-class chips; H200 still sellable, per summaries.",
-      "**Allies:** Japan and the Netherlands pressed to tighten tool exports within 150 days.",
-      "**Trump:** says he will sign; deadline Jan. 1; no signing found.",
-      "**Markets:** reopen Monday."
+      "**Cuba:** Trump says the U.S. launched a 'precision strike' on a Havana port facility; Cuba calls it aggression.",
+      "**Chip bill:** Trump will not sign it but will let it become law.",
+      "**Asia:** tech stocks fell; Kospi down about 1.6% to 2%.",
+      "**U.S. futures:** lower in early snapshots; markets reopen today."
     ],
-    "mood": "The ship's log is being read closely before the tide."
+    "mood": "Two gusts at once off the water; the market opens into them."
   },
   "tape": {
     "asOf": "Thu close",
@@ -42,192 +42,83 @@
   },
   "storylines": [
     {
+      "id": "cuba-strike",
+      "title": "The U.S. strike on Cuba",
+      "line": "Trump says a precision strike hit a Havana port facility; Cuba condemns it.",
+      "changed": true,
+      "storyId": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026"
+    },
+    {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "What the bill does: an 18-month Blackwell ban, H200 still allowed; no signing found.",
+      "line": "Trump will not sign the chip bill but will let it become law.",
       "changed": true,
-      "storyId": "whats-in-chip-export-bill-18-month-blackwell-ban-dec-27-2026"
+      "storyId": "trump-wont-sign-chip-export-bill-lets-it-become-law-dec-28-2026"
     },
     {
       "id": "us-china-truce",
       "title": "The U.S.-China trade truce",
-      "line": "No change: China threatens countermeasures; no measures announced.",
+      "line": "China threatened countermeasures; no measures announced yet.",
       "changed": false,
-      "storyId": "china-threatens-countermeasures-if-trump-signs-chip-bill-rare-earths-dec-25-2026"
+      "storyId": "trump-wont-sign-chip-export-bill-lets-it-become-law-dec-28-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "No change: minutes due Wednesday.",
-      "changed": false,
-      "storyId": "wall-street-last-week-of-2026-fed-minutes-chip-bill-pending-dec-26-2026"
-    },
-    {
-      "id": "iran-hormuz",
-      "title": "Iran, the blockade and oil",
-      "line": "No change: claims disputed.",
-      "changed": false,
-      "storyId": "iran-says-tankers-hit-sea-mines-in-hormuz-us-disputes-claims-dec-25-2026"
+      "line": "No change: minutes due Wednesday at 2:00 p.m. ET.",
+      "changed": false
     }
   ],
   "feature": {
-    "kind": "long-read",
-    "date": "2026-12-27",
-    "title": "How to read the Fed's minutes before Wednesday's release",
+    "kind": "week-ahead",
+    "date": "2026-12-28",
+    "title": "The week ahead: Fed minutes, thin trading and a new geopolitical risk",
     "body": [
-      "On Wednesday, Dec. 30, at 2:00 p.m. ET, the Federal Reserve publishes the minutes of its Dec. 8-9 meeting, according to a Reuters preview. Markets care because the minutes show what the committee talked about, not just what it decided.",
-      "What the minutes are: a written summary, released about three weeks after each meeting, of the discussion among policymakers. They report how many participants favored a given move, what they said about inflation and jobs, and how they see the risks. They do not say who said what by name.",
-      "Why they matter now: core PCE inflation rose to 3.4% in November, the highest in about three years, and markets largely expect another hike in January, per recent previews. The minutes can show how firm that view is. Language such as 'many participants' or 'a few participants' signals how far a view is shared.",
-      "What traders listen for: whether officials see inflation risks as rising or easing, whether any wanted to move faster or hold, and any talk of the 'neutral' rate or of balance-sheet policy. A hawkish tilt can push the 10-year yield, already near 5%, higher and pressure stocks, while a split committee can ease it.",
-      "A caution for students: the minutes are old news by design, because the meeting was three weeks ago and later data, such as the PCE report, has since arrived. The market reaction is usually small unless the tone differs from the post-meeting statement. I have not seen the minutes, and this guide is a framework for reading them, not a forecast."
+      "Monday, Dec. 28: U.S. markets reopen after Christmas with the Cuba strike and the chip law in the headlines. The scheduled data is the November advance goods trade balance and wholesale and retail inventories, per Schaeffer's.",
+      "Tuesday, Dec. 29: the Case-Shiller home price index.",
+      "Wednesday, Dec. 30: the December Chicago PMI at 9:45 a.m. ET, forecast near 56 against 57.4 in November. At 2:00 p.m. ET the Fed releases the minutes of its Dec. 8-9 meeting, which investors will read for clues on a January rate hike.",
+      "Thursday, Dec. 31: weekly jobless claims at 8:30 a.m. ET, expected near 188,000 to 189,000 against 181,000 previously. Friday, Jan. 1: markets are closed for New Year's Day.",
+      "What to watch: the reaction to the Cuba strike and the chip law, whether China announces countermeasures, and the Fed minutes. Earnings are thin: JPMorgan reports on Jan. 14. Forecasts differ slightly by outlet."
     ]
   },
   "numberOfDay": {
-    "value": "18 months",
-    "label": "The minimum period of the reported ban on Blackwell-class chip exports to China",
-    "why": "It sets how long the top-end chips stay off the China market."
+    "value": "331-0",
+    "label": "The House vote on the chip bill that now becomes law without Trump's signature",
+    "why": "A unanimous Congress overrode a reluctant White House by default."
   },
   "calendar": [
     {
       "date": "2026-12-28",
       "time": "9:30 AM",
-      "label": "U.S. markets reopen",
-      "why": "First reaction to China's warning on the chip bill."
+      "label": "U.S. markets reopen; trade balance and inventories",
+      "why": "First reaction to the Cuba strike and the chip law."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "9:45 AM",
+      "label": "Chicago PMI (forecast near 56); Fed minutes at 2:00 PM",
+      "why": "The week's main events."
+    },
+    {
+      "date": "2026-12-31",
+      "time": "8:30 AM",
+      "label": "Weekly jobless claims (expected near 188,000)",
+      "why": "Last data of 2026."
     },
     {
       "date": "2027-01-01",
       "time": "All day",
-      "label": "Reported deadline for Trump to sign or veto the chip bill",
-      "why": "Per one outlet; he says he will sign."
+      "label": "U.S. markets closed for New Year's Day",
+      "why": "The chip bill's signing window also ends by then."
     },
     {
       "date": "2027-01-27",
       "time": "All day",
       "label": "Fed meeting, per one futures report",
-      "why": "Markets priced a quarter-point hike before the PCE data."
+      "why": "Markets priced a quarter-point hike."
     }
   ],
   "stories": [
-    {
-      "id": "china-threatens-countermeasures-if-trump-signs-chip-bill-rare-earths-dec-25-2026",
-      "beat": "world",
-      "headline": "China threatens 'resolute countermeasures' if Trump signs the chip bill; Reuters says rare earth curbs are weighed",
-      "dek": "Beijing called the bill a departure from the understanding between the two presidents, days after the trade truce was extended.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-25T16:53:00-05:00",
-      "updatedAt": "2026-12-25T16:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "China's Commerce Ministry said it will 'assuredly take resolute countermeasures' if the U.S. export-control bill becomes law; its Foreign Ministry called it 'a serious departure from the common understanding between the two Presidents'.",
-        "Reuters reported China is considering broad new controls on rare earth exports, up to an outright ban, if Trump signs; I did not see Reuters' text.",
-        "Trump said Thursday he will sign the bill; I found no report that he has."
-      ],
-      "whatHappened": [
-        "China again threatened retaliation if President Trump signs the chip export bill, according to UPI and Business Standard on Dec. 25. The Commerce Ministry said China will 'assuredly take resolute countermeasures' if the bill is enacted, and the Foreign Ministry called it 'a serious departure from the common understanding between the two Presidents,' per the reports. Business Standard's headline says China warned of 'chaos'. Reuters also reported, per one summary, that China was considering broad new controls on rare earth exports, including an outright ban, if the bill becomes law.",
-        "The warning follows Trump's Christmas Eve statement that he would sign the bill while saying it 'can cause lots of problems' and that many details are for the president to decide. The bill, called the Export Controls Modernization Act in some reports, passed the House 331-0 and the Senate unanimously. It landed in the same week the two governments extended the trade truce to July 10, 2027, which China's Commerce Ministry confirmed Thursday. I found no signing, no Chinese measures announced, and no market reaction, since U.S. markets were closed for Christmas."
-      ],
-      "background": [
-        "Rare earths are minerals used in magnets, chips, electronics and defense systems, and China dominates their processing. Export curbs were a key lever in earlier trade disputes.",
-        "The truce holds back steep tariffs and keeps rare earths flowing. China is signaling that the chip bill could unwind it."
-      ],
-      "whyItMatters": [
-        "Markets reopen Monday. If Trump signs and China acts on rare earths, chip, defense and electronics supply chains and the truce are at risk, and Nvidia and the equipment makers are exposed on both sides."
-      ],
-      "views": [
-        {
-          "camp": "China is bluffing, or limited",
-          "thesis": "Beijing wants the truce and can answer with narrow steps.",
-          "argument": "It confirmed the extension this week and has threatened countermeasures before."
-        },
-        {
-          "camp": "A real escalation risk",
-          "thesis": "A rare earth ban would hit U.S. makers at once.",
-          "argument": "Reuters says a ban is under consideration, and the Foreign Ministry framed the bill as breaking an understanding."
-        }
-      ],
-      "interview": {
-        "question": "China threatens rare earth curbs over the chip bill. How do you position for Monday?",
-        "answer": "My view is that I would stay light in chip and defense names. The reason is that the threat is explicit and the market has not yet priced it. I'd change my mind if China limits its response to the chip sector or Trump delays signing.",
-        "followUp": {
-          "question": "Why would rare earths hurt the U.S. specifically?",
-          "answer": "They go into magnets and electronics, and China controls most processing."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "rare earths",
-          "definition": "Minerals used in magnets, electronics and defense systems, with processing dominated by China.",
-          "example": "Curbs would hit electronics and defense makers."
-        },
-        {
-          "term": "countermeasures",
-          "definition": "Retaliatory steps a government takes in response to another's action.",
-          "example": "China threatened them over the chip bill."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Mon Dec 28",
-          "what": "U.S. markets reopen; watch chips and rare earth names."
-        },
-        {
-          "when": "By Jan. 1",
-          "what": "Trump's signature, and any Chinese measures."
-        }
-      ],
-      "sources": [
-        {
-          "name": "UPI: China again threatens retaliation if Trump signs chip export bill",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/25/threatens-retaliation-Trump-signs-chip-export-bill/4261798231243"
-        },
-        {
-          "name": "Business Standard: China warns of 'chaos' if Trump signs AI chip export control bill",
-          "url": "https://business-standard.com/world-news/china-warns-of-chaos-if-trump-signs-ai-chip-export-control-bill-126122500814_1.html"
-        },
-        {
-          "name": "Jerusalem Post: China threatens retaliation over US bill restricting access to Nvidia AI chips",
-          "url": "https://www.jpost.com/business-and-innovation/article-919360"
-        },
-        {
-          "name": "The Hill: Trump says he'll sign chip export bill, but 'details' are up to him",
-          "url": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/amp/"
-        }
-      ]
-    },
-    {
-      "id": "iran-says-tankers-hit-sea-mines-in-hormuz-us-disputes-claims-dec-25-2026",
-      "beat": "energy",
-      "headline": "Iran says four tankers hit sea mines and caught fire in Hormuz; the U.S. disputes its claims",
-      "dek": "The claims are unverified. Euronews says Iraq could not export oil on Wednesday; Brent has held near $90.",
-      "importance": 3,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-25T16:53:00-05:00",
-      "updatedAt": "2026-12-25T16:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "Iran's army said four oil tankers hit sea mines and caught fire in the eastern Strait of Hormuz between Wednesday evening and Thursday morning.",
-        "Central Command has often disputed Iran's claims, and Treasury Secretary Bessent accused the IRGC of lying."
-      ],
-      "whatHappened": [
-        "Iran said four oil tankers in the eastern Strait of Hormuz hit sea mines and caught fire from Wednesday evening to Thursday morning, per Euronews, and said they had switched off their tracking systems and ignored Iran's passage rules. None of this has been independently verified. Euronews also says the attacks meant Iraq could not export oil on Wednesday. Central Command has often disputed Iran's nearly daily claims, and Bessent accused the IRGC of 'lying' about tanker fires, per IBTimes. One report says the attacks keep Brent near $90 despite expected oversupply, but that report may be stale, and oil futures did not trade Friday."
-      ],
-      "whyItMatters": [
-        "Disputed claims still move oil when traders cannot check them. Monday's open will show how much risk premium the market assigns."
-      ],
-      "sources": [
-        {
-          "name": "Euronews: Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
-          "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
-        },
-        {
-          "name": "IBTimes: Bessent accuses Iran's IRGC of lying as Tehran reports three tankers catch fire in Hormuz",
-          "url": "https://ibtimes.co.uk/bessent-iran-tanker-fires-strait-hormuz-1840895"
-        }
-      ]
-    },
     {
       "id": "wall-street-last-week-of-2026-fed-minutes-chip-bill-pending-dec-26-2026",
       "beat": "markets",
@@ -401,6 +292,210 @@
         {
           "name": "Silicon Report: China warns of countermeasures as Trump plans to sign AI chip bill",
           "url": "https://www.siliconreport.com/china-warns-of-countermeasures-as-trump-plans-to-sign-ai-chip-bill"
+        }
+      ]
+    },
+    {
+      "id": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026",
+      "beat": "world",
+      "headline": "Trump says the U.S. launched a 'precision strike' on Cuba, hitting a Havana port facility; Havana calls it aggression",
+      "dek": "The Cuban government condemned the attack, a Russian official called it unprovoked, and U.S. stock futures fell.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-28T06:53:00-05:00",
+      "updatedAt": "2026-12-28T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Trump said Monday the U.S. launched a 'precision strike' on Cuba's drone and missile program, and that it destroyed a military facility and naval shipyard in the Port of Havana.",
+        "NPR reports F-35s carried out the strike and calls it the first U.S. attack on Cuba since the Bay of Pigs invasion in 1961; Cuba said the 'aggression violates international law'.",
+        "CNBC reports Trump told the Wall Street Journal he does not expect further strikes; I found no casualty figures."
+      ],
+      "whatHappened": [
+        "President Trump announced on Monday, Dec. 28, that the U.S. had launched a 'precision strike' on Cuba, according to NBC News, NPR, CNBC, ABC (Australia) and Al Jazeera. He said it targeted Cuba's drone and missile program and destroyed a military facility and naval shipyard in the Port of Havana. NPR reports the strike was carried out by F-35 fighter jets. Trump warned that if Cuba makes any offensive move against the U.S., 'a much more powerful and severe attack' would follow, per the reports.",
+        "Cuba's government condemned the attack and said the 'aggression violates international law', according to the reports, and Al Jazeera quotes a senior Russian official calling it an 'unprovoked act of aggression'. CNBC says Trump told the Wall Street Journal that additional strikes were not expected. NBC describes a limited strike, citing an official. Details are still emerging: I found no casualty figures, damage assessments from independent sources, or a statement from other governments beyond Russia. Benzinga reported U.S. stock futures fell after the announcement, but sources differ on the size of the moves."
+      ],
+      "background": [
+        "The U.S. and Cuba have had no diplomatic normalcy for decades, and the last U.S. military action against Cuba of this scale was the 1961 Bay of Pigs invasion, per NPR's framing.",
+        "A strike by the U.S. on another country's territory raises questions of international law, which Cuba and Russia cited, and it can move markets through risk sentiment and shipping and travel exposure in the Caribbean."
+      ],
+      "whyItMatters": [
+        "Markets reopen with a new geopolitical risk on top of the chip law and China's threat. How far Cuba or its allies respond, and whether Washington signals more action, will set how much of this the market prices."
+      ],
+      "views": [
+        {
+          "camp": "A limited, one-off action",
+          "thesis": "Trump says no more strikes are expected, and NBC calls it limited.",
+          "argument": "A short, targeted strike with a stated end lets markets look through it."
+        },
+        {
+          "camp": "A risky escalation",
+          "thesis": "It is the first U.S. attack on Cuba since 1961 and Russia is already condemning it.",
+          "argument": "Reaction from Havana, Moscow or others could widen the dispute and hit risk assets."
+        }
+      ],
+      "interview": {
+        "question": "The U.S. struck Cuba. How do you trade the open?",
+        "answer": "My view is that I would not trade the headline alone. The reason is that the scale and the reaction are unknown and volume is thin. I'd change my mind if Cuba or Russia retaliate or Washington signals more strikes.",
+        "followUp": {
+          "question": "Why do geopolitical shocks move markets?",
+          "answer": "They raise uncertainty, and traders reduce risk until the path is clearer."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "precision strike",
+          "definition": "A targeted military attack aimed at specific facilities rather than broad areas.",
+          "example": "Trump used the term for the Havana attack."
+        },
+        {
+          "term": "risk sentiment",
+          "definition": "How willing investors are to hold riskier assets such as stocks.",
+          "example": "Futures fell after the announcement."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Mon Dec 28",
+          "what": "Reaction from Cuba, Russia and Congress, and the U.S. market open."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NBC News: U.S. launches military strike against Cuba",
+          "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
+        },
+        {
+          "name": "CNBC: Trump says U.S. launched 'precision strike' against Cuba",
+          "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
+        },
+        {
+          "name": "NPR: Trump says U.S. launched 'precision strike' against Cuba",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+        },
+        {
+          "name": "Al Jazeera: US strikes Cuba live, Trump announces Havana port attacks",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
+        }
+      ]
+    },
+    {
+      "id": "trump-wont-sign-chip-export-bill-lets-it-become-law-dec-28-2026",
+      "beat": "policy",
+      "headline": "Trump reverses and will not sign the chip export bill, but lets it become law, calling it 'serious damage' to China ties",
+      "dek": "He said Sunday the bill is 'not necessary'. It becomes law without his signature, only the third such bill of his two terms.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-28T06:53:00-05:00",
+      "updatedAt": "2026-12-28T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Trump said Sunday he will not sign the Export Controls Modernization Act but will let it become law, reversing his Christmas Eve pledge to sign, per CNBC, NBC, ABC and the Washington Post.",
+        "He called it 'not necessary' and said it does 'serious damage' to U.S.-China relations, would speed China's own chip production and hurt U.S. farmers.",
+        "He also hinted he could soften its implementation; I found no effective date."
+      ],
+      "whatHappened": [
+        "Trump said Sunday, Dec. 27, that he will not sign the AI chip export-control bill but will let it become law without his signature, reversing his Christmas Eve statement that he would sign it, according to CNBC, NBC News, ABC News and The Washington Post. He called the bill 'not necessary' and said it does 'serious damage' to the U.S. relationship with China, would push China to accelerate its own chip production and would hurt American farmers. Under the Constitution a bill becomes law if the president neither signs nor vetoes it within 10 days, excluding Sundays; reports note the window runs out before the current Congress ends on Jan. 3.",
+        "The bill passed the House 331-0 and the Senate unanimously. It combines the AI Overwatch Act, the Chip Security Act and the MATCH Act. Reports say Commerce could not grant export licenses for restricted chips to companies in China, though it could authorize covered chips with 15 days' notice to Congress. It is the third bill to take effect without his signature across his two terms, reports say, and he hinted he could soften the law's implementation. Chinese retaliation had not been announced as of my searches, and I did not find when the law formally takes effect."
+      ],
+      "background": [
+        "A bill the president neither signs nor vetoes becomes law after the constitutional window. That avoids a veto fight he would probably lose, since the votes were unanimous or nearly so.",
+        "The law gives the administration discretion, such as notice periods and licenses, so how Commerce uses it matters as much as the text."
+      ],
+      "whyItMatters": [
+        "The law is on the books, and the next questions are China's reply, which Reuters says may include rare earth curbs, and how loosely Commerce applies it. Chip and equipment stocks trade on both."
+      ],
+      "views": [
+        {
+          "camp": "Congress forced a durable fix",
+          "thesis": "A law outlasts any one administration.",
+          "argument": "Unanimous votes after the smuggling scandal made a veto pointless."
+        },
+        {
+          "camp": "The White House keeps flexibility",
+          "thesis": "Discretion in licensing lets Trump soften it.",
+          "argument": "He hinted at softer implementation and said the bill is unnecessary."
+        }
+      ],
+      "interview": {
+        "question": "The bill becomes law without Trump's signature. What changes for Nvidia?",
+        "answer": "My view is that it is now certain but not yet defined. The reason is that Commerce's licensing choices and China's response are still open. I'd change my mind if Commerce announces generous H200 approvals or China bans rare earths.",
+        "followUp": {
+          "question": "Why does it matter that he did not sign?",
+          "answer": "It signals reluctance and leaves room to soften enforcement."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "without signature",
+          "definition": "A bill becomes law if the president neither signs nor vetoes it within the constitutional window.",
+          "example": "The chip bill will become law this way."
+        },
+        {
+          "term": "export controls",
+          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
+          "example": "Licenses for restricted AI chips to China."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "This week",
+          "what": "China's response, rare earth curbs and Commerce's first steps."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Trump says he will let export-control bill become law without his signature",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        },
+        {
+          "name": "NBC News: In a reversal, Trump says he will not sign export control bill",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+        },
+        {
+          "name": "ABC News: Trump says he won't sign chip export control bill but will let it become law",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+        },
+        {
+          "name": "Washington Post: Trump to let chip export restrictions become law without his signature",
+          "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
+        }
+      ]
+    },
+    {
+      "id": "asia-tech-stocks-fall-us-futures-slip-as-chip-bill-becomes-law-dec-28-2026",
+      "beat": "markets",
+      "headline": "Asian tech stocks fall and U.S. futures slip as the chip bill becomes law; Kospi down about 1.6% to 2%",
+      "dek": "Futures snapshots differ. Markets reopen Monday after the Christmas holiday, with trading thin.",
+      "importance": 3,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-28T06:53:00-05:00",
+      "updatedAt": "2026-12-28T06:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Nikkei 225 down about 0.4% to 60,031.43, Kospi down about 1.6% to 5,160.35 (another report says 2%), Hang Seng down about 1.2% with its tech index down nearly 3%; Australia was closed.",
+        "U.S. futures were lower in early snapshots: Dow about -0.06% to -0.2%, S&P 500 about -0.15% to -0.3%, Nasdaq-100 about -0.3% to -0.8%."
+      ],
+      "whatHappened": [
+        "Tech stocks led losses in Asia on Monday after word that the U.S. chip export bill would become law, per Investing.com and AP-based reports. The Nikkei 225 fell about 0.4% to 60,031.43, South Korea's Kospi fell about 1.6% to 5,160.35 in one report and 2% in another, and Hong Kong's Hang Seng slipped about 1.2% with the Hang Seng Tech index down nearly 3%. Australian markets were closed. U.S. futures were lower in early snapshots, but outlets differ: one had the S&P 500 down 0.3% and the Dow down 0.2%, while a CNBC snapshot had S&P 500 futures down 0.15% and the Nasdaq-100 down 0.29%. The Cuba strike news also hit sentiment, per Benzinga, and I cannot separate the two effects. Oil rose, per one headline, but I found no price."
+      ],
+      "whyItMatters": [
+        "Thin holiday trading can exaggerate moves. The open shows how much the market assigns to the chip law and to the Cuba strike."
+      ],
+      "sources": [
+        {
+          "name": "Investing.com: Asia stocks fall on U.S. bill targeting China's access to AI chips",
+          "url": "https://ng.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-2876424"
+        },
+        {
+          "name": "AP via WOKV: Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+          "url": "https://www.wokv.com/news/business/asian-shares-us/FXXNGQOVUQ7Y3PGHQLSF3RZ4OU/"
+        },
+        {
+          "name": "Benzinga: Dow Jones, S&P 500 futures fall after Trump announces US strike on Cuba",
+          "url": "https://benzinga.com/markets/equities/26/12/64444563/stock-market-today-dow-jones-sp-500-futures-fall-after-trump-announces-us-strike-on-cuba-smci-rklb-nvda-in-focus"
         }
       ]
     }
