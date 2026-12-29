@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-29-pm",
+      "number": 135,
+      "editionType": "pm",
+      "publishedAt": "2026-12-29T16:53:00-05:00",
+      "lead": "UN Security Council takes no action on Cuba; Guterres cites international law and the UK and France withhold support",
+      "stories": 6
+    },
+    {
       "id": "2026-12-29-am",
       "number": 134,
       "editionType": "am",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-12-07T06:54:00-05:00",
       "lead": "Nvidia flags material weaknesses in its internal controls and misses its 10-Q deadline; filing now due Wednesday",
       "stories": 3
-    },
-    {
-      "id": "2026-12-06-weekend",
-      "number": 95,
-      "editionType": "weekend",
-      "publishedAt": "2026-12-06T11:53:00-05:00",
-      "lead": "Week ahead: the Fed is expected to raise rates again on Wednesday even after payrolls fell; CPI follows Thursday",
-      "stories": 4
     }
   ]
 }
