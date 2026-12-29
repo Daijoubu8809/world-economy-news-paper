@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-28-pm",
-  "number": 133,
-  "editionType": "pm",
-  "publishedAt": "2026-12-28T16:53:00-05:00",
-  "checkedAt": "2026-12-28T16:53:00-05:00",
-  "nextRunAt": "2026-12-29T06:52:00-05:00",
+  "id": "2026-12-29-am",
+  "number": 134,
+  "editionType": "am",
+  "publishedAt": "2026-12-29T06:53:00-05:00",
+  "checkedAt": "2026-12-29T06:53:00-05:00",
+  "nextRunAt": "2026-12-29T16:52:00-05:00",
   "lead": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Cuba:** Trump says 'we're not finished' and gives Havana a 'short period' to talk.",
-      "**Congress:** Democrats say it was not briefed; some Republicans want hearings.",
-      "**Close:** S&P 500 -0.2% to 7,418.97, Nasdaq -0.4%, Dow -0.1%.",
-      "**Chips:** semiconductors extended their slide."
+      "**Cuba:** reportedly severs relations; UN Security Council to meet; Trump calls retaliation 'foolish'.",
+      "**China:** vows retaliation, announces nothing; Jan. 10 is the rare earth test.",
+      "**Markets:** S&P 500 closed Monday at 7,418.97 (-0.2%).",
+      "**Wednesday:** Fed minutes at 2:00 p.m. ET."
     ],
-    "mood": "Overcast on the water, with two fronts on the chart."
+    "mood": "Two fronts on the chart and the barometer unsteady."
   },
   "tape": {
     "asOf": "Mon close",
@@ -44,21 +44,21 @@
     {
       "id": "cuba-strike",
       "title": "The U.S. strike on Cuba",
-      "line": "Trump says 'we're not finished', gives Cuba a 'short period' to talk; Congress split.",
+      "line": "Cuba reportedly severs relations; UN Security Council to meet Tuesday.",
       "changed": true,
       "storyId": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026"
     },
     {
-      "id": "nvidia-rating",
-      "title": "Nvidia's governance questions",
-      "line": "No change: chip law takes effect without his signature; semiconductors slid.",
-      "changed": false,
-      "storyId": "trump-wont-sign-chip-export-bill-lets-it-become-law-dec-28-2026"
-    },
-    {
       "id": "us-china-truce",
       "title": "The U.S.-China trade truce",
-      "line": "No change: no Chinese measures announced.",
+      "line": "China vows retaliation, none announced; Jan. 10 rare earth pause expiry is the test.",
+      "changed": true,
+      "storyId": "china-vows-chip-law-retaliation-jan-10-first-rare-earth-test-dec-29-2026"
+    },
+    {
+      "id": "nvidia-rating",
+      "title": "Nvidia's governance questions",
+      "line": "No change: chip law takes effect without his signature.",
       "changed": false,
       "storyId": "trump-wont-sign-chip-export-bill-lets-it-become-law-dec-28-2026"
     },
@@ -71,21 +71,21 @@
     }
   ],
   "feature": {
-    "kind": "week-ahead",
-    "date": "2026-12-28",
-    "title": "The week ahead: Fed minutes, thin trading and a new geopolitical risk",
+    "kind": "explainer",
+    "date": "2026-12-29",
+    "title": "The War Powers Resolution: what a president can do without Congress",
     "body": [
-      "Monday, Dec. 28: U.S. markets reopen after Christmas with the Cuba strike and the chip law in the headlines. The scheduled data is the November advance goods trade balance and wholesale and retail inventories, per Schaeffer's.",
-      "Tuesday, Dec. 29: the Case-Shiller home price index.",
-      "Wednesday, Dec. 30: the December Chicago PMI at 9:45 a.m. ET, forecast near 56 against 57.4 in November. At 2:00 p.m. ET the Fed releases the minutes of its Dec. 8-9 meeting, which investors will read for clues on a January rate hike.",
-      "Thursday, Dec. 31: weekly jobless claims at 8:30 a.m. ET, expected near 188,000 to 189,000 against 181,000 previously. Friday, Jan. 1: markets are closed for New Year's Day.",
-      "What to watch: the reaction to the Cuba strike and the chip law, whether China announces countermeasures, and the Fed minutes. Earnings are thin: JPMorgan reports on Jan. 14. Forecasts differ slightly by outlet."
+      "After the U.S. strike on Cuba, Democrats said Congress was not briefed and Sen. Todd Young called for hearings. The legal fight rests on the War Powers Resolution of 1973.",
+      "What it says: the law, passed over President Nixon's veto, requires a president to notify Congress within 48 hours of sending U.S. forces into hostilities, and to end the action within 60 days, with a possible 30-day extension, unless Congress authorizes it or declares war. The Constitution gives Congress the power to declare war and the president the role of commander in chief, and the resolution tries to balance the two.",
+      "What presidents argue: every administration since has said the law is limited or unconstitutional in part, and has relied on the president's power to defend the country from an imminent threat. Trump said Cuba posed a 'direct threat to our homeland' but also that the U.S. had no evidence of an imminent attack, which critics say weakens that argument.",
+      "What Congress can do: it can hold hearings, cut off funding, or pass a joint resolution directing the president to stop. A joint resolution can be vetoed, so ending an operation over the president's objection takes two-thirds of both chambers. Democrats said they will use their incoming majorities in January to press the issue.",
+      "Why markets care: legal limits shape how long and how far an operation can go. The 60-day clock, notice rules and funding fights are the paths by which Congress could restrain further action. I am not offering a legal opinion on this strike, and the facts, including what Congress was told, are still disputed."
     ]
   },
   "numberOfDay": {
-    "value": "7,418.97",
-    "label": "The S&P 500's close, holding its 200-day average per TheStreet",
-    "why": "A shallow slip on a day of heavy headlines."
+    "value": "91%",
+    "label": "China's 2024 share of refined rare earths used in magnets, per the IEA",
+    "why": "It explains why Jan. 10 matters."
   },
   "calendar": [
     {
@@ -205,29 +205,29 @@
     {
       "id": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026",
       "beat": "world",
-      "headline": "Trump says 'we're not finished' with Cuba and gives it a 'short period' to talk; Democrats say Congress was not briefed",
-      "dek": "At a Mar-a-Lago news conference he called Cuba a direct threat to the homeland but did not cite evidence of an imminent attack.",
+      "headline": "Cuba reportedly severs relations and orders U.S. diplomats out as the UN Security Council prepares to meet on the strike",
+      "dek": "Trump said retaliation would be 'foolish'. Havana says it will not talk under coercion, while the U.S. says Rubio is in contact with Cuban officials.",
       "importance": 5,
       "depth": "full",
       "developing": false,
       "publishedAt": "2026-12-28T06:53:00-05:00",
-      "updatedAt": "2026-12-28T16:53:00-05:00",
+      "updatedAt": "2026-12-29T06:53:00-05:00",
       "readMinutes": 3,
       "tldr": [
-        "Trump said the talks could last a short time and that if Cuba does not 'come up with the right answers, we're not finished', per NPR member stations and CNBC; he also warned of 'a force like they've never seen' if Cuba retaliates.",
-        "He called the strike a 'complete success' on a naval shipyard and military facilities in Havana's port area and said the U.S. had no evidence of an imminent attack.",
-        "Democrats including Schumer said Congress was not briefed beforehand; some Republicans, such as Sen. Todd Young, called for hearings, while Florida Republicans applauded."
+        "Per ABC's live coverage, Cuba's foreign minister ordered U.S. diplomats to leave Havana and severed relations; Cuba's president said the government does not engage in dialogue under coercion or intimidation.",
+        "Trump told Cuba retaliation would be 'foolish', and said Rubio had calls scheduled Monday and Tuesday; Cuba denied seeking dialogue.",
+        "The UN Security Council was expected to meet Tuesday; Australia's prime minister called for diplomacy."
       ],
       "whatHappened": [
-        "Trump said at a Mar-a-Lago news conference on Monday, Dec. 28, that Cuba posed a 'direct threat to our homeland' and that all options remain on the table, per CNBC, Deadline and NPR member-station reports. He said the U.S. would talk for a limited time before acting again: 'If they don't come up with the right answers, we're not finished.' He also reportedly said 'we may go all the way' and warned of 'a force like they've never seen' if Cuba retaliates. He called the strike a 'complete success' on a naval shipyard and military facilities in Havana's port area, while also saying the U.S. had no evidence Havana was planning an imminent attack. This differs from earlier reporting, via CNBC, that he did not expect more strikes, so signals have shifted.",
-        "Reaction in Washington split. Senate Democratic leader Chuck Schumer said neither he nor Congress was consulted, and Democrats said they would use their incoming majorities to push back, per The Hill. GOP Sen. Todd Young called for immediate hearings, and Florida Republicans applauded the strike. Cuba's president reportedly called the attack 'cowardly' and 'unjustified', and one outlet reported that Cuba's foreign minister said Havana was severing diplomatic relations with Washington; I could not confirm that. Other reports say Secretary of State Rubio is in touch with Cuba's top officials. I found no casualty figures."
+        "Cuba's foreign minister ordered American diplomats to leave Havana and severed diplomatic relations with the U.S., according to ABC's live coverage on Dec. 29, a step reported by one outlet on Monday that I could not then confirm. Cuba's president said the government does not engage in dialogue under coercion or intimidation. Trump, who said Monday 'we're not finished' and that Cuba had a 'short period' to talk, told Cuba retaliation would be 'foolish', per ABC. He said Secretary of State Marco Rubio had calls scheduled for Monday and Tuesday. Sources differ on whether talks exist: Cuba denied seeking dialogue, while U.S. officials say Rubio is in contact with Cuban leaders.",
+        "The UN Security Council was expected to meet Tuesday, according to ABC News, and Australian Prime Minister Anthony Albanese called for diplomacy. Washington's own debate continues: Democrats say Congress was not briefed, and Sen. Todd Young wants hearings. Trump has said the strike hit a military facility and naval shipyard to 'eliminate its offensive drone and missile program'. I found no casualty figures, no independent damage assessment and no Tuesday futures reports."
       ],
       "background": [
         "The Constitution gives Congress the power to declare war, and presidents have often acted without a vote. Disputes over briefing Congress are a standard feature of such strikes.",
         "'Imminent threat' is the usual legal justification for striking first. Saying there is no evidence of an imminent attack weakens that argument, which is why critics focused on it."
       ],
       "whyItMatters": [
-        "Markets are now pricing a possible repeat. If talks fail and more strikes follow, risk assets and Caribbean shipping and travel could be hit; congressional hearings could constrain follow-on action."
+        "A broken diplomatic relationship and an open-ended deadline make further strikes or sanctions more likely. The UN meeting will show how much support or opposition the U.S. faces."
       ],
       "views": [
         {
@@ -269,20 +269,20 @@
       ],
       "sources": [
         {
-          "name": "CNBC: Trump says Cuba posed 'direct threat to our homeland' after U.S. attacks island",
-          "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+          "name": "ABC News (Australia): Trump tells Cuba retaliation would be 'foolish', Albanese calls for diplomacy",
+          "url": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
         },
         {
-          "name": "WUWM (NPR): Trump says 'we're not finished' after U.S. strikes Cuba",
-          "url": "https://www.wuwm.com/government-politics/2026-12-28/trump-says-were-not-finished-after-u-s-strikes-cuba"
+          "name": "ABC News: Cuba strike live updates, UN Security Council expected to meet Tuesday",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
         },
         {
-          "name": "The Hill: Democrats vow action against Trump over Cuba strike, say Congress not informed",
-          "url": "https://thehill.com/homenews/house/6304134-democrats-blast-unauthorized-cuba-strikes/"
+          "name": "The Hill: Trump warns Cuba of further military action after Havana strikes",
+          "url": "https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/"
         },
         {
-          "name": "Deadline: Trump insists U.S. airstrikes on Cuba were in response to threat",
-          "url": "https://deadline.com/2026/12/trump-cuba-press-conference-1237259187/"
+          "name": "NPR: Trump says 'we're not finished' after U.S. strikes Cuba",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
         }
       ]
     },
@@ -500,6 +500,38 @@
         {
           "name": "TheStreet: Stock market today, December 28, 2026",
           "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "china-vows-chip-law-retaliation-jan-10-first-rare-earth-test-dec-29-2026",
+      "beat": "world",
+      "headline": "China vows chip-law retaliation but announces nothing; Jan. 10, when its rare earth pause ends, is the first real test",
+      "dek": "Reuters reported Beijing weighs a rare earth export ban and curbs on foreign-made tools containing Chinese rare earths.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-29T06:53:00-05:00",
+      "updatedAt": "2026-12-29T06:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Beijing repeated its threat of 'resolute countermeasures' on Monday but announced no measures, per investingLive.",
+        "China's published pause on broader rare earth controls ends Jan. 10, and analysts call that the first test."
+      ],
+      "whatHappened": [
+        "China's foreign ministry said the chip law departs from the two presidents' understanding and repeated its threat of 'resolute countermeasures' on Monday, but announced nothing specific, per investingLive. Reuters reported earlier that China is weighing broader rare earth export curbs, including an outright ban, and may extend its controls to foreign-made chipmaking equipment containing Chinese rare earths. China's pause on broader controls ends Jan. 10, according to investingLive. The IEA put China's share of refined rare earths used in magnets at 91% and of high-performance sintered magnets at 94% in 2024. One report says the chip law takes effect around Jan. 1 without Trump's signature. I found no formal Chinese measure as of Tuesday morning."
+      ],
+      "whyItMatters": [
+        "A reported possibility is not a decision. The Jan. 10 expiry gives China a natural date to act or extend, and the chip law gives it a reason."
+      ],
+      "sources": [
+        {
+          "name": "investingLive: China vows chip-law retaliation, but January 10 is the first real rare earth test",
+          "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/"
+        },
+        {
+          "name": "Reuters via Investing.com: China weighs broader rare earth export curbs",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-5102036"
         }
       ]
     }

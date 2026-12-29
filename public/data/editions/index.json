@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-29-am",
+      "number": 134,
+      "editionType": "am",
+      "publishedAt": "2026-12-29T06:53:00-05:00",
+      "lead": "Cuba reportedly severs relations and orders U.S. diplomats out as the UN Security Council prepares to meet on the strike",
+      "stories": 6
+    },
+    {
       "id": "2026-12-28-pm",
       "number": 133,
       "editionType": "pm",
@@ -310,14 +318,6 @@
       "editionType": "weekend",
       "publishedAt": "2026-12-06T11:53:00-05:00",
       "lead": "Week ahead: the Fed is expected to raise rates again on Wednesday even after payrolls fell; CPI follows Thursday",
-      "stories": 4
-    },
-    {
-      "id": "2026-12-05-weekend",
-      "number": 94,
-      "editionType": "weekend",
-      "publishedAt": "2026-12-05T11:53:00-05:00",
-      "lead": "Stocks sink as AI shares sell off after the jobs miss: Nasdaq -2.37%, S&P 500 -1.47%, erasing the week's gains",
       "stories": 4
     }
   ]
