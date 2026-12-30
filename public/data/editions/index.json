@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-30-pm",
+      "number": 137,
+      "editionType": "pm",
+      "publishedAt": "2026-12-30T16:53:00-05:00",
+      "lead": "Fed minutes show 'almost all' officials expect more hikes, some open to bigger ones; S&P 500 falls 0.84% for a third day",
+      "stories": 4
+    },
+    {
       "id": "2026-12-30-am",
       "number": 136,
       "editionType": "am",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-12-08T06:53:00-05:00",
       "lead": "Futures rebound as the Fed's two-day meeting begins and Nvidia recovers after about 16% in losses over four sessions",
       "stories": 5
-    },
-    {
-      "id": "2026-12-07-pm",
-      "number": 97,
-      "editionType": "pm",
-      "publishedAt": "2026-12-07T16:53:00-05:00",
-      "lead": "Stocks fall again as Nvidia and Tesla slide: S&P 500 -1.02% to 7,222.54, Nasdaq -1.49% to 23,826.04",
-      "stories": 4
     }
   ]
 }

@@ -1,59 +1,59 @@
 {
   "version": 2,
-  "id": "2026-12-30-am",
-  "number": 136,
-  "editionType": "am",
-  "publishedAt": "2026-12-30T06:53:00-05:00",
-  "checkedAt": "2026-12-30T06:53:00-05:00",
-  "nextRunAt": "2026-12-30T16:52:00-05:00",
-  "lead": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026",
+  "id": "2026-12-30-pm",
+  "number": 137,
+  "editionType": "pm",
+  "publishedAt": "2026-12-30T16:53:00-05:00",
+  "checkedAt": "2026-12-30T16:53:00-05:00",
+  "nextRunAt": "2026-12-31T06:52:00-05:00",
+  "lead": "fed-minutes-almost-all-see-more-hikes-sp-500-falls-third-day-dec-30-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Cuba:** Trump says Rubio is in 'extremely good' talks; Havana denies any.",
-      "**Rates:** 10-year yield 5.105% in one report; Fed minutes at 2:00 p.m. ET.",
-      "**Hike odds:** 83.8% for January, per one report.",
-      "**Futures:** mixed; snapshots differ."
+      "**Fed minutes:** 'almost all' participants see further hikes; some open to bigger moves.",
+      "**Close:** S&P 500 -0.84% to 7,331.44, Nasdaq -0.83%, Dow -0.98% to 49,962.51.",
+      "**Streak:** third straight daily loss; S&P 500 negative for December.",
+      "**Cuba:** Trump says talks are 'extremely good'; Havana denies any."
     ],
-    "mood": "Two readings of the same sky."
+    "mood": "The barometer is falling and the captain says more wind."
   },
   "tape": {
-    "asOf": "Tue close",
+    "asOf": "Wed close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "7,393.40",
-        "change": "-0.34%",
+        "value": "7,331.44",
+        "change": "-0.84%",
         "direction": "down"
       },
       {
         "label": "Nasdaq",
-        "value": "24,936.33",
-        "change": "-0.61%",
+        "value": "24,729.82",
+        "change": "-0.83%",
         "direction": "down"
       },
       {
         "label": "Dow",
-        "value": "50,455.94",
-        "change": "-0.05%",
+        "value": "49,962.51",
+        "change": "-0.98%",
         "direction": "down"
       }
     ]
   },
   "storylines": [
     {
-      "id": "cuba-strike",
-      "title": "The U.S. strike on Cuba",
-      "line": "Trump says Rubio is in 'extremely good' talks; Cuba denies any.",
-      "changed": true,
-      "storyId": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026"
-    },
-    {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "10-year at 5.105%, hike odds 83.8%; minutes at 2:00 p.m. ET.",
+      "line": "Minutes: 'almost all' officials see more hikes; some open to bigger moves.",
       "changed": true,
-      "storyId": "futures-mixed-10-year-yield-5-105-fed-minutes-83-8-percent-hike-odds-dec-30-2026"
+      "storyId": "fed-minutes-almost-all-see-more-hikes-sp-500-falls-third-day-dec-30-2026"
+    },
+    {
+      "id": "cuba-strike",
+      "title": "The U.S. strike on Cuba",
+      "line": "No change: Trump says talks are 'extremely good'; Cuba denies any.",
+      "changed": false,
+      "storyId": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026"
     },
     {
       "id": "us-china-truce",
@@ -65,8 +65,9 @@
     {
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
-      "line": "No change: chip law takes effect without his signature.",
-      "changed": false
+      "line": "Nvidia fell about 2.5%; chip law takes effect without his signature.",
+      "changed": true,
+      "storyId": "fed-minutes-almost-all-see-more-hikes-sp-500-falls-third-day-dec-30-2026"
     }
   ],
   "feature": {
@@ -82,17 +83,11 @@
     ]
   },
   "numberOfDay": {
-    "value": "83.8%",
-    "label": "The probability of a quarter-point Fed hike in January, per one report",
-    "why": "Wednesday's minutes can move it."
+    "value": "'Almost all'",
+    "label": "Fed participants who judged further rate increases would likely be appropriate, per the minutes",
+    "why": "A broad consensus for more hikes."
   },
   "calendar": [
-    {
-      "date": "2026-12-30",
-      "time": "9:45 AM",
-      "label": "Chicago PMI (forecast near 56); Fed minutes at 2:00 PM",
-      "why": "The week's main events."
-    },
     {
       "date": "2026-12-31",
       "time": "8:30 AM",
@@ -103,13 +98,19 @@
       "date": "2027-01-01",
       "time": "All day",
       "label": "U.S. markets closed for New Year's Day",
-      "why": "The chip bill's signing window also ends by then."
+      "why": "The chip law's signing window also ends by then."
+    },
+    {
+      "date": "2027-01-10",
+      "time": "All day",
+      "label": "China's pause on broader rare earth controls ends",
+      "why": "First test of its threatened retaliation."
     },
     {
       "date": "2027-01-27",
       "time": "All day",
-      "label": "Fed meeting, per one futures report",
-      "why": "Markets priced a quarter-point hike."
+      "label": "Fed meeting ends (Jan. 26-27)",
+      "why": "Minutes say further hikes are likely."
     }
   ],
   "stories": [
@@ -198,103 +199,6 @@
       ]
     },
     {
-      "id": "stocks-slip-s-p-500-7418-97-cuba-strike-chip-curbs-yields-dec-28-2026",
-      "beat": "markets",
-      "headline": "Stocks slip as the Cuba strike, chip curbs and higher yields weigh: S&P 500 -0.2% to 7,418.97, Nasdaq -0.4%",
-      "dek": "The Dow fell about 0.1%. Semiconductors extended their slide, and Big Tech was among the heaviest drags.",
-      "importance": 4,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-28T16:53:00-05:00",
-      "updatedAt": "2026-12-28T16:53:00-05:00",
-      "readMinutes": 2,
-      "tldr": [
-        "Closes per CNBC, Yahoo Finance and Greenwich Time: S&P 500 **7,418.97 (-0.2%)**, Nasdaq **25,090.63 (-0.4%)**, Dow **50,481.92 (-0.1%)**.",
-        "TheStreet ties the S&P 500's slip to the Cuba strike; Yahoo cites higher Treasury yields, chip export restrictions and geopolitical tension.",
-        "Semiconductors extended their slide, per TheStreet; I found no oil price or yield level."
-      ],
-      "whatHappened": [
-        "U.S. stocks slipped on the first session after Christmas. The S&P 500 closed at 7,418.97, down about 0.2%, the Nasdaq Composite fell about 0.4% to 25,090.63 and the Dow fell about 0.1% to 50,481.92, per CNBC, Yahoo Finance and Greenwich Time. Each fits Thursday's closes plus the day's move: the S&P 500 lost about 12 points, the Nasdaq about 97 and the Dow about 57. TheStreet says the S&P 500 held its 200-day average and that semiconductors extended their slide, and Yahoo says higher Treasury yields, new chip-export restrictions and geopolitical tension weighed.",
-        "Some pages labeled Dec. 28 show a gain with the S&P 500 at 7,430.93 and the Dow at 50,539.15, but those are Thursday's Christmas Eve closes mislabeled, so I discarded them. Trading was thin in the holiday week. I did not find a Treasury yield, an oil price or a Nvidia move for the session, and I cannot separate the effects of the Cuba strike from the chip law."
-      ],
-      "background": [
-        "The 200-day moving average is the average closing price over the past 200 trading days. Traders use it as a rough line between an uptrend and a downtrend.",
-        "Mislabeled dates are common in aggregator pages. Matching a quoted close to the prior day's close and the stated move catches most of them."
-      ],
-      "whyItMatters": [
-        "The index is only about 0.2% below its Christmas Eve level, so the slip is shallow. Wednesday's Fed minutes and any further Cuba action or Chinese reply are the next risks."
-      ],
-      "marketReaction": [
-        {
-          "asset": "S&P 500",
-          "move": "-0.2%",
-          "direction": "down"
-        },
-        {
-          "asset": "Nasdaq",
-          "move": "-0.4%",
-          "direction": "down"
-        },
-        {
-          "asset": "Dow",
-          "move": "-0.1%",
-          "direction": "down"
-        }
-      ],
-      "views": [
-        {
-          "camp": "A mild pause",
-          "thesis": "A 0.2% dip on thin volume is noise.",
-          "argument": "The index held its 200-day average and the Dow barely moved."
-        },
-        {
-          "camp": "Risks are stacking",
-          "thesis": "Chips, Cuba, 5% yields and the Fed all point the same way.",
-          "argument": "Semiconductors are sliding and the trade truce is now under pressure from the chip law."
-        }
-      ],
-      "interview": {
-        "question": "Stocks slipped on Cuba and chips. Do you sell into year-end?",
-        "answer": "My view is that I would hold and watch Wednesday. The reason is that the dip is shallow and liquidity is thin. I'd change my mind if the S&P 500 loses its 200-day average or yields rise further.",
-        "followUp": {
-          "question": "What is the 200-day average telling us?",
-          "answer": "It marks the long trend, and a break below it often triggers more selling."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "200-day moving average",
-          "definition": "The average closing price over the last 200 trading days, used as a trend gauge.",
-          "example": "The S&P 500 held it, per TheStreet."
-        },
-        {
-          "term": "semiconductors",
-          "definition": "Chipmakers and related companies, a heavy weight in tech indexes.",
-          "example": "They extended their slide Monday."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Wed Dec 30",
-          "what": "Chicago PMI at 9:45 a.m. and Fed minutes at 2:00 p.m. ET."
-        }
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Finance: How major US stock indexes fared Monday 12/28/2026",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
-        },
-        {
-          "name": "CNBC: Stock market news for Dec. 28, 2026",
-          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "TheStreet: Stock market today, December 28, 2026",
-          "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-        }
-      ]
-    },
-    {
       "id": "china-vows-chip-law-retaliation-jan-10-first-rare-earth-test-dec-29-2026",
       "beat": "world",
       "headline": "China vows chip-law retaliation but announces nothing; Jan. 10, when its rare earth pause ends, is the first real test",
@@ -323,42 +227,6 @@
         {
           "name": "Reuters via Investing.com: China weighs broader rare earth export curbs",
           "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-5102036"
-        }
-      ]
-    },
-    {
-      "id": "tech-drags-stocks-lower-sp-500-7393-40-micron-falls-yields-rise-dec-29-2026",
-      "beat": "markets",
-      "headline": "Tech drags stocks to a second straight loss: S&P 500 -0.3% to 7,393.40, Nasdaq -0.6%, as Micron falls and yields rise",
-      "dek": "The Dow slipped 0.1% to 50,455.94. Yahoo said markets stayed relatively quiet despite geopolitical headlines.",
-      "importance": 4,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-29T16:53:00-05:00",
-      "updatedAt": "2026-12-29T16:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "AP closes: S&P 500 **7,393.40 (-0.3%)**, Nasdaq **24,936.33 (-154.30, -0.6%)**, Dow **50,455.94 (-25.98, -0.1%)**.",
-        "Yahoo's midday report had Micron down over 4% and Nvidia down over 1%, with Treasury yields rising."
-      ],
-      "whatHappened": [
-        "U.S. stocks fell for a second straight day on Tuesday, led by technology. The S&P 500 fell about 0.3% to 7,393.40, the Nasdaq Composite fell 154.30 points, or 0.6%, to 24,936.33, and the Dow dropped 25.98 points, or 0.1%, to 50,455.94, per AP closing figures, which fit Monday's closes. StockTitan, using CNBC data, gives slightly different percentages. Yahoo's midday report tied the weakness to Micron falling over 4% and Nvidia over 1% as Treasury yields rose, and said the market stayed relatively quiet despite hostilities with Iran, AI concerns and geopolitical rumblings. I did not find a yield level or an oil price."
-      ],
-      "whyItMatters": [
-        "The S&P 500 is about 0.5% below its Christmas Eve close of about 7,431. Wednesday's Fed minutes are the next scheduled test."
-      ],
-      "sources": [
-        {
-          "name": "Seattle Times (AP): How major US stock indexes fared Tuesday 12/29/2026",
-          "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
-        },
-        {
-          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, yields rise",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
-        },
-        {
-          "name": "StockTitan: Stock market today live, December 29, 2026, tech stocks drag the market lower",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
         }
       ]
     },
@@ -395,6 +263,116 @@
         {
           "name": "Investing.com: Asian stocks advance despite US strike on Cuba as gold steadies near $3,600",
           "url": "https://www.investing.com/analysis/asian-stocks-advance-despite-us-strike-on-cuba-as-gold-steadies-near-3600-200694379"
+        }
+      ]
+    },
+    {
+      "id": "fed-minutes-almost-all-see-more-hikes-sp-500-falls-third-day-dec-30-2026",
+      "beat": "fed-macro",
+      "headline": "Fed minutes show 'almost all' officials expect more hikes, some open to bigger ones; S&P 500 falls 0.84% for a third day",
+      "dek": "All officials backed December's quarter-point hike to 4.00%-4.25%. The Dow fell 493 points, and Nvidia slid about 2.5%.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-30T16:53:00-05:00",
+      "updatedAt": "2026-12-30T16:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "The minutes of the Dec. 8-9 meeting say 'almost all participants judged that further increases in the target range... would likely be appropriate', and some saw a case for larger moves, per CNBC and Bloomberg.",
+        "Closes: S&P 500 **7,331.44 (-0.84%)**, Nasdaq **24,729.82 (-0.83%)**, Dow **49,962.51 (-493.43, -0.98%)**, per CNBC.",
+        "The S&P 500 is negative for December and heading for a fourth losing month, per CNBC, though still up about 7.1% for the year."
+      ],
+      "whatHappened": [
+        "The Federal Reserve released the minutes of its Dec. 8-9 meeting on Wednesday, Dec. 30, at 2:00 p.m. ET. They show all officials supported December's quarter-point hike to a range of 4.00% to 4.25%, per Bloomberg, and that 'almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks.' Per CNBC, some officials were open to bigger moves than quarter-point steps. Most participants assessed that progress on lowering inflation had stalled, and a majority stressed that inflation was broad based. The minutes also flagged cyberattacks as a risk to the economy, per The Washington Post. The next meeting is Jan. 26-27.",
+        "Stocks fell for a third straight day. The S&P 500 lost 0.84% to 7,331.44, the Nasdaq 0.83% to 24,729.82, and the Dow 493.43 points, or 0.98%, to 49,962.51, per CNBC, fitting Tuesday's closes plus the day's move. Tech led the selling, and Nvidia fell about 2.5%, per News Times. The decline puts the S&P 500 in negative territory for December, with a fourth losing month in sight, though it is still up about 7.1% for the year. Treasury yields edged lower after the release, per one account; I did not find a closing yield. I did not find the Chicago PMI result."
+      ],
+      "background": [
+        "Fed minutes record the discussion at a meeting about three weeks later. 'Almost all participants' is stronger than 'many' or 'several', and it signals a broad consensus.",
+        "A move larger than a quarter point is a bigger signal of urgency. Even the openness of some officials to one can lift rate expectations."
+      ],
+      "whyItMatters": [
+        "Markets priced about an 83.8% chance of a January hike in one report, and the minutes make a hike and further ones more likely. With the S&P 500 down three days and the 10-year near 5%, rates are now the main driver of stocks."
+      ],
+      "marketReaction": [
+        {
+          "asset": "S&P 500",
+          "move": "-0.84%",
+          "direction": "down"
+        },
+        {
+          "asset": "Nasdaq",
+          "move": "-0.83%",
+          "direction": "down"
+        },
+        {
+          "asset": "Dow",
+          "move": "-0.98%",
+          "direction": "down"
+        },
+        {
+          "asset": "Nvidia",
+          "move": "about -2.5%",
+          "direction": "down"
+        }
+      ],
+      "views": [
+        {
+          "camp": "The Fed is behind inflation",
+          "thesis": "Stalled progress and broad-based inflation justify faster hikes.",
+          "argument": "Core PCE is 3.4% and 'almost all' officials expect more increases."
+        },
+        {
+          "camp": "The Fed risks overtightening",
+          "thesis": "Rates near 5% on the 10-year and falling stocks warn of a slowdown.",
+          "argument": "Monthly core was soft at 0.2%, and geopolitical shocks add drag."
+        }
+      ],
+      "interview": {
+        "question": "The minutes point to more hikes. How do you position for January?",
+        "answer": "My view is that I would stay defensive until the January meeting. The reason is that officials signaled a broad consensus and some openness to larger moves. I'd change my mind if core inflation falls clearly or the minutes' tone is walked back.",
+        "followUp": {
+          "question": "Why does 'larger moves' matter?",
+          "answer": "It widens the range of outcomes, so traders add a premium for a bigger hike."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "FOMC minutes",
+          "definition": "The record of what Federal Reserve policymakers discussed at a meeting, released about three weeks later.",
+          "example": "The Dec. 8-9 minutes came out Dec. 30."
+        },
+        {
+          "term": "federal funds rate",
+          "definition": "The Fed's target for overnight bank lending, which anchors other rates.",
+          "example": "It is now 4.00% to 4.25%."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Thu Dec 31",
+          "what": "Weekly jobless claims at 8:30 a.m. ET."
+        },
+        {
+          "when": "Jan 26-27",
+          "what": "The next Fed meeting."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+        },
+        {
+          "name": "Bloomberg: Fed officials unanimous on December rate hike, signal more increases likely",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+        },
+        {
+          "name": "Federal Reserve: Minutes of the FOMC, December 8-9, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+        },
+        {
+          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
         }
       ]
     }
