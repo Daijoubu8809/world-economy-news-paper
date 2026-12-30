@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-29-pm",
-  "number": 135,
-  "editionType": "pm",
-  "publishedAt": "2026-12-29T16:53:00-05:00",
-  "checkedAt": "2026-12-29T16:53:00-05:00",
-  "nextRunAt": "2026-12-30T06:52:00-05:00",
+  "id": "2026-12-30-am",
+  "number": 136,
+  "editionType": "am",
+  "publishedAt": "2026-12-30T06:53:00-05:00",
+  "checkedAt": "2026-12-30T06:53:00-05:00",
+  "nextRunAt": "2026-12-30T16:52:00-05:00",
   "lead": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Cuba:** the UN Security Council took no action; Guterres cited international law.",
-      "**Allies:** one report says the UK and France declined to back the U.S.",
-      "**Close:** S&P 500 -0.3% to 7,393.40, Nasdaq -0.6%, Dow -0.1%.",
-      "**Wednesday:** Fed minutes at 2:00 p.m. ET."
+      "**Cuba:** Trump says Rubio is in 'extremely good' talks; Havana denies any.",
+      "**Rates:** 10-year yield 5.105% in one report; Fed minutes at 2:00 p.m. ET.",
+      "**Hike odds:** 83.8% for January, per one report.",
+      "**Futures:** mixed; snapshots differ."
     ],
-    "mood": "Gray swell, no storm yet."
+    "mood": "Two readings of the same sky."
   },
   "tape": {
     "asOf": "Tue close",
@@ -44,9 +44,16 @@
     {
       "id": "cuba-strike",
       "title": "The U.S. strike on Cuba",
-      "line": "UN Security Council took no action; Guterres cited international law.",
+      "line": "Trump says Rubio is in 'extremely good' talks; Cuba denies any.",
       "changed": true,
       "storyId": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026"
+    },
+    {
+      "id": "fed-december",
+      "title": "The Fed's December decision",
+      "line": "10-year at 5.105%, hike odds 83.8%; minutes at 2:00 p.m. ET.",
+      "changed": true,
+      "storyId": "futures-mixed-10-year-yield-5-105-fed-minutes-83-8-percent-hike-odds-dec-30-2026"
     },
     {
       "id": "us-china-truce",
@@ -59,33 +66,25 @@
       "id": "nvidia-rating",
       "title": "Nvidia's governance questions",
       "line": "No change: chip law takes effect without his signature.",
-      "changed": false,
-      "storyId": "trump-wont-sign-chip-export-bill-lets-it-become-law-dec-28-2026"
-    },
-    {
-      "id": "fed-december",
-      "title": "The Fed's December decision",
-      "line": "Minutes due Wednesday at 2:00 p.m. ET; stocks down two days.",
-      "changed": true,
-      "storyId": "tech-drags-stocks-lower-sp-500-7393-40-micron-falls-yields-rise-dec-29-2026"
+      "changed": false
     }
   ],
   "feature": {
-    "kind": "explainer",
-    "date": "2026-12-29",
-    "title": "The War Powers Resolution: what a president can do without Congress",
+    "kind": "debate",
+    "date": "2026-12-30",
+    "title": "Should the Fed raise rates again in January?",
     "body": [
-      "After the U.S. strike on Cuba, Democrats said Congress was not briefed and Sen. Todd Young called for hearings. The legal fight rests on the War Powers Resolution of 1973.",
-      "What it says: the law, passed over President Nixon's veto, requires a president to notify Congress within 48 hours of sending U.S. forces into hostilities, and to end the action within 60 days, with a possible 30-day extension, unless Congress authorizes it or declares war. The Constitution gives Congress the power to declare war and the president the role of commander in chief, and the resolution tries to balance the two.",
-      "What presidents argue: every administration since has said the law is limited or unconstitutional in part, and has relied on the president's power to defend the country from an imminent threat. Trump said Cuba posed a 'direct threat to our homeland' but also that the U.S. had no evidence of an imminent attack, which critics say weakens that argument.",
-      "What Congress can do: it can hold hearings, cut off funding, or pass a joint resolution directing the president to stop. A joint resolution can be vetoed, so ending an operation over the president's objection takes two-thirds of both chambers. Democrats said they will use their incoming majorities in January to press the issue.",
-      "Why markets care: legal limits shape how long and how far an operation can go. The 60-day clock, notice rules and funding fights are the paths by which Congress could restrain further action. I am not offering a legal opinion on this strike, and the facts, including what Congress was told, are still disputed."
+      "The question: core PCE inflation rose to 3.4% in November, the highest in about three years, the 10-year yield is above 5%, and one report puts the odds of a January quarter-point hike at 83.8%. Wednesday's minutes will show how the committee debated it. Should the Fed hike?",
+      "The case for hiking: inflation is moving the wrong way. Core PCE rose to 3.4% from 3.3%, and the Fed's target is 2%. Q3 GDP grew 4.3% and jobless claims were reported at 181,000, a low level, so the economy can take higher rates. Supporters say that acting now is cheaper than a later, harder tightening, and that credibility is at stake after years above target.",
+      "The case for waiting: monthly core was only 0.2%, below the 0.3% expected, so the annual rise partly reflects older months. Hikes work with a lag, and the Fed has already raised rates this year. Critics add that the 10-year yield near 5% is itself tightening conditions, that tech stocks are slipping, and that oil and geopolitical shocks from Iran and Cuba could slow growth on their own.",
+      "What markets are doing: with hike odds above 80%, most of a January move is priced in. The surprise would be a hold. A hike that comes with signals of more could push the 10-year higher, while a hike that sounds like the last one could bring relief.",
+      "Your call: weigh the risk of inflation taking hold against the risk of tightening into a slowdown. Which mistake costs more? Forecasts and odds vary by source."
     ]
   },
   "numberOfDay": {
-    "value": "0",
-    "label": "UN Security Council resolutions or joint statements adopted on the Cuba strike",
-    "why": "Council deadlock leaves the dispute to Washington and Havana."
+    "value": "83.8%",
+    "label": "The probability of a quarter-point Fed hike in January, per one report",
+    "why": "Wednesday's minutes can move it."
   },
   "calendar": [
     {
@@ -117,29 +116,29 @@
     {
       "id": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026",
       "beat": "world",
-      "headline": "UN Security Council takes no action on Cuba; Guterres cites international law and the UK and France withhold support",
-      "dek": "Cuba denies having offensive weapons and denies talks with Rubio. Trump has not ruled out further attacks.",
+      "headline": "Trump says Rubio is in 'extremely good' talks with Cuba; Havana denies any talks and halts migrant return flights",
+      "dek": "Trump says he wants political change in Cuba. The New York Times reports a brief Rubio call with Raul Castro's grandson, which Rubio has not confirmed.",
       "importance": 5,
       "depth": "full",
       "developing": false,
       "publishedAt": "2026-12-28T06:53:00-05:00",
-      "updatedAt": "2026-12-29T16:53:00-05:00",
+      "updatedAt": "2026-12-30T06:53:00-05:00",
       "readMinutes": 3,
       "tldr": [
-        "The Security Council met in emergency session Tuesday and took no action, with no resolution or joint statement; the U.S. can veto substantive resolutions.",
-        "Secretary-General Guterres told the council the bombing violated international law and warned against more military action; one report says Britain and France would not back the U.S.",
-        "Cuba's UN ambassador said Cuba has 'neither acquired nor developed offensive weapons' to attack the U.S., and its foreign minister denied Trump's claim that Rubio is talking with senior Cuban officials."
+        "Trump said Rubio is delivering U.S. terms and speaking with Cuban figures daily or even hourly, calling the talks 'extremely good' and the strike 'the beginning of freedom for Cuba', per CBS, Yahoo and Times of Israel.",
+        "Cuba's foreign minister, Bruno Rodríguez, said there were no talks with the U.S. before, during or after the strikes; Cuba severed relations and suspended flights returning Cuban migrants.",
+        "The New York Times reported Rubio spoke briefly Monday with Raul Castro's grandson; Rubio has not confirmed it, and I found no U.S. list of terms."
       ],
       "whatHappened": [
-        "The UN Security Council held an emergency meeting on Tuesday, Dec. 29, on the U.S. strike on Cuba and ended without action, according to AP-based reports, CBC and others: no resolution was adopted and no joint statement was issued. As a permanent member with veto power, the U.S. can block substantive resolutions. Secretary-General António Guterres told the council that the bombing violated international law and warned all parties against more military action, per the reports. Several members criticized the strike on a Havana naval shipyard. TVP World reports that Britain and France broke ranks with the U.S. and declined to back the strikes. Panama renewed an offer to host talks.",
-        "Cuba's ambassador told the council that Cuba has 'neither acquired nor developed offensive weapons to attack the United States', and Cuba's foreign minister denied Trump's claim that Rubio is holding talks with senior Cuban officials. Havana has severed diplomatic relations and ordered U.S. diplomats out, per ABC. Trump has not ruled out further attacks, per reports, and CBS has said no further operations are planned, so signals still conflict. I found no casualty figures and no independent damage assessment."
+        "Trump said Wednesday, Dec. 30, that Secretary of State Marco Rubio is in 'extremely good' talks with Cuba, according to CBS News, Times of Israel and 3News, a day after Havana denied any. He said Rubio had been sent to deliver U.S. terms and was talking to Cuban figures on a daily or 'hourly' basis, and that he wants political change on the island. Cuba's foreign minister told a press conference in Havana that there were no talks with the U.S. government before, during or after the strikes. Cuba also announced it was severing diplomatic relations and suspending flights returning Cuban migrants to the island, per Yahoo's summary of the reports.",
+        "The New York Times reported that Rubio spoke briefly by phone on Monday with Raul Guillermo Rodriguez Castro, the grandson of Raúl Castro. Rubio has not confirmed this and would not say whom the U.S. is talking to or what it proposes. NBC reports the U.S. ambassador told the UN that Trump 'did his duty'. Fortune's headline says Trump railed against a lack of international support. The accounts conflict, and I found no independent confirmation of talks, no list of U.S. terms, and no casualty figures."
       ],
       "background": [
         "The Constitution gives Congress the power to declare war, and presidents have often acted without a vote. Disputes over briefing Congress are a standard feature of such strikes.",
         "'Imminent threat' is the usual legal justification for striking first. Saying there is no evidence of an imminent attack weakens that argument, which is why critics focused on it."
       ],
       "whyItMatters": [
-        "The strike now faces diplomatic criticism from U.S. allies, and Cuba's denial of an offensive program undercuts the stated justification. Without Council action, the next steps are bilateral: more strikes, talks through Panama or sanctions."
+        "The administration is pairing force with a demand for political change, and Havana is rejecting talks in public. If a back-channel exists, it could lead to a deal or to more strikes, and markets would read each as a different risk."
       ],
       "views": [
         {
@@ -181,140 +180,20 @@
       ],
       "sources": [
         {
-          "name": "CBC: U.S. strike on Cuba draws criticism at UN Security Council emergency meeting",
-          "url": "https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232"
+          "name": "CBS News: Trump says U.S. is having 'extremely good talks' with Cuba after airstrikes",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
         },
         {
-          "name": "AP via KDH News: US faces criticism at UN over Cuba strike but Security Council takes no action",
-          "url": "https://kdhnews.com/news/nation/the-latest-us-faces-criticism-at-un-over-cuba-strike-but-security-council-takes-no/article_c8d3fc93-55c7-5964-b343-873df2ba1547.html"
+          "name": "3News: Trump says Rubio is in 'extremely good' talks with Cuba, a day after Havana denied any",
+          "url": "https://3news.com/news/world/trump-rubio-cuba-talks-havana-denies"
         },
         {
-          "name": "TVP World: Cuba denies developing offensive weapons as US faces criticism at UN",
-          "url": "https://tvpworld.com/97279334/uk-and-france-break-ranks-with-us-over-cuba-strikes-at-un"
+          "name": "Yahoo News: Trump signals progress in Cuba talks, says Rubio presenting U.S. terms",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-signals-progress-cuba-talks-021728103.html"
         },
         {
-          "name": "MS NOW: Cuba live updates, U.S. ambassador to U.N. defiant as Cuba hits back",
-          "url": "https://www.ms.now/liveblog/cuba-trump-rubio-strike-live-updates"
-        }
-      ]
-    },
-    {
-      "id": "trump-wont-sign-chip-export-bill-lets-it-become-law-dec-28-2026",
-      "beat": "policy",
-      "headline": "Trump reverses and will not sign the chip export bill, but lets it become law, calling it 'serious damage' to China ties",
-      "dek": "He said Sunday the bill is 'not necessary'. It becomes law without his signature, only the third such bill of his two terms.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-28T06:53:00-05:00",
-      "updatedAt": "2026-12-28T06:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Trump said Sunday he will not sign the Export Controls Modernization Act but will let it become law, reversing his Christmas Eve pledge to sign, per CNBC, NBC, ABC and the Washington Post.",
-        "He called it 'not necessary' and said it does 'serious damage' to U.S.-China relations, would speed China's own chip production and hurt U.S. farmers.",
-        "He also hinted he could soften its implementation; I found no effective date."
-      ],
-      "whatHappened": [
-        "Trump said Sunday, Dec. 27, that he will not sign the AI chip export-control bill but will let it become law without his signature, reversing his Christmas Eve statement that he would sign it, according to CNBC, NBC News, ABC News and The Washington Post. He called the bill 'not necessary' and said it does 'serious damage' to the U.S. relationship with China, would push China to accelerate its own chip production and would hurt American farmers. Under the Constitution a bill becomes law if the president neither signs nor vetoes it within 10 days, excluding Sundays; reports note the window runs out before the current Congress ends on Jan. 3.",
-        "The bill passed the House 331-0 and the Senate unanimously. It combines the AI Overwatch Act, the Chip Security Act and the MATCH Act. Reports say Commerce could not grant export licenses for restricted chips to companies in China, though it could authorize covered chips with 15 days' notice to Congress. It is the third bill to take effect without his signature across his two terms, reports say, and he hinted he could soften the law's implementation. Chinese retaliation had not been announced as of my searches, and I did not find when the law formally takes effect."
-      ],
-      "background": [
-        "A bill the president neither signs nor vetoes becomes law after the constitutional window. That avoids a veto fight he would probably lose, since the votes were unanimous or nearly so.",
-        "The law gives the administration discretion, such as notice periods and licenses, so how Commerce uses it matters as much as the text."
-      ],
-      "whyItMatters": [
-        "The law is on the books, and the next questions are China's reply, which Reuters says may include rare earth curbs, and how loosely Commerce applies it. Chip and equipment stocks trade on both."
-      ],
-      "views": [
-        {
-          "camp": "Congress forced a durable fix",
-          "thesis": "A law outlasts any one administration.",
-          "argument": "Unanimous votes after the smuggling scandal made a veto pointless."
-        },
-        {
-          "camp": "The White House keeps flexibility",
-          "thesis": "Discretion in licensing lets Trump soften it.",
-          "argument": "He hinted at softer implementation and said the bill is unnecessary."
-        }
-      ],
-      "interview": {
-        "question": "The bill becomes law without Trump's signature. What changes for Nvidia?",
-        "answer": "My view is that it is now certain but not yet defined. The reason is that Commerce's licensing choices and China's response are still open. I'd change my mind if Commerce announces generous H200 approvals or China bans rare earths.",
-        "followUp": {
-          "question": "Why does it matter that he did not sign?",
-          "answer": "It signals reluctance and leaves room to soften enforcement."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "without signature",
-          "definition": "A bill becomes law if the president neither signs nor vetoes it within the constitutional window.",
-          "example": "The chip bill will become law this way."
-        },
-        {
-          "term": "export controls",
-          "definition": "Rules that restrict sales of sensitive technology to certain countries.",
-          "example": "Licenses for restricted AI chips to China."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "This week",
-          "what": "China's response, rare earth curbs and Commerce's first steps."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Trump says he will let export-control bill become law without his signature",
-          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-        },
-        {
-          "name": "NBC News: In a reversal, Trump says he will not sign export control bill",
-          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
-        },
-        {
-          "name": "ABC News: Trump says he won't sign chip export control bill but will let it become law",
-          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
-        },
-        {
-          "name": "Washington Post: Trump to let chip export restrictions become law without his signature",
-          "url": "https://www.washingtonpost.com/politics/2026/12/27/trump-let-chip-export-restrictions-become-law-without-his-signature/"
-        }
-      ]
-    },
-    {
-      "id": "asia-tech-stocks-fall-us-futures-slip-as-chip-bill-becomes-law-dec-28-2026",
-      "beat": "markets",
-      "headline": "Asian tech stocks fall and U.S. futures slip as the chip bill becomes law; Kospi down about 1.6% to 2%",
-      "dek": "Futures snapshots differ. Markets reopen Monday after the Christmas holiday, with trading thin.",
-      "importance": 3,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-28T06:53:00-05:00",
-      "updatedAt": "2026-12-28T06:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "Nikkei 225 down about 0.4% to 60,031.43, Kospi down about 1.6% to 5,160.35 (another report says 2%), Hang Seng down about 1.2% with its tech index down nearly 3%; Australia was closed.",
-        "U.S. futures were lower in early snapshots: Dow about -0.06% to -0.2%, S&P 500 about -0.15% to -0.3%, Nasdaq-100 about -0.3% to -0.8%."
-      ],
-      "whatHappened": [
-        "Tech stocks led losses in Asia on Monday after word that the U.S. chip export bill would become law, per Investing.com and AP-based reports. The Nikkei 225 fell about 0.4% to 60,031.43, South Korea's Kospi fell about 1.6% to 5,160.35 in one report and 2% in another, and Hong Kong's Hang Seng slipped about 1.2% with the Hang Seng Tech index down nearly 3%. Australian markets were closed. U.S. futures were lower in early snapshots, but outlets differ: one had the S&P 500 down 0.3% and the Dow down 0.2%, while a CNBC snapshot had S&P 500 futures down 0.15% and the Nasdaq-100 down 0.29%. The Cuba strike news also hit sentiment, per Benzinga, and I cannot separate the two effects. Oil rose, per one headline, but I found no price."
-      ],
-      "whyItMatters": [
-        "Thin holiday trading can exaggerate moves. The open shows how much the market assigns to the chip law and to the Cuba strike."
-      ],
-      "sources": [
-        {
-          "name": "Investing.com: Asia stocks fall on U.S. bill targeting China's access to AI chips",
-          "url": "https://ng.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-2876424"
-        },
-        {
-          "name": "AP via WOKV: Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
-          "url": "https://www.wokv.com/news/business/asian-shares-us/FXXNGQOVUQ7Y3PGHQLSF3RZ4OU/"
-        },
-        {
-          "name": "Benzinga: Dow Jones, S&P 500 futures fall after Trump announces US strike on Cuba",
-          "url": "https://benzinga.com/markets/equities/26/12/64444563/stock-market-today-dow-jones-sp-500-futures-fall-after-trump-announces-us-strike-on-cuba-smci-rklb-nvda-in-focus"
+          "name": "NBC News: Live updates, Trump 'did his duty' with Cuba strike, U.S. ambassador tells U.N.",
+          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
         }
       ]
     },
@@ -480,6 +359,42 @@
         {
           "name": "StockTitan: Stock market today live, December 29, 2026, tech stocks drag the market lower",
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+        }
+      ]
+    },
+    {
+      "id": "futures-mixed-10-year-yield-5-105-fed-minutes-83-8-percent-hike-odds-dec-30-2026",
+      "beat": "fed-macro",
+      "headline": "Futures are mixed and the 10-year yield hits 5.105% before Fed minutes; traders price an 83.8% chance of a January hike",
+      "dek": "The Dec. 8-9 minutes are due at 2:00 p.m. ET. Reports differ on the direction of futures and on Asia's moves.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-30T06:53:00-05:00",
+      "updatedAt": "2026-12-30T06:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "One report has the 10-year yield at 5.105%, its highest since Dec. 4; another puts the January hike odds at 83.8%.",
+        "CNBC says futures edged higher after the Santa rally wavered; Fortune's earlier report had them down about 0.1% to 0.2% on Cuba."
+      ],
+      "whatHappened": [
+        "Stock futures were mixed early Wednesday ahead of the Fed's minutes at 2:00 p.m. ET. CNBC's live blog says futures edged higher after the Santa Claus rally faltered. Fortune's report from late Tuesday had Dow futures down 0.23%, Nasdaq-100 futures down 0.24% and S&P 500 futures down 0.14% on the Cuba strike, so the two snapshots are from different times. One report says the 10-year Treasury yield rose to 5.105%, its highest since Dec. 4, and another puts the probability of a quarter-point hike at the January meeting at 83.8%. Asia was mixed: one summary has the Kospi up 1.2% to 5,200.88 and the Nikkei up 0.7% to 60,377.70, while others say they fell, which may reflect different time stamps. I did not find the Chicago PMI result."
+      ],
+      "whyItMatters": [
+        "A yield above 5.1% and hike odds near 84% leave stocks little room for hawkish minutes. The tone of the minutes is the day's main scheduled risk."
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes",
+          "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Fortune: U.S. stock futures slide, Cuba bombing hurts airline shares",
+          "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron/"
+        },
+        {
+          "name": "Investing.com: Asian stocks advance despite US strike on Cuba as gold steadies near $3,600",
+          "url": "https://www.investing.com/analysis/asian-stocks-advance-despite-us-strike-on-cuba-as-gold-steadies-near-3600-200694379"
         }
       ]
     }
