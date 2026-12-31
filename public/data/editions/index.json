@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-31-am",
+      "number": 138,
+      "editionType": "am",
+      "publishedAt": "2026-12-31T06:53:00-05:00",
+      "lead": "Oil jumps about 4% to 5% on a report Trump is weighing new Iran strikes; Houthis claim hits on Saudi energy sites",
+      "stories": 5
+    },
+    {
       "id": "2026-12-30-pm",
       "number": 137,
       "editionType": "pm",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-12-08T16:53:00-05:00",
       "lead": "Stocks snap a two-day slide as software rallies and chips fall: S&P 500 +0.48% to 7,257.08, Nasdaq +0.84%",
       "stories": 4
-    },
-    {
-      "id": "2026-12-08-am",
-      "number": 98,
-      "editionType": "am",
-      "publishedAt": "2026-12-08T06:53:00-05:00",
-      "lead": "Futures rebound as the Fed's two-day meeting begins and Nvidia recovers after about 16% in losses over four sessions",
-      "stories": 5
     }
   ]
 }

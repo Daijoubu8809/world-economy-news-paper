@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-30-pm",
-  "number": 137,
-  "editionType": "pm",
-  "publishedAt": "2026-12-30T16:53:00-05:00",
-  "checkedAt": "2026-12-30T16:53:00-05:00",
-  "nextRunAt": "2026-12-31T06:52:00-05:00",
-  "lead": "fed-minutes-almost-all-see-more-hikes-sp-500-falls-third-day-dec-30-2026",
+  "id": "2026-12-31-am",
+  "number": 138,
+  "editionType": "am",
+  "publishedAt": "2026-12-31T06:53:00-05:00",
+  "checkedAt": "2026-12-31T06:53:00-05:00",
+  "nextRunAt": "2026-12-31T16:52:00-05:00",
+  "lead": "oil-jumps-on-report-trump-weighs-new-iran-strikes-houthis-hit-saudi-dec-31-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Fed minutes:** 'almost all' participants see further hikes; some open to bigger moves.",
-      "**Close:** S&P 500 -0.84% to 7,331.44, Nasdaq -0.83%, Dow -0.98% to 49,962.51.",
-      "**Streak:** third straight daily loss; S&P 500 negative for December.",
-      "**Cuba:** Trump says talks are 'extremely good'; Havana denies any."
+      "**Oil:** Brent up about 4% to 5% on a report Trump weighs new Iran strikes.",
+      "**Futures:** S&P 500 down about 0.4% to 0.5% early.",
+      "**Year-end:** S&P 500 needs above 7,344.73 to avoid a fourth losing month.",
+      "**Claims:** 8:30 a.m. ET, consensus near 188,000."
     ],
-    "mood": "The barometer is falling and the captain says more wind."
+    "mood": "The last tide of the year runs hard against the harbor wall."
   },
   "tape": {
     "asOf": "Wed close",
@@ -42,10 +42,17 @@
   },
   "storylines": [
     {
+      "id": "iran-oil",
+      "title": "Iran, the blockade and oil",
+      "line": "Oil jumps on a report Trump weighs new Iran strikes; Houthis claim Saudi hits.",
+      "changed": true,
+      "storyId": "oil-jumps-on-report-trump-weighs-new-iran-strikes-houthis-hit-saudi-dec-31-2026"
+    },
+    {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "Minutes: 'almost all' officials see more hikes; some open to bigger moves.",
-      "changed": true,
+      "line": "No change: minutes say almost all see more hikes.",
+      "changed": false,
       "storyId": "fed-minutes-almost-all-see-more-hikes-sp-500-falls-third-day-dec-30-2026"
     },
     {
@@ -58,34 +65,26 @@
     {
       "id": "us-china-truce",
       "title": "The U.S.-China trade truce",
-      "line": "No change: no Chinese measures; Jan. 10 is the rare earth test.",
-      "changed": false,
-      "storyId": "china-vows-chip-law-retaliation-jan-10-first-rare-earth-test-dec-29-2026"
-    },
-    {
-      "id": "nvidia-rating",
-      "title": "Nvidia's governance questions",
-      "line": "Nvidia fell about 2.5%; chip law takes effect without his signature.",
-      "changed": true,
-      "storyId": "fed-minutes-almost-all-see-more-hikes-sp-500-falls-third-day-dec-30-2026"
+      "line": "No change: Jan. 10 is the rare earth test.",
+      "changed": false
     }
   ],
   "feature": {
-    "kind": "debate",
-    "date": "2026-12-30",
-    "title": "Should the Fed raise rates again in January?",
+    "kind": "sector-spotlight",
+    "date": "2026-12-31",
+    "title": "Energy: 2026's biggest oil rally since 2021, and what comes next",
     "body": [
-      "The question: core PCE inflation rose to 3.4% in November, the highest in about three years, the 10-year yield is above 5%, and one report puts the odds of a January quarter-point hike at 83.8%. Wednesday's minutes will show how the committee debated it. Should the Fed hike?",
-      "The case for hiking: inflation is moving the wrong way. Core PCE rose to 3.4% from 3.3%, and the Fed's target is 2%. Q3 GDP grew 4.3% and jobless claims were reported at 181,000, a low level, so the economy can take higher rates. Supporters say that acting now is cheaper than a later, harder tightening, and that credibility is at stake after years above target.",
-      "The case for waiting: monthly core was only 0.2%, below the 0.3% expected, so the annual rise partly reflects older months. Hikes work with a lag, and the Fed has already raised rates this year. Critics add that the 10-year yield near 5% is itself tightening conditions, that tech stocks are slipping, and that oil and geopolitical shocks from Iran and Cuba could slow growth on their own.",
-      "What markets are doing: with hike odds above 80%, most of a January move is priced in. The surprise would be a hold. A hike that comes with signals of more could push the 10-year higher, while a hike that sounds like the last one could bring relief.",
-      "Your call: weigh the risk of inflation taking hold against the risk of tightening into a slowdown. Which mistake costs more? Forecasts and odds vary by source."
+      "This week's spotlight is energy, which alternates with industrials on Thursdays. Brent is up about 43% in 2026 and WTI about 33%, their biggest annual gains since 2021, per Bloomberg-sourced reports. The year was shaped by the U.S.-Israeli war with Iran, which began Feb. 28, and by attacks on shipping around the Strait of Hormuz.",
+      "What drove prices: supply fear. Iran has attacked tankers for weeks, the U.S. blockade of Iranian ports has cut its crude exports to nearly zero per the Washington Post, and Iraq was unable to export oil on one day last week per Euronews. Yet flows through Hormuz have largely held, per Rigzone and a U.S. assessment, which is why prices have not stayed at wartime highs.",
+      "What is pulling them down: supply and the dollar. Wednesday's crude inventory build was the biggest since August, a firmer dollar makes oil dearer for non-dollar buyers, and futures expect a global surplus next year. Brent's February contract settled at $87.03 on Wednesday, well below wartime highs.",
+      "What is pushing up now: a New York Times report that Trump is weighing renewed major strikes on Iran, and Houthi claims of attacks on Saudi energy sites. Brent jumped about 4% to 5% on Thursday morning. Treat both reports with care: the Times says no decision has been made, and the Houthi claim is unverified.",
+      "Why it matters for the paper's themes: oil feeds inflation, and the Fed's minutes say inflation progress has stalled. For a trader, the shape of the futures curve matters as much as the price: a market that expects a surplus next year pays little for later months even when the front month spikes. I found no energy-stock performance data for 2026."
     ]
   },
   "numberOfDay": {
-    "value": "'Almost all'",
-    "label": "Fed participants who judged further rate increases would likely be appropriate, per the minutes",
-    "why": "A broad consensus for more hikes."
+    "value": "43%",
+    "label": "Brent's gain in 2026 so far, per Bloomberg-sourced reports",
+    "why": "The biggest annual gain since 2021."
   },
   "calendar": [
     {
@@ -195,38 +194,6 @@
         {
           "name": "NBC News: Live updates, Trump 'did his duty' with Cuba strike, U.S. ambassador tells U.N.",
           "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
-        }
-      ]
-    },
-    {
-      "id": "china-vows-chip-law-retaliation-jan-10-first-rare-earth-test-dec-29-2026",
-      "beat": "world",
-      "headline": "China vows chip-law retaliation but announces nothing; Jan. 10, when its rare earth pause ends, is the first real test",
-      "dek": "Reuters reported Beijing weighs a rare earth export ban and curbs on foreign-made tools containing Chinese rare earths.",
-      "importance": 4,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-29T06:53:00-05:00",
-      "updatedAt": "2026-12-29T06:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "Beijing repeated its threat of 'resolute countermeasures' on Monday but announced no measures, per investingLive.",
-        "China's published pause on broader rare earth controls ends Jan. 10, and analysts call that the first test."
-      ],
-      "whatHappened": [
-        "China's foreign ministry said the chip law departs from the two presidents' understanding and repeated its threat of 'resolute countermeasures' on Monday, but announced nothing specific, per investingLive. Reuters reported earlier that China is weighing broader rare earth export curbs, including an outright ban, and may extend its controls to foreign-made chipmaking equipment containing Chinese rare earths. China's pause on broader controls ends Jan. 10, according to investingLive. The IEA put China's share of refined rare earths used in magnets at 91% and of high-performance sintered magnets at 94% in 2024. One report says the chip law takes effect around Jan. 1 without Trump's signature. I found no formal Chinese measure as of Tuesday morning."
-      ],
-      "whyItMatters": [
-        "A reported possibility is not a decision. The Jan. 10 expiry gives China a natural date to act or extend, and the chip law gives it a reason."
-      ],
-      "sources": [
-        {
-          "name": "investingLive: China vows chip-law retaliation, but January 10 is the first real rare earth test",
-          "url": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/"
-        },
-        {
-          "name": "Reuters via Investing.com: China weighs broader rare earth export curbs",
-          "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-5102036"
         }
       ]
     },
@@ -373,6 +340,142 @@
         {
           "name": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
           "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+        }
+      ]
+    },
+    {
+      "id": "oil-jumps-on-report-trump-weighs-new-iran-strikes-houthis-hit-saudi-dec-31-2026",
+      "beat": "energy",
+      "headline": "Oil jumps about 4% to 5% on a report Trump is weighing new Iran strikes; Houthis claim hits on Saudi energy sites",
+      "dek": "Stock futures fell on the final trading day of 2026. The New York Times report says Trump has not decided.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-31T06:53:00-05:00",
+      "updatedAt": "2026-12-31T06:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Brent rose $3.11, or 3.7%, to $87.43 in later trading after an early gain of $4.48, or 5.3%, to $88.80, per Khaleej Times and RTE; the size of the move varied by time of day.",
+        "The New York Times, citing U.S. and Israeli officials, said Trump is seriously weighing a return to major strikes on Iran; no decision, scale or timing is known.",
+        "S&P 500 futures were down about 0.36% to 0.49% before 8:30 a.m. jobless claims, and the Houthis said they attacked Saudi energy sites."
+      ],
+      "whatHappened": [
+        "Oil jumped on Thursday, Dec. 31, after The New York Times reported, citing U.S. and Israeli officials, that President Trump is seriously weighing a return to major strikes on Iran, per RTE, Khaleej Times and StockAnalysis. Brent rose as much as $4.48, or 5.3%, to $88.80 a barrel, and later gains were about $3.11, or 3.7%, to $87.43; one headline had WTI up 4.4% premarket. The Times says Trump has not decided. About a week earlier he had said there was no immediate plan for new action, and oil fell that day. The Houthis said they attacked energy facilities in southern Saudi Arabia, including an Aramco pumping station near the Red Sea export hub of Yanbu, per one report that I could not confirm independently.",
+        "The jump follows Wednesday's slide: Brent's February contract expired at $87.03, down $2.34, or 2.62%, and WTI settled at $76.36, down 3.3%, after the biggest U.S. crude inventory build since August, per Bloomberg-sourced reports. Brent is up about 43% for 2026 and WTI about 33%, on track for their biggest annual gains since 2021, per those reports. S&P 500 futures fell between 0.36% and 0.49% before the jobless claims, depending on the source. I did not find a close for oil on Thursday or a U.S. response."
+      ],
+      "background": [
+        "The Brent February contract expired Wednesday, so quotes on Thursday and before refer to different contract months. That is why prices of about $87 and about $84 both appear in coverage.",
+        "Oil trades on supply risk. A report of possible strikes raises the chance of lost supply through the Strait of Hormuz or attacks on Gulf facilities, which can add a premium before any event."
+      ],
+      "whyItMatters": [
+        "Oil matters to inflation, and the Fed's minutes said inflation progress has stalled. Higher oil adds to that, while a strike on Iran would widen the geopolitical shocks already hitting markets from Cuba and China."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Brent",
+          "move": "about +3.7% to +5.3%",
+          "direction": "up"
+        },
+        {
+          "asset": "S&P 500 futures",
+          "move": "about -0.4%",
+          "direction": "down"
+        }
+      ],
+      "views": [
+        {
+          "camp": "A headline premium that fades",
+          "thesis": "The report is unconfirmed and supply is ample.",
+          "argument": "Inventories jumped and futures expect a surplus next year, and Trump said a week ago there were no immediate plans."
+        },
+        {
+          "camp": "A real supply risk",
+          "thesis": "Two reported Gulf attacks and a strike report raise the odds of disruption.",
+          "argument": "Tanker attacks have continued for weeks and Houthi hits on Saudi sites would cut exports."
+        }
+      ],
+      "interview": {
+        "question": "Oil jumped on a strike report. Do you buy energy stocks?",
+        "answer": "My view is that I would not buy on one unconfirmed report. The reason is that the Times says no decision was made, and inventories are high. I'd change my mind if the White House confirms plans or a Gulf facility is damaged.",
+        "followUp": {
+          "question": "Why do contract months matter?",
+          "answer": "An expiring contract can settle far from the next one, which makes day-to-day price comparisons misleading."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "contract expiry",
+          "definition": "The date a futures contract ends; prices of the expiring and next months can differ.",
+          "example": "Brent's February contract expired Wednesday."
+        },
+        {
+          "term": "risk premium",
+          "definition": "Extra price that reflects the chance of a supply disruption.",
+          "example": "Oil jumped on the strike report."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Thu Dec 31",
+          "what": "Jobless claims at 8:30 a.m. ET and the year-end close."
+        },
+        {
+          "when": "Jan 1",
+          "what": "Markets closed for New Year's Day."
+        }
+      ],
+      "sources": [
+        {
+          "name": "RTE: Oil up 5% after report US is weighing new Iran strikes",
+          "url": "https://www.rte.ie/news/business/2026/1231/1604391-world-oil-prices/"
+        },
+        {
+          "name": "Khaleej Times: Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+          "url": "https://www.khaleejtimes.com/business/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes"
+        },
+        {
+          "name": "StockAnalysis: Oil jumps more than 5% on report Trump is considering renewed major strikes on Iran",
+          "url": "https://stockanalysis.com/news/oil-jumps-trump-weighs-iran-strikes/"
+        },
+        {
+          "name": "Rigzone: Oil slides as US crude stockpiles surge",
+          "url": "https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/"
+        }
+      ]
+    },
+    {
+      "id": "sp-500-needs-0-18-percent-to-avoid-fourth-losing-month-new-years-eve-2026",
+      "beat": "markets",
+      "headline": "S&P 500 needs a 0.18% gain to avoid a fourth losing month and could end 2026 up despite eight down months",
+      "dek": "The index closed Wednesday at 7,331.44 and needs a close above 7,344.73. Futures were lower early.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-31T06:53:00-05:00",
+      "updatedAt": "2026-12-31T06:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "The S&P 500 is up about 7.1% for 2026 and needs to finish above 7,344.73 to end December higher, per CNBC.",
+        "Carson's Ryan Detrick said it could finish the year up despite eight losing months, a first in data back to 1928."
+      ],
+      "whatHappened": [
+        "The S&P 500 closed Wednesday at 7,331.44 after three straight losses and needs a gain of just over 0.18%, to a close above 7,344.73, to avoid a fourth consecutive losing month, per CNBC. It is up about 7.1% for the year. Carson Group's Ryan Detrick said the index could end 2026 with an annual gain despite eight losing months, which would be a first in data back to 1928. Futures were down 0.36% to 0.49% before the 8:30 a.m. jobless claims, with consensus near 188,000 against 181,000 before. The Dow futures fell about 290 points in one report. Premarket moves can reverse by the close."
+      ],
+      "whyItMatters": [
+        "Year-end positioning and window dressing can swing the last session, and the Iran report adds risk to the number."
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Wall Street's last test of 2026",
+          "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html"
+        },
+        {
+          "name": "Invezz: Dow futures crash over 290 points, 5 things to know before Wall Street opens",
+          "url": "https://invezz.com/news/2026/12/31/dow-futures-crash-over-290-points-5-things-to-know-before-wall-street-opens/"
+        },
+        {
+          "name": "Benzinga: Dow Jones, S&P 500 futures fall after Fed minutes hint at further rate hikes",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
         }
       ]
     }
