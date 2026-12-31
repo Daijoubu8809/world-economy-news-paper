@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2026-12-31-pm",
+      "number": 139,
+      "editionType": "pm",
+      "publishedAt": "2026-12-31T16:53:00-05:00",
+      "lead": "Stocks end 2026 on a four-day slide: S&P 500 -0.9% to 7,265.61, up 6.1% for the year, as oil jumps and copper is taxed",
+      "stories": 7
+    },
+    {
       "id": "2026-12-31-am",
       "number": 138,
       "editionType": "am",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-12-09T06:53:00-05:00",
       "lead": "Fed decision day: a quarter-point hike is widely expected at 2 PM ET as stock futures slip and chips lead lower",
       "stories": 5
-    },
-    {
-      "id": "2026-12-08-pm",
-      "number": 99,
-      "editionType": "pm",
-      "publishedAt": "2026-12-08T16:53:00-05:00",
-      "lead": "Stocks snap a two-day slide as software rallies and chips fall: S&P 500 +0.48% to 7,257.08, Nasdaq +0.84%",
-      "stories": 4
     }
   ]
 }

@@ -1,41 +1,41 @@
 {
   "version": 2,
-  "id": "2026-12-31-am",
-  "number": 138,
-  "editionType": "am",
-  "publishedAt": "2026-12-31T06:53:00-05:00",
-  "checkedAt": "2026-12-31T06:53:00-05:00",
-  "nextRunAt": "2026-12-31T16:52:00-05:00",
-  "lead": "oil-jumps-on-report-trump-weighs-new-iran-strikes-houthis-hit-saudi-dec-31-2026",
+  "id": "2026-12-31-pm",
+  "number": 139,
+  "editionType": "pm",
+  "publishedAt": "2026-12-31T16:53:00-05:00",
+  "checkedAt": "2026-12-31T16:53:00-05:00",
+  "nextRunAt": "2027-01-01T06:52:00-05:00",
+  "lead": "stocks-end-2026-four-day-slide-sp-500-7265-61-up-6-1-percent-year-dec-31-2026",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Oil:** Brent up about 4% to 5% on a report Trump weighs new Iran strikes.",
-      "**Futures:** S&P 500 down about 0.4% to 0.5% early.",
-      "**Year-end:** S&P 500 needs above 7,344.73 to avoid a fourth losing month.",
-      "**Claims:** 8:30 a.m. ET, consensus near 188,000."
+      "**Close:** S&P 500 -0.9% to 7,265.61; up about 6.1% for 2026.",
+      "**Streaks:** four straight daily losses and four straight monthly losses.",
+      "**Oil and copper:** oil about +5% to 6%; 15% copper tariff.",
+      "**Yields:** the 10-year ended the year above 5%."
     ],
-    "mood": "The last tide of the year runs hard against the harbor wall."
+    "mood": "The year ends with a chill; the lamps relight Monday."
   },
   "tape": {
-    "asOf": "Wed close",
+    "asOf": "Thu close",
     "items": [
       {
         "label": "S&P 500",
-        "value": "7,331.44",
-        "change": "-0.84%",
+        "value": "7,265.61",
+        "change": "-0.90%",
         "direction": "down"
       },
       {
         "label": "Nasdaq",
-        "value": "24,729.82",
-        "change": "-0.83%",
+        "value": "24,493.17",
+        "change": "-0.96%",
         "direction": "down"
       },
       {
         "label": "Dow",
-        "value": "49,962.51",
-        "change": "-0.98%",
+        "value": "49,520.78",
+        "change": "-0.88%",
         "direction": "down"
       }
     ]
@@ -44,16 +44,23 @@
     {
       "id": "iran-oil",
       "title": "Iran, the blockade and oil",
-      "line": "Oil jumps on a report Trump weighs new Iran strikes; Houthis claim Saudi hits.",
+      "line": "Oil rose about 5% to 6% on the report Trump weighs new Iran strikes.",
       "changed": true,
-      "storyId": "oil-jumps-on-report-trump-weighs-new-iran-strikes-houthis-hit-saudi-dec-31-2026"
+      "storyId": "stocks-end-2026-four-day-slide-sp-500-7265-61-up-6-1-percent-year-dec-31-2026"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "No change: minutes say almost all see more hikes.",
-      "changed": false,
-      "storyId": "fed-minutes-almost-all-see-more-hikes-sp-500-falls-third-day-dec-30-2026"
+      "line": "10-year ended the year above 5%; minutes say more hikes.",
+      "changed": true,
+      "storyId": "stocks-end-2026-four-day-slide-sp-500-7265-61-up-6-1-percent-year-dec-31-2026"
+    },
+    {
+      "id": "tariffs-2027",
+      "title": "Tariffs",
+      "line": "Trump imposes a 15% copper tariff, rising to 30%.",
+      "changed": true,
+      "storyId": "trump-imposes-15-percent-refined-copper-tariff-rising-to-30-dec-31-2026"
     },
     {
       "id": "cuba-strike",
@@ -61,12 +68,6 @@
       "line": "No change: Trump says talks are 'extremely good'; Cuba denies any.",
       "changed": false,
       "storyId": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026"
-    },
-    {
-      "id": "us-china-truce",
-      "title": "The U.S.-China trade truce",
-      "line": "No change: Jan. 10 is the rare earth test.",
-      "changed": false
     }
   ],
   "feature": {
@@ -82,22 +83,22 @@
     ]
   },
   "numberOfDay": {
-    "value": "43%",
-    "label": "Brent's gain in 2026 so far, per Bloomberg-sourced reports",
-    "why": "The biggest annual gain since 2021."
+    "value": "6.1%",
+    "label": "The S&P 500's gain for 2026, after eight losing months",
+    "why": "A positive year hidden inside a rough finish."
   },
   "calendar": [
-    {
-      "date": "2026-12-31",
-      "time": "8:30 AM",
-      "label": "Weekly jobless claims (expected near 188,000)",
-      "why": "Last data of 2026."
-    },
     {
       "date": "2027-01-01",
       "time": "All day",
       "label": "U.S. markets closed for New Year's Day",
       "why": "The chip law's signing window also ends by then."
+    },
+    {
+      "date": "2027-01-04",
+      "time": "9:30 AM",
+      "label": "First U.S. trading session of 2027",
+      "why": "First reaction to oil, copper tariffs and 5% yields."
     },
     {
       "date": "2027-01-10",
@@ -476,6 +477,152 @@
         {
           "name": "Benzinga: Dow Jones, S&P 500 futures fall after Fed minutes hint at further rate hikes",
           "url": "https://www.benzinga.com/markets/equities/26/12/64523881/stock-market-today-dow-jones-sp-500-futures-fall-after-fed-minutes-hint-at-further-rate-hikes-fcx-net-cai-in-focus"
+        }
+      ]
+    },
+    {
+      "id": "stocks-end-2026-four-day-slide-sp-500-7265-61-up-6-1-percent-year-dec-31-2026",
+      "beat": "markets",
+      "headline": "Stocks end 2026 on a four-day slide: S&P 500 -0.9% to 7,265.61, up 6.1% for the year, as oil jumps and copper is taxed",
+      "dek": "The S&P 500 finished a fourth straight losing month. The 10-year yield ended the year above 5%, at 5.1% to 5.21% depending on the source.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2026-12-31T16:53:00-05:00",
+      "updatedAt": "2026-12-31T16:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Closes per CNBC-based recaps: S&P 500 **7,265.61 (-0.9%)**, Nasdaq **24,493.17 (-0.96%)**, Dow **49,520.78 (-0.88%)**.",
+        "2026 gains: S&P 500 about 6.1%, Nasdaq about 5.4%, Dow about 3.0%; the S&P 500 ended 7.1% below its Oct. 6 high.",
+        "Oil rose about 5% to 6% on the Iran-strike report and Trump imposed a 15% copper tariff; reports put the 10-year yield between 5.1% and 5.21%."
+      ],
+      "whatHappened": [
+        "U.S. stocks fell on the last session of 2026 and ended the year on a four-day losing streak. The S&P 500 closed at 7,265.61, down about 0.9%, the Nasdaq Composite at 24,493.17, down about 0.96%, and the Dow at 49,520.78, down about 0.88%, per recaps based on CNBC data, matching Wednesday's closes plus the day's move. The S&P 500 finished December lower, its fourth losing month in a row, and ended 2026 up about 6.1%, the Nasdaq about 5.4% and the Dow about 3.0%, though the S&P 500 closed 7.1% below its Oct. 6 high. Reports differ on the Nasdaq's annual figure, and I use the one that matches most recaps.",
+        "The drivers were oil and tariffs. Oil jumped about 5% to 6% on the New York Times report that Trump is weighing new strikes on Iran, and Trump imposed a 15% tariff on refined copper imports, per Reuters. Treasury yields rose: The Company Chronicle puts the 10-year at 5.21% from 5.06% on Wednesday, Reuters has it ending the year near 5.1%, and another source says it is set for its first year-end close above 5% since 2001. The yield figure is the least certain number here. Trading was light, with markets closed Friday."
+      ],
+      "background": [
+        "A losing streak of four days and four losing months in a row can coexist with a positive year. The S&P 500 gained early in 2026 and fell from its Oct. 6 high.",
+        "A 10-year yield above 5% at year-end has not happened in about 25 years, per one source, which makes borrowing costs a main theme for 2027."
+      ],
+      "whyItMatters": [
+        "Stocks enter 2027 with oil rising, a new tariff, hike odds above 80% for January and the 10-year above 5%. Markets reopen Monday, Jan. 4, after the New Year's holiday."
+      ],
+      "marketReaction": [
+        {
+          "asset": "S&P 500",
+          "move": "-0.9%",
+          "direction": "down"
+        },
+        {
+          "asset": "Nasdaq",
+          "move": "-0.96%",
+          "direction": "down"
+        },
+        {
+          "asset": "Dow",
+          "move": "-0.88%",
+          "direction": "down"
+        },
+        {
+          "asset": "Oil",
+          "move": "about +5% to +6%",
+          "direction": "up"
+        }
+      ],
+      "views": [
+        {
+          "camp": "A pause before a rebound",
+          "thesis": "The year ended positive and January often brings new money.",
+          "argument": "The S&P 500 is up 6.1% and only 7.1% from its high; many investors rebalance in January."
+        },
+        {
+          "camp": "2027 starts with headwinds",
+          "thesis": "Rates, oil and tariffs all point the wrong way.",
+          "argument": "The Fed minutes say more hikes, the 10-year is above 5%, and the copper tariff and Iran report add costs."
+        }
+      ],
+      "interview": {
+        "question": "Stocks fell four days and four months. Do you buy the dip in January?",
+        "answer": "My view is that I would wait for evidence that yields have peaked. The reason is that the Fed signaled more hikes and oil and tariffs add inflation. I'd change my mind if the 10-year falls back below 5% while earnings hold.",
+        "followUp": {
+          "question": "Why does the 10-year yield matter so much?",
+          "answer": "It sets the discount rate for stocks and mortgage rates, so a rise lowers valuations."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "losing streak",
+          "definition": "A run of consecutive down sessions or months.",
+          "example": "Four sessions and four months for the S&P 500."
+        },
+        {
+          "term": "year-end close",
+          "definition": "The final price of the year, used to measure annual performance.",
+          "example": "S&P 500: 7,265.61."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Fri Jan 1",
+          "what": "Markets closed for New Year's Day."
+        },
+        {
+          "when": "Mon Jan 4",
+          "what": "First session of 2027."
+        }
+      ],
+      "sources": [
+        {
+          "name": "CNBC: Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "The Company Chronicle: Stocks close 2026 lower as the 10-year yield jumps to 5.21%",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-0-9-percent-10-year-yield-5-21-oil-copper-december-31-2026"
+        },
+        {
+          "name": "MLQ: S&P 500 ends 2026 up 6.1% after a four-day slide as oil jumps 6%",
+          "url": "https://mlq.ai/news/sp-500-ends-2026-up-61-after-a-four-day-slide-as-oil-jumps-6/"
+        },
+        {
+          "name": "Motley Fool: Stock market today, Dec. 31, Dow, S&P 500 and Nasdaq tumble",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+        }
+      ]
+    },
+    {
+      "id": "trump-imposes-15-percent-refined-copper-tariff-rising-to-30-dec-31-2026",
+      "beat": "policy",
+      "headline": "Trump imposes a 15% tariff on refined copper, to rise to 30% in a year, per Reuters; copper spikes, then pares",
+      "dek": "The announcement hit on the last trading day of 2026. Reports differ on when the increase takes effect.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2026-12-31T16:53:00-05:00",
+      "updatedAt": "2026-12-31T16:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Reuters reported a 15% tariff on refined copper imports, due to double to 30% in a year; one source puts the increase in 2028.",
+        "London copper rose as much as 9% and later pared gains to less than 2%."
+      ],
+      "whatHappened": [
+        "Trump imposed 15% tariffs on refined copper imports, which are due to rise to 30% in a year, according to Reuters, as relayed by Devdiscourse and others. One source says the duty applies from Jan. 1 and doubles a year later; another puts the increase in 2028. London copper spiked as much as 9% and later pared gains to less than 2%. The 10-year Treasury yield rose on the news, per Seeking Alpha. I have not read the order and did not find which products or countries are exempt."
+      ],
+      "whyItMatters": [
+        "Copper is used in wiring, electric vehicles and construction, so a tariff raises costs for U.S. users and adds to inflation worries before the Fed's January meeting."
+      ],
+      "sources": [
+        {
+          "name": "Devdiscourse (Reuters): Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
+          "url": "https://www.devdiscourse.com/article/international/4027589-global-markets-oil-and-copper-jump-as-trump-imposes-tariffs-and-iran-speculation-grows"
+        },
+        {
+          "name": "Seeking Alpha: U.S. 10-year yield rises above 5.15% on new copper import tariff",
+          "url": "https://seekingalpha.com/news/4687832-us-10-year-yield-rises-above-515-on-new-copper-import-tariff"
+        },
+        {
+          "name": "TFTC: Oil spikes 6%, copper soars as Trump weighs Iran strike on last day of 2026",
+          "url": "https://www.tftc.io/oil-copper-surge-trump-iran-strike-threat-copper-tariff-december-2026"
         }
       ]
     }
