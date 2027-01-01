@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2027-01-01-am",
+      "number": 140,
+      "editionType": "am",
+      "publishedAt": "2027-01-01T06:53:00-05:00",
+      "lead": "Oil jumps about 6% to 7% on New Year's Day as Trump weighs resuming Iran strikes, then says 'nothing imminent'",
+      "stories": 7
+    },
+    {
       "id": "2026-12-31-pm",
       "number": 139,
       "editionType": "pm",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-12-09T16:53:00-05:00",
       "lead": "Fed raises rates a quarter point to 4%-4.25% in a 12-0 vote and projects 4.6% by the end of next year",
       "stories": 4
-    },
-    {
-      "id": "2026-12-09-am",
-      "number": 100,
-      "editionType": "am",
-      "publishedAt": "2026-12-09T06:53:00-05:00",
-      "lead": "Fed decision day: a quarter-point hike is widely expected at 2 PM ET as stock futures slip and chips lead lower",
-      "stories": 5
     }
   ]
 }

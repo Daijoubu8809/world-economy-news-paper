@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2026-12-31-pm",
-  "number": 139,
-  "editionType": "pm",
-  "publishedAt": "2026-12-31T16:53:00-05:00",
-  "checkedAt": "2026-12-31T16:53:00-05:00",
-  "nextRunAt": "2027-01-01T06:52:00-05:00",
-  "lead": "stocks-end-2026-four-day-slide-sp-500-7265-61-up-6-1-percent-year-dec-31-2026",
+  "id": "2027-01-01-am",
+  "number": 140,
+  "editionType": "am",
+  "publishedAt": "2027-01-01T06:53:00-05:00",
+  "checkedAt": "2027-01-01T06:53:00-05:00",
+  "nextRunAt": "2027-01-01T16:52:00-05:00",
+  "lead": "oil-jumps-6-7-percent-new-years-day-trump-weighs-iran-strikes-nothing-imminent",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Close:** S&P 500 -0.9% to 7,265.61; up about 6.1% for 2026.",
-      "**Streaks:** four straight daily losses and four straight monthly losses.",
-      "**Oil and copper:** oil about +5% to 6%; 15% copper tariff.",
-      "**Yields:** the 10-year ended the year above 5%."
+      "**Oil:** Brent up about 6% to 7% on Iran strike talk; Trump says 'nothing imminent'.",
+      "**Markets:** closed for New Year's Day; reopen Monday.",
+      "**Week ahead:** jobs report Friday, Jan. 8.",
+      "**2026:** S&P 500 ended up about 6.1%."
     ],
-    "mood": "The year ends with a chill; the lamps relight Monday."
+    "mood": "New Year's morning: quiet decks, restless water."
   },
   "tape": {
     "asOf": "Thu close",
@@ -44,61 +44,118 @@
     {
       "id": "iran-oil",
       "title": "Iran, the blockade and oil",
-      "line": "Oil rose about 5% to 6% on the report Trump weighs new Iran strikes.",
+      "line": "Oil up about 6% to 7% on New Year's Day; Trump says 'nothing imminent'.",
       "changed": true,
-      "storyId": "stocks-end-2026-four-day-slide-sp-500-7265-61-up-6-1-percent-year-dec-31-2026"
+      "storyId": "oil-jumps-6-7-percent-new-years-day-trump-weighs-iran-strikes-nothing-imminent"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "10-year ended the year above 5%; minutes say more hikes.",
+      "line": "Jobs report Jan. 8 is the next test for a January hike.",
       "changed": true,
-      "storyId": "stocks-end-2026-four-day-slide-sp-500-7265-61-up-6-1-percent-year-dec-31-2026"
+      "storyId": "week-ahead-jan-4-8-2027-jobs-report-iso-jolts-fed-hike-odds-jan-1-2027"
     },
     {
       "id": "tariffs-2027",
       "title": "Tariffs",
-      "line": "Trump imposes a 15% copper tariff, rising to 30%.",
-      "changed": true,
+      "line": "No change: 15% copper tariff, rising to 30%.",
+      "changed": false,
       "storyId": "trump-imposes-15-percent-refined-copper-tariff-rising-to-30-dec-31-2026"
     },
     {
       "id": "cuba-strike",
       "title": "The U.S. strike on Cuba",
-      "line": "No change: Trump says talks are 'extremely good'; Cuba denies any.",
-      "changed": false,
-      "storyId": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026"
+      "line": "No change: talks claimed by Trump, denied by Cuba.",
+      "changed": false
     }
   ],
   "feature": {
-    "kind": "sector-spotlight",
-    "date": "2026-12-31",
-    "title": "Energy: 2026's biggest oil rally since 2021, and what comes next",
+    "kind": "week-in-review",
+    "date": "2027-01-01",
+    "title": "The week in review: Cuba, the Fed's minutes and a rough end to 2026",
     "body": [
-      "This week's spotlight is energy, which alternates with industrials on Thursdays. Brent is up about 43% in 2026 and WTI about 33%, their biggest annual gains since 2021, per Bloomberg-sourced reports. The year was shaped by the U.S.-Israeli war with Iran, which began Feb. 28, and by attacks on shipping around the Strait of Hormuz.",
-      "What drove prices: supply fear. Iran has attacked tankers for weeks, the U.S. blockade of Iranian ports has cut its crude exports to nearly zero per the Washington Post, and Iraq was unable to export oil on one day last week per Euronews. Yet flows through Hormuz have largely held, per Rigzone and a U.S. assessment, which is why prices have not stayed at wartime highs.",
-      "What is pulling them down: supply and the dollar. Wednesday's crude inventory build was the biggest since August, a firmer dollar makes oil dearer for non-dollar buyers, and futures expect a global surplus next year. Brent's February contract settled at $87.03 on Wednesday, well below wartime highs.",
-      "What is pushing up now: a New York Times report that Trump is weighing renewed major strikes on Iran, and Houthi claims of attacks on Saudi energy sites. Brent jumped about 4% to 5% on Thursday morning. Treat both reports with care: the Times says no decision has been made, and the Houthi claim is unverified.",
-      "Why it matters for the paper's themes: oil feeds inflation, and the Fed's minutes say inflation progress has stalled. For a trader, the shape of the futures curve matters as much as the price: a market that expects a surplus next year pays little for later months even when the front month spikes. I found no energy-stock performance data for 2026."
+      "Monday, Dec. 28: the U.S. strike on Cuba dominated the news. Stocks slipped, with the S&P 500 down about 0.2% to 7,418.97. Trump said 'we're not finished' and gave Cuba a 'short period' to talk.",
+      "Tuesday, Dec. 29: the UN Security Council met and took no action on the strike, while Guterres said it violated international law. The S&P 500 fell about 0.3% to 7,393.40, led by tech.",
+      "Wednesday, Dec. 30: the Fed's minutes showed 'almost all' participants expect more hikes, and the S&P 500 fell 0.84% to 7,331.44.",
+      "Thursday, Dec. 31: oil jumped on a report that Trump is weighing new Iran strikes, Trump imposed a 15% copper tariff, and stocks closed 2026 with the S&P 500 down 0.9% to 7,265.61. Since Christmas Eve's close the S&P 500 lost about 2.2%, the Nasdaq about 2.8% and the Dow about 2.0%, by my arithmetic from the published closes.",
+      "Quiz below: five questions on the week."
+    ],
+    "quiz": [
+      {
+        "q": "What did the UN Security Council do about the U.S. strike on Cuba on Dec. 29?",
+        "options": [
+          "Adopted a resolution condemning it",
+          "Took no action",
+          "Authorized sanctions"
+        ],
+        "answer": 1,
+        "explain": "The emergency meeting ended with no resolution or joint statement."
+      },
+      {
+        "q": "What did the Fed's minutes say about further rate hikes?",
+        "options": [
+          "Almost all participants saw further increases as likely appropriate",
+          "Most wanted cuts",
+          "The Fed was split evenly"
+        ],
+        "answer": 0,
+        "explain": "The minutes said 'almost all participants judged' more increases would likely be appropriate."
+      },
+      {
+        "q": "About how much did the S&P 500 gain in 2026?",
+        "options": [
+          "6.1%",
+          "16.1%",
+          "0.6%"
+        ],
+        "answer": 0,
+        "explain": "It closed at 7,265.61, up about 6.1%, after four straight losing months."
+      },
+      {
+        "q": "What tariff did Trump impose on refined copper, per Reuters?",
+        "options": [
+          "15%, rising to 30% in a year",
+          "5%, falling to 0%",
+          "50%, effective immediately"
+        ],
+        "answer": 0,
+        "explain": "Reports say 15% now, doubling to 30% in a year."
+      },
+      {
+        "q": "How did the chip export bill become law?",
+        "options": [
+          "Trump signed it at a ceremony",
+          "Trump vetoed it and was overridden",
+          "It became law without his signature"
+        ],
+        "answer": 2,
+        "explain": "Trump said he would not sign it but would let it become law."
+      }
     ]
   },
   "numberOfDay": {
-    "value": "6.1%",
-    "label": "The S&P 500's gain for 2026, after eight losing months",
-    "why": "A positive year hidden inside a rough finish."
+    "value": "+70,000",
+    "label": "Forecast December payrolls, against -6,000 in the prior month, per one preview",
+    "why": "The jobs report could settle January hike odds."
   },
   "calendar": [
     {
-      "date": "2027-01-01",
-      "time": "All day",
-      "label": "U.S. markets closed for New Year's Day",
-      "why": "The chip law's signing window also ends by then."
-    },
-    {
       "date": "2027-01-04",
       "time": "9:30 AM",
-      "label": "First U.S. trading session of 2027",
+      "label": "U.S. markets reopen for 2027",
       "why": "First reaction to oil, copper tariffs and 5% yields."
+    },
+    {
+      "date": "2027-01-05",
+      "time": "10:00 AM",
+      "label": "ISM manufacturing and JOLTS (timing varies by source)",
+      "why": "Early reads on growth and hiring."
+    },
+    {
+      "date": "2027-01-08",
+      "time": "8:30 AM",
+      "label": "December jobs report (payrolls about +70,000 expected)",
+      "why": "A key input for the Jan. 27 Fed decision."
     },
     {
       "date": "2027-01-10",
@@ -109,131 +166,11 @@
     {
       "date": "2027-01-27",
       "time": "All day",
-      "label": "Fed meeting ends (Jan. 26-27)",
+      "label": "Fed decision (meeting Jan. 26-27)",
       "why": "Minutes say further hikes are likely."
     }
   ],
   "stories": [
-    {
-      "id": "trump-says-us-launched-precision-strike-on-cuba-havana-port-dec-28-2026",
-      "beat": "world",
-      "headline": "Trump says Rubio is in 'extremely good' talks with Cuba; Havana denies any talks and halts migrant return flights",
-      "dek": "Trump says he wants political change in Cuba. The New York Times reports a brief Rubio call with Raul Castro's grandson, which Rubio has not confirmed.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-28T06:53:00-05:00",
-      "updatedAt": "2026-12-30T06:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "Trump said Rubio is delivering U.S. terms and speaking with Cuban figures daily or even hourly, calling the talks 'extremely good' and the strike 'the beginning of freedom for Cuba', per CBS, Yahoo and Times of Israel.",
-        "Cuba's foreign minister, Bruno Rodríguez, said there were no talks with the U.S. before, during or after the strikes; Cuba severed relations and suspended flights returning Cuban migrants.",
-        "The New York Times reported Rubio spoke briefly Monday with Raul Castro's grandson; Rubio has not confirmed it, and I found no U.S. list of terms."
-      ],
-      "whatHappened": [
-        "Trump said Wednesday, Dec. 30, that Secretary of State Marco Rubio is in 'extremely good' talks with Cuba, according to CBS News, Times of Israel and 3News, a day after Havana denied any. He said Rubio had been sent to deliver U.S. terms and was talking to Cuban figures on a daily or 'hourly' basis, and that he wants political change on the island. Cuba's foreign minister told a press conference in Havana that there were no talks with the U.S. government before, during or after the strikes. Cuba also announced it was severing diplomatic relations and suspending flights returning Cuban migrants to the island, per Yahoo's summary of the reports.",
-        "The New York Times reported that Rubio spoke briefly by phone on Monday with Raul Guillermo Rodriguez Castro, the grandson of Raúl Castro. Rubio has not confirmed this and would not say whom the U.S. is talking to or what it proposes. NBC reports the U.S. ambassador told the UN that Trump 'did his duty'. Fortune's headline says Trump railed against a lack of international support. The accounts conflict, and I found no independent confirmation of talks, no list of U.S. terms, and no casualty figures."
-      ],
-      "background": [
-        "The Constitution gives Congress the power to declare war, and presidents have often acted without a vote. Disputes over briefing Congress are a standard feature of such strikes.",
-        "'Imminent threat' is the usual legal justification for striking first. Saying there is no evidence of an imminent attack weakens that argument, which is why critics focused on it."
-      ],
-      "whyItMatters": [
-        "The administration is pairing force with a demand for political change, and Havana is rejecting talks in public. If a back-channel exists, it could lead to a deal or to more strikes, and markets would read each as a different risk."
-      ],
-      "views": [
-        {
-          "camp": "A credible deterrent",
-          "thesis": "A limited strike plus a deadline gives Havana a reason to deal.",
-          "argument": "Florida Republicans and the White House say Cuba posed a direct threat and the strike was a success."
-        },
-        {
-          "camp": "Reckless and unauthorized",
-          "thesis": "Striking without notice or evidence of imminence invites escalation.",
-          "argument": "Schumer, other Democrats and some Republicans say Congress was bypassed and the justification is thin."
-        }
-      ],
-      "interview": {
-        "question": "Trump gave Cuba a 'short period' to talk. How do you manage risk?",
-        "answer": "My view is that I would assume headline risk stays elevated this week. The reason is that the deadline is open and he has said more action is possible. I'd change my mind if talks begin or Cuba publicly offers terms.",
-        "followUp": {
-          "question": "Why does a deadline matter for markets?",
-          "answer": "It sets a date for the next possible shock, so traders hedge ahead of it."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "imminent threat",
-          "definition": "The legal standard often cited to justify striking before an attack happens.",
-          "example": "Trump said there was no evidence of an imminent attack."
-        },
-        {
-          "term": "headline risk",
-          "definition": "The chance that unexpected news moves prices suddenly.",
-          "example": "Traders watch Cuba headlines this week."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "This week",
-          "what": "Whether talks with Havana begin, and congressional hearings."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CBS News: Trump says U.S. is having 'extremely good talks' with Cuba after airstrikes",
-          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-        },
-        {
-          "name": "3News: Trump says Rubio is in 'extremely good' talks with Cuba, a day after Havana denied any",
-          "url": "https://3news.com/news/world/trump-rubio-cuba-talks-havana-denies"
-        },
-        {
-          "name": "Yahoo News: Trump signals progress in Cuba talks, says Rubio presenting U.S. terms",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-signals-progress-cuba-talks-021728103.html"
-        },
-        {
-          "name": "NBC News: Live updates, Trump 'did his duty' with Cuba strike, U.S. ambassador tells U.N.",
-          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
-        }
-      ]
-    },
-    {
-      "id": "futures-mixed-10-year-yield-5-105-fed-minutes-83-8-percent-hike-odds-dec-30-2026",
-      "beat": "fed-macro",
-      "headline": "Futures are mixed and the 10-year yield hits 5.105% before Fed minutes; traders price an 83.8% chance of a January hike",
-      "dek": "The Dec. 8-9 minutes are due at 2:00 p.m. ET. Reports differ on the direction of futures and on Asia's moves.",
-      "importance": 4,
-      "depth": "brief",
-      "developing": false,
-      "publishedAt": "2026-12-30T06:53:00-05:00",
-      "updatedAt": "2026-12-30T06:53:00-05:00",
-      "readMinutes": 1,
-      "tldr": [
-        "One report has the 10-year yield at 5.105%, its highest since Dec. 4; another puts the January hike odds at 83.8%.",
-        "CNBC says futures edged higher after the Santa rally wavered; Fortune's earlier report had them down about 0.1% to 0.2% on Cuba."
-      ],
-      "whatHappened": [
-        "Stock futures were mixed early Wednesday ahead of the Fed's minutes at 2:00 p.m. ET. CNBC's live blog says futures edged higher after the Santa Claus rally faltered. Fortune's report from late Tuesday had Dow futures down 0.23%, Nasdaq-100 futures down 0.24% and S&P 500 futures down 0.14% on the Cuba strike, so the two snapshots are from different times. One report says the 10-year Treasury yield rose to 5.105%, its highest since Dec. 4, and another puts the probability of a quarter-point hike at the January meeting at 83.8%. Asia was mixed: one summary has the Kospi up 1.2% to 5,200.88 and the Nikkei up 0.7% to 60,377.70, while others say they fell, which may reflect different time stamps. I did not find the Chicago PMI result."
-      ],
-      "whyItMatters": [
-        "A yield above 5.1% and hike odds near 84% leave stocks little room for hawkish minutes. The tone of the minutes is the day's main scheduled risk."
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes",
-          "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "Fortune: U.S. stock futures slide, Cuba bombing hurts airline shares",
-          "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron/"
-        },
-        {
-          "name": "Investing.com: Asian stocks advance despite US strike on Cuba as gold steadies near $3,600",
-          "url": "https://www.investing.com/analysis/asian-stocks-advance-despite-us-strike-on-cuba-as-gold-steadies-near-3600-200694379"
-        }
-      ]
-    },
     {
       "id": "fed-minutes-almost-all-see-more-hikes-sp-500-falls-third-day-dec-30-2026",
       "beat": "fed-macro",
@@ -623,6 +560,133 @@
         {
           "name": "TFTC: Oil spikes 6%, copper soars as Trump weighs Iran strike on last day of 2026",
           "url": "https://www.tftc.io/oil-copper-surge-trump-iran-strike-threat-copper-tariff-december-2026"
+        }
+      ]
+    },
+    {
+      "id": "oil-jumps-6-7-percent-new-years-day-trump-weighs-iran-strikes-nothing-imminent",
+      "beat": "energy",
+      "headline": "Oil jumps about 6% to 7% on New Year's Day as Trump weighs resuming Iran strikes, then says 'nothing imminent'",
+      "dek": "U.S. stock markets are closed. Iran says its forces are ready for war. Oil prices and timestamps in the reports vary.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2027-01-01T06:53:00-05:00",
+      "updatedAt": "2027-01-01T06:53:00-05:00",
+      "readMinutes": 2,
+      "tldr": [
+        "Reuters reported Brent up $5.63, or 6.69%, to $89.96 by 16:39 GMT; other outlets say about 6% or 7%, and one source has Brent holding at $90.33.",
+        "Trump said 'nothing imminent, but Iran is misbehaving', after reports that he convened national security advisers on resuming strikes.",
+        "Iran said its forces are ready for war; U.S. markets reopen Monday, Jan. 4."
+      ],
+      "whatHappened": [
+        "Oil surged on Friday, Jan. 1, after reports that Trump convened national security advisers to weigh resuming strikes on Iran. Brent rose $5.63, or 6.69%, to $89.96 a barrel by 16:39 GMT, per Reuters as cited by bdnews24. Other outlets put the gain near 6% or 7%, and one report has Brent at $90.33. Trump then played down the near-term risk, saying 'Nothing imminent, but Iran is misbehaving,' per The Company Chronicle, NewsBreak and The Week, while keeping a military option open. Iran said its forces were ready for war. The move continues Thursday's jump on the New York Times report that Trump was weighing strikes.",
+        "Two cautions. Some of these reports are stamped later in the day than this edition's filing time, so the intraday figures may reflect later trading than I can check and may be revised. And U.S. markets are closed, so there is no stock reaction yet; the first chance is Monday's open. I found no update on Cuba, China's rare earth plans or the chip law, and no report of new U.S. or Iranian military action."
+      ],
+      "background": [
+        "Oil trades in London and elsewhere on U.S. holidays, so it can move even when U.S. stock markets are closed.",
+        "'Nothing imminent' is a statement about timing, not about intent. Markets tend to price in the risk that the option stays open."
+      ],
+      "whyItMatters": [
+        "Brent has gained about 43% in 2026, and a fresh jump hits inflation expectations just as the Fed signals more hikes. Monday's open will show whether stocks follow oil or look past it."
+      ],
+      "marketReaction": [
+        {
+          "asset": "Brent",
+          "move": "about +6% to +7%",
+          "direction": "up"
+        }
+      ],
+      "views": [
+        {
+          "camp": "Headline risk, not a trend",
+          "thesis": "Trump's denial and ample inventories limit the move.",
+          "argument": "He said nothing is imminent, and recent inventory builds and a 2027 surplus forecast cap prices."
+        },
+        {
+          "camp": "A geopolitical floor",
+          "thesis": "Repeated strike talk and Gulf attacks keep a premium in oil.",
+          "argument": "Iran says it is ready for war and tanker and facility attacks have continued for weeks."
+        }
+      ],
+      "interview": {
+        "question": "Oil is up 6% to 7% on strike talk. How do you trade Monday?",
+        "answer": "My view is that I would not chase the move. The reason is that Trump called it 'nothing imminent' and the move came on thin holiday volume. I'd change my mind if a strike is announced or a Gulf facility is hit.",
+        "followUp": {
+          "question": "Why does thin holiday volume matter?",
+          "answer": "Fewer traders mean bigger moves on the same news, which can reverse when markets reopen."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "risk premium",
+          "definition": "Extra price that reflects the chance of a supply disruption.",
+          "example": "Oil jumped on strike talk."
+        },
+        {
+          "term": "thin volume",
+          "definition": "Low trading activity, which can exaggerate price moves.",
+          "example": "New Year's Day trading."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Mon Jan 4",
+          "what": "U.S. markets reopen; first reaction to oil and Iran."
+        }
+      ],
+      "sources": [
+        {
+          "name": "bdnews24 (Reuters): Oil surges 7% as Trump weighs resuming Iran strikes",
+          "url": "https://bdnews24.com/business/vffw7a1k3j"
+        },
+        {
+          "name": "The Company Chronicle: Trump says 'nothing imminent' on Iran strikes as markets stay shut",
+          "url": "https://thecompanychronicle.com/story/trump-nothing-imminent-iran-strikes-oil-january-1-2027"
+        },
+        {
+          "name": "The Week: Trump says fresh strikes on Iran are not imminent but keeps military option open",
+          "url": "https://www.theweek.in/news/middle-east/2027/01/01/trump-says-fresh-strikes-on-iran-are-not-imminent-but-keeps-military-option-open.html"
+        },
+        {
+          "name": "Eastern Herald: Oil prices today, Jan. 1, 2027, Brent holds at $90.33",
+          "url": "https://easternherald.com/market/oil-prices-today-january-1-2027-brent-90-trump-iran-nothing-imminent/"
+        }
+      ]
+    },
+    {
+      "id": "week-ahead-jan-4-8-2027-jobs-report-iso-jolts-fed-hike-odds-jan-1-2027",
+      "beat": "fed-macro",
+      "headline": "Week ahead: the December jobs report on Jan. 8 is the big test for a January Fed hike; consensus is about +70,000",
+      "dek": "Markets reopen Monday. ISM and JOLTS come Tuesday, ADP Wednesday, claims Thursday. Forecasts vary by source.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2027-01-01T06:53:00-05:00",
+      "updatedAt": "2027-01-01T06:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Friday, Jan. 8: December jobs report at 8:30 a.m. ET, with payrolls expected near +70,000 (prior -6,000) and unemployment near 4.1% (prior 4.0%), per one preview.",
+        "Tuesday: ISM manufacturing and JOLTS; Wednesday: ADP; Thursday: claims (about 193,000 expected) and ISM services (about 55.3)."
+      ],
+      "whatHappened": [
+        "The week of Jan. 4-8 opens with U.S. markets reopening Monday. Previews from Schaeffer's, Admiral Markets and FX Leaders list ISM manufacturing and JOLTS job openings on Tuesday, Jan. 5 (one calendar puts ISM on Monday), ADP employment on Wednesday, Jan. 6, jobless claims and ISM services on Thursday, Jan. 7, and the December jobs report on Friday, Jan. 8 at 8:30 a.m. ET. One preview has payrolls at +70,000 against -6,000 previously and unemployment at 4.1% against 4.0%. The Fed raised rates to 4.00%-4.25% in December, the minutes say almost all officials expect more hikes, and the next decision is Jan. 27. Commentary differs: a strong jobs print would raise the odds of a January hike, while a second weak month would make one harder to justify. Consensus figures were still pending."
+      ],
+      "whyItMatters": [
+        "With hike odds above 80% and the 10-year yield above 5%, the jobs report is the main scheduled risk for both rates and stocks."
+      ],
+      "sources": [
+        {
+          "name": "Schaeffer's: The week ahead, December jobs report kicks off 2027",
+          "url": "https://www.schaeffersresearch.com/content/news/2026/12/31/the-week-ahead-december-jobs-report-kicks-off-2027"
+        },
+        {
+          "name": "Admiral Markets: Week ahead 4-8 January 2027, will jobs jolt markets?",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+        },
+        {
+          "name": "FX Leaders: Week ahead, US jobs report, ISM and Eurozone inflation open 2027 trading",
+          "url": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
         }
       ]
     }
