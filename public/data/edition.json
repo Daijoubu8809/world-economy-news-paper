@@ -1,21 +1,21 @@
 {
   "version": 2,
-  "id": "2027-01-01-am",
-  "number": 140,
-  "editionType": "am",
-  "publishedAt": "2027-01-01T06:53:00-05:00",
-  "checkedAt": "2027-01-01T06:53:00-05:00",
-  "nextRunAt": "2027-01-01T16:52:00-05:00",
-  "lead": "oil-jumps-6-7-percent-new-years-day-trump-weighs-iran-strikes-nothing-imminent",
+  "id": "2027-01-01-pm",
+  "number": 141,
+  "editionType": "pm",
+  "publishedAt": "2027-01-01T16:53:00-05:00",
+  "checkedAt": "2027-01-01T16:53:00-05:00",
+  "nextRunAt": "2027-01-02T11:52:00-05:00",
+  "lead": "iran-strike-decision-as-soon-as-jan-3-tehran-seeks-regional-talks-jan-1-2027",
   "frontLayout": "banner",
   "brief": {
     "bullets": [
-      "**Oil:** Brent up about 6% to 7% on Iran strike talk; Trump says 'nothing imminent'.",
-      "**Markets:** closed for New Year's Day; reopen Monday.",
-      "**Week ahead:** jobs report Friday, Jan. 8.",
-      "**2026:** S&P 500 ended up about 6.1%."
+      "**Iran:** a U.S. decision could come as soon as Jan. 3; Trump says 'nothing imminent'.",
+      "**Unverified:** the New York Post says he has decided to authorize strikes.",
+      "**Oil:** jumped about 6% to 7% earlier today.",
+      "**Rare earths:** China's pause on expanded controls ends Jan. 10."
     ],
-    "mood": "New Year's morning: quiet decks, restless water."
+    "mood": "A held breath over the long weekend."
   },
   "tape": {
     "asOf": "Thu close",
@@ -44,15 +44,22 @@
     {
       "id": "iran-oil",
       "title": "Iran, the blockade and oil",
-      "line": "Oil up about 6% to 7% on New Year's Day; Trump says 'nothing imminent'.",
+      "line": "Decision on strikes could come as soon as Jan. 3; Trump says 'nothing imminent'.",
       "changed": true,
-      "storyId": "oil-jumps-6-7-percent-new-years-day-trump-weighs-iran-strikes-nothing-imminent"
+      "storyId": "iran-strike-decision-as-soon-as-jan-3-tehran-seeks-regional-talks-jan-1-2027"
+    },
+    {
+      "id": "us-china-truce",
+      "title": "The U.S.-China trade truce",
+      "line": "China's rare earth pause on five elements ends Jan. 10.",
+      "changed": true,
+      "storyId": "china-rare-earth-pause-jan-10-covers-five-elements-april-2025-curbs-remain"
     },
     {
       "id": "fed-december",
       "title": "The Fed's December decision",
-      "line": "Jobs report Jan. 8 is the next test for a January hike.",
-      "changed": true,
+      "line": "No change: jobs report Jan. 8 is the next test.",
+      "changed": false,
       "storyId": "week-ahead-jan-4-8-2027-jobs-report-iso-jolts-fed-hike-odds-jan-1-2027"
     },
     {
@@ -61,12 +68,6 @@
       "line": "No change: 15% copper tariff, rising to 30%.",
       "changed": false,
       "storyId": "trump-imposes-15-percent-refined-copper-tariff-rising-to-30-dec-31-2026"
-    },
-    {
-      "id": "cuba-strike",
-      "title": "The U.S. strike on Cuba",
-      "line": "No change: talks claimed by Trump, denied by Cuba.",
-      "changed": false
     }
   ],
   "feature": {
@@ -134,9 +135,9 @@
     ]
   },
   "numberOfDay": {
-    "value": "+70,000",
-    "label": "Forecast December payrolls, against -6,000 in the prior month, per one preview",
-    "why": "The jobs report could settle January hike odds."
+    "value": "Jan. 3",
+    "label": "The earliest date diplomatic sources give for a U.S. decision on Iran strikes",
+    "why": "The window opens before markets reopen Monday."
   },
   "calendar": [
     {
@@ -171,116 +172,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "fed-minutes-almost-all-see-more-hikes-sp-500-falls-third-day-dec-30-2026",
-      "beat": "fed-macro",
-      "headline": "Fed minutes show 'almost all' officials expect more hikes, some open to bigger ones; S&P 500 falls 0.84% for a third day",
-      "dek": "All officials backed December's quarter-point hike to 4.00%-4.25%. The Dow fell 493 points, and Nvidia slid about 2.5%.",
-      "importance": 5,
-      "depth": "full",
-      "developing": false,
-      "publishedAt": "2026-12-30T16:53:00-05:00",
-      "updatedAt": "2026-12-30T16:53:00-05:00",
-      "readMinutes": 3,
-      "tldr": [
-        "The minutes of the Dec. 8-9 meeting say 'almost all participants judged that further increases in the target range... would likely be appropriate', and some saw a case for larger moves, per CNBC and Bloomberg.",
-        "Closes: S&P 500 **7,331.44 (-0.84%)**, Nasdaq **24,729.82 (-0.83%)**, Dow **49,962.51 (-493.43, -0.98%)**, per CNBC.",
-        "The S&P 500 is negative for December and heading for a fourth losing month, per CNBC, though still up about 7.1% for the year."
-      ],
-      "whatHappened": [
-        "The Federal Reserve released the minutes of its Dec. 8-9 meeting on Wednesday, Dec. 30, at 2:00 p.m. ET. They show all officials supported December's quarter-point hike to a range of 4.00% to 4.25%, per Bloomberg, and that 'almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks.' Per CNBC, some officials were open to bigger moves than quarter-point steps. Most participants assessed that progress on lowering inflation had stalled, and a majority stressed that inflation was broad based. The minutes also flagged cyberattacks as a risk to the economy, per The Washington Post. The next meeting is Jan. 26-27.",
-        "Stocks fell for a third straight day. The S&P 500 lost 0.84% to 7,331.44, the Nasdaq 0.83% to 24,729.82, and the Dow 493.43 points, or 0.98%, to 49,962.51, per CNBC, fitting Tuesday's closes plus the day's move. Tech led the selling, and Nvidia fell about 2.5%, per News Times. The decline puts the S&P 500 in negative territory for December, with a fourth losing month in sight, though it is still up about 7.1% for the year. Treasury yields edged lower after the release, per one account; I did not find a closing yield. I did not find the Chicago PMI result."
-      ],
-      "background": [
-        "Fed minutes record the discussion at a meeting about three weeks later. 'Almost all participants' is stronger than 'many' or 'several', and it signals a broad consensus.",
-        "A move larger than a quarter point is a bigger signal of urgency. Even the openness of some officials to one can lift rate expectations."
-      ],
-      "whyItMatters": [
-        "Markets priced about an 83.8% chance of a January hike in one report, and the minutes make a hike and further ones more likely. With the S&P 500 down three days and the 10-year near 5%, rates are now the main driver of stocks."
-      ],
-      "marketReaction": [
-        {
-          "asset": "S&P 500",
-          "move": "-0.84%",
-          "direction": "down"
-        },
-        {
-          "asset": "Nasdaq",
-          "move": "-0.83%",
-          "direction": "down"
-        },
-        {
-          "asset": "Dow",
-          "move": "-0.98%",
-          "direction": "down"
-        },
-        {
-          "asset": "Nvidia",
-          "move": "about -2.5%",
-          "direction": "down"
-        }
-      ],
-      "views": [
-        {
-          "camp": "The Fed is behind inflation",
-          "thesis": "Stalled progress and broad-based inflation justify faster hikes.",
-          "argument": "Core PCE is 3.4% and 'almost all' officials expect more increases."
-        },
-        {
-          "camp": "The Fed risks overtightening",
-          "thesis": "Rates near 5% on the 10-year and falling stocks warn of a slowdown.",
-          "argument": "Monthly core was soft at 0.2%, and geopolitical shocks add drag."
-        }
-      ],
-      "interview": {
-        "question": "The minutes point to more hikes. How do you position for January?",
-        "answer": "My view is that I would stay defensive until the January meeting. The reason is that officials signaled a broad consensus and some openness to larger moves. I'd change my mind if core inflation falls clearly or the minutes' tone is walked back.",
-        "followUp": {
-          "question": "Why does 'larger moves' matter?",
-          "answer": "It widens the range of outcomes, so traders add a premium for a bigger hike."
-        }
-      },
-      "keyTerms": [
-        {
-          "term": "FOMC minutes",
-          "definition": "The record of what Federal Reserve policymakers discussed at a meeting, released about three weeks later.",
-          "example": "The Dec. 8-9 minutes came out Dec. 30."
-        },
-        {
-          "term": "federal funds rate",
-          "definition": "The Fed's target for overnight bank lending, which anchors other rates.",
-          "example": "It is now 4.00% to 4.25%."
-        }
-      ],
-      "watchNext": [
-        {
-          "when": "Thu Dec 31",
-          "what": "Weekly jobless claims at 8:30 a.m. ET."
-        },
-        {
-          "when": "Jan 26-27",
-          "what": "The next Fed meeting."
-        }
-      ],
-      "sources": [
-        {
-          "name": "CNBC: Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-        },
-        {
-          "name": "Bloomberg: Fed officials unanimous on December rate hike, signal more increases likely",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
-        },
-        {
-          "name": "Federal Reserve: Minutes of the FOMC, December 8-9, 2026",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
-        },
-        {
-          "name": "Yahoo Finance: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-        }
-      ]
-    },
     {
       "id": "oil-jumps-on-report-trump-weighs-new-iran-strikes-houthis-hit-saudi-dec-31-2026",
       "beat": "energy",
@@ -687,6 +578,130 @@
         {
           "name": "FX Leaders: Week ahead, US jobs report, ISM and Eurozone inflation open 2027 trading",
           "url": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+        }
+      ]
+    },
+    {
+      "id": "iran-strike-decision-as-soon-as-jan-3-tehran-seeks-regional-talks-jan-1-2027",
+      "beat": "world",
+      "headline": "Iran strike decision could come as soon as Jan. 3; Tehran seeks regional talks; White House links Iran to Cuba drones",
+      "dek": "Trump says 'nothing imminent'. The New York Post reports he has decided to authorize strikes, which I could not verify.",
+      "importance": 5,
+      "depth": "full",
+      "developing": false,
+      "publishedAt": "2027-01-01T16:53:00-05:00",
+      "updatedAt": "2027-01-01T16:53:00-05:00",
+      "readMinutes": 3,
+      "tldr": [
+        "Diplomatic sources told reporters an American decision on Iran could come as early as Jan. 3; officials told the WSJ Trump could change his mind 'up to minutes before any strikes'.",
+        "The New York Post reported, citing two sources, that Trump decided to authorize renewed strikes; other outlets have not confirmed it, and Trump said 'nothing imminent'.",
+        "Iran's foreign minister warned of a forceful response; Tehran is seeking regional talks, and the White House accused Tehran of helping Cuba develop drones, which Iran denies."
+      ],
+      "whatHappened": [
+        "Trump has not announced a decision on new strikes on Iran and says 'nothing imminent', per The National, Arab News and GMA. Officials told The Wall Street Journal that he could change his mind 'up to minutes before any strikes are carried out', and international diplomatic sources estimated a decision could come as early as Jan. 3. The New York Post reported on Friday, citing two sources, that Trump had decided to authorize renewed strikes; other outlets have not confirmed that, and it conflicts with his comments. Iran's foreign minister, Abbas Araghchi, warned that any further U.S. aggression would trigger a forceful response, while Tehran is seeking regional talks, per Arab News and Yahoo.",
+        "The White House also accused Tehran of helping Cuba develop its drone capabilities, per one report, linking the Cuba strike to the Iran question; Iran's foreign ministry spokesman rejected it. Oil jumped about 6% to 7% on the strike talk earlier today. I found no Brent settle for Friday evening, no Chinese announcement and no new Cuba developments, and the claims about Iran-Cuba links are unverified."
+      ],
+      "background": [
+        "Officials often leave decisions open until the last moment, which is why reports can conflict. A single-source report such as the Post's is treated as unconfirmed until others match it.",
+        "Iran is a major oil exporter. Strike talk moves oil through the risk of lost supply from the Strait of Hormuz or Gulf facilities, even without any attack."
+      ],
+      "whyItMatters": [
+        "Markets reopen Monday after a long weekend with a possible Iran decision pending. Oil, defense stocks and airlines are the most exposed, and inflation expectations feed back into the Fed's January call."
+      ],
+      "views": [
+        {
+          "camp": "Deterrence through threat",
+          "thesis": "Keeping the option open pressures Tehran to talk.",
+          "argument": "Tehran is already seeking regional talks, and Trump says nothing is imminent."
+        },
+        {
+          "camp": "Risk of a wider war",
+          "thesis": "A strike could trigger retaliation and disrupt Gulf supply.",
+          "argument": "Araghchi warned of a forceful response, and tankers and facilities have been attacked for weeks."
+        }
+      ],
+      "interview": {
+        "question": "A decision on Iran may come by Jan. 3. How do you position before Monday?",
+        "answer": "My view is that I would reduce exposure that depends on calm in the Gulf. The reason is that the decision window is open and reports conflict. I'd change my mind if Trump rules out strikes or talks start.",
+        "followUp": {
+          "question": "Why treat the New York Post report carefully?",
+          "answer": "It is single-sourced and contradicts Trump's public remarks, so it could be wrong or a trial balloon."
+        }
+      },
+      "keyTerms": [
+        {
+          "term": "single-source report",
+          "definition": "A claim that rests on one outlet or set of sources and has not been matched by others.",
+          "example": "The Post's claim that Trump decided to strike."
+        },
+        {
+          "term": "risk premium",
+          "definition": "Extra price that reflects the chance of a supply disruption.",
+          "example": "Oil's jump on strike talk."
+        }
+      ],
+      "watchNext": [
+        {
+          "when": "Sun Jan 3",
+          "what": "The earliest date diplomatic sources give for a U.S. decision."
+        },
+        {
+          "when": "Mon Jan 4",
+          "what": "U.S. markets reopen."
+        }
+      ],
+      "sources": [
+        {
+          "name": "The National: 'Nothing imminent': Trump coy about renewed strikes on 'misbehaving' Iran",
+          "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/"
+        },
+        {
+          "name": "Arab News: Trump says Iran strikes not imminent as Tehran seeks regional talks",
+          "url": "https://www.arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466"
+        },
+        {
+          "name": "Gulf News: Trump considers new strikes on Iran amid rising tensions and Tehran's retaliation threats",
+          "url": "https://gulfnews.com/world/mena/trump-weighs-fresh-strikes-on-iran-as-tehran-warns-of-retaliation-what-is-driving-the-decision-1.500802775"
+        },
+        {
+          "name": "JFeed: Trump to decide on Iran strike within days, officials say",
+          "url": "https://www.jfeed.com/middleeast/trump-iran-strike-decision-within-days"
+        }
+      ]
+    },
+    {
+      "id": "china-rare-earth-pause-jan-10-covers-five-elements-april-2025-curbs-remain",
+      "beat": "world",
+      "headline": "China's Jan. 10 rare earth pause covers five elements; April 2025 curbs on seven others stay in force",
+      "dek": "A separate report says a pause on U.S.-specific bans runs to Jan. 27. Sources differ on details, and China has announced no new measures.",
+      "importance": 4,
+      "depth": "brief",
+      "developing": false,
+      "publishedAt": "2027-01-01T16:53:00-05:00",
+      "updatedAt": "2027-01-01T16:53:00-05:00",
+      "readMinutes": 1,
+      "tldr": [
+        "Announcement 58 of 2026, issued Nov. 9, extended the suspension of expanded controls to Jan. 10, 2027, for five elements: holmium, erbium, thulium, europium and ytterbium.",
+        "Controls from April 2025 on seven other elements, including samarium, gadolinium, terbium and dysprosium, remain in effect."
+      ],
+      "whatHappened": [
+        "China's Commerce Ministry and customs authorities issued Announcement 58 of 2026 on Nov. 9, extending by two months the temporary suspension of expanded rare earth export controls to Jan. 10, 2027, per trade-press summaries. The pause covers five elements: holmium, erbium, thulium, europium and ytterbium, plus some battery and graphite measures. Controls imposed in April 2025 on seven other elements, including samarium, gadolinium, terbium, dysprosium, lutetium, scandium and yttrium, stay in force. One source says no decision on the framework after January was included, and another says a separate pause on U.S.-specific bans was extended to Jan. 27. Reports differ on whether the main pause ends Jan. 10 or Jan. 11. I read summaries, not the notice itself, and found nothing new announced today."
+      ],
+      "whyItMatters": [
+        "Jan. 10 is the date when China can let its pause lapse. With the chip law now in effect and Beijing threatening countermeasures, it is the first natural moment for a response."
+      ],
+      "sources": [
+        {
+          "name": "Hechuanjie: China's rare earth export controls explained, the two tracks and the Jan. 10, 2027 date",
+          "url": "https://hechuanjie.com/china-rare-earth-export-controls-explained-two-tracks/"
+        },
+        {
+          "name": "Business News Today: China extends rare-earth export-control pause to January 2027",
+          "url": "https://business-news-today.com/china-extends-rare-earth-export-control-pause-to-january-2027-as-us-talks-continue/"
+        },
+        {
+          "name": "PRC Wire: Ministry of Commerce extends rare earth export pause",
+          "url": "https://www.prcwire.org/posts/2026-11-11-ministry-commerce-extends-rare-earth-export-pause/"
         }
       ]
     }

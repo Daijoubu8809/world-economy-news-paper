@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "id": "2027-01-01-pm",
+      "number": 141,
+      "editionType": "pm",
+      "publishedAt": "2027-01-01T16:53:00-05:00",
+      "lead": "Iran strike decision could come as soon as Jan. 3; Tehran seeks regional talks; White House links Iran to Cuba drones",
+      "stories": 8
+    },
+    {
       "id": "2027-01-01-am",
       "number": 140,
       "editionType": "am",
@@ -311,14 +319,6 @@
       "publishedAt": "2026-12-10T06:53:00-05:00",
       "lead": "Stocks finish flat after the Fed's hike: S&P 500 near 7,258, with Micron up about 11% and software weaker",
       "stories": 5
-    },
-    {
-      "id": "2026-12-09-pm",
-      "number": 101,
-      "editionType": "pm",
-      "publishedAt": "2026-12-09T16:53:00-05:00",
-      "lead": "Fed raises rates a quarter point to 4%-4.25% in a 12-0 vote and projects 4.6% by the end of next year",
-      "stories": 4
     }
   ]
 }
